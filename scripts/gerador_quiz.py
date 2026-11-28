@@ -99,7 +99,8 @@ def frame(state, t_global, total):
         ctext(d, "acertou?", 130, 730, YEL)
         ctext(d, "0, 1, 2 ou 3?", 80, 960, WHITE)
         ctext(d, "Comenta aí! 👇".replace(" 👇", ""), 80, 1070, YEL)
-        ctext(d, "Segue pra mais 1 por dia", 54, 1260, (200, 185, 235))
+        ctext(d, "Se inscreve no YouTube:", 58, 1250, (200, 185, 235))
+        ctext(d, "Curioso em 60s", 72, 1330, YEL)
     else:
         q = state["q"]
         ctext(d, f"PERGUNTA {state['n']}/{state['tot']}", 60, 170, YEL)
@@ -118,7 +119,7 @@ def frame(state, t_global, total):
         yb = y0 + 3 * 175 + 60
         if kind == "conta":
             ctext(d, str(state["num"]), 150, yb - 40, YEL)
-            ctas = ["Curte enquanto pensa", "Se inscreve pra mais", "Curte se acertar"]
+            ctas = ["Curte enquanto pensa", "Se inscreve no YouTube", "Curte se acertar"]
             cta = ctas[(state["n"] - 1) % len(ctas)]
             # seta pulsando apontando pros botões do lado direito (curtir/seguir)
             pulse = 18 * math.sin(t_global * 2 * math.pi * 2)
