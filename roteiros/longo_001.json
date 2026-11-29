@@ -1,0 +1,408 @@
+{
+ "gancho": "40 perguntas: quantas você acerta?",
+ "fala_gancho": "Antes, as respostas de ontem: o filme do Brasil no Oscar 2027 é Feito Pipa, e a ponte mais longa do mundo fica na China. Agora, quarenta perguntas. Pega papel e caneta e conta quantas você acerta. Valendo!",
+ "contagem": 5,
+ "perguntas": [
+  {
+   "pergunta": "Qual país tem mais pirâmides no mundo?",
+   "opcoes": [
+    "Sudão",
+    "Egito",
+    "México"
+   ],
+   "correta": 0,
+   "fato": "O Sudão tem mais de 200 pirâmides."
+  },
+  {
+   "pergunta": "Qual é o menor país do mundo?",
+   "opcoes": [
+    "Mônaco",
+    "San Marino",
+    "Vaticano"
+   ],
+   "correta": 2,
+   "fato": "O Vaticano tem menos de meio km²."
+  },
+  {
+   "pergunta": "Qual é o maior lago do mundo?",
+   "opcoes": [
+    "Lago Superior",
+    "Mar Cáspio",
+    "Titicaca"
+   ],
+   "correta": 1,
+   "fato": "O Mar Cáspio é, na verdade, um lago."
+  },
+  {
+   "pergunta": "Quantos fusos horários tem a Rússia?",
+   "opcoes": [
+    "11",
+    "7",
+    "9"
+   ],
+   "correta": 0,
+   "fato": "São 11 fusos, de ponta a ponta."
+  },
+  {
+   "pergunta": "Em que oceano fica a Fossa das Marianas?",
+   "opcoes": [
+    "Índico",
+    "Atlântico",
+    "Pacífico"
+   ],
+   "correta": 2,
+   "fato": "É o ponto mais fundo dos oceanos."
+  },
+  {
+   "pergunta": "Qual é a língua oficial de Angola?",
+   "opcoes": [
+    "Francês",
+    "Português",
+    "Inglês"
+   ],
+   "correta": 1,
+   "fato": "Angola fala português, como o Brasil."
+  },
+  {
+   "pergunta": "Qual animal tem a gestação mais longa?",
+   "opcoes": [
+    "Baleia-azul",
+    "Elefante",
+    "Girafa"
+   ],
+   "correta": 1,
+   "fato": "A elefanta fica cerca de 22 meses grávida."
+  },
+  {
+   "pergunta": "Quantos braços tem uma estrela-do-mar comum?",
+   "opcoes": [
+    "6",
+    "8",
+    "5"
+   ],
+   "correta": 2,
+   "fato": "A maioria tem 5, mas algumas têm mais."
+  },
+  {
+   "pergunta": "Qual é a ave mais rápida do mundo?",
+   "opcoes": [
+    "Falcão-peregrino",
+    "Andorinha",
+    "Águia"
+   ],
+   "correta": 0,
+   "fato": "No mergulho, passa dos 300 km/h."
+  },
+  {
+   "pergunta": "Qual mamífero vive mais tempo?",
+   "opcoes": [
+    "Elefante",
+    "Baleia-da-groenl.",
+    "Chimpanzé"
+   ],
+   "correta": 1,
+   "fato": "A baleia-da-groenlândia passa dos 200 anos."
+  },
+  {
+   "pergunta": "Qual é o maior réptil do mundo?",
+   "opcoes": [
+    "Crocodilo-marinho",
+    "Sucuri",
+    "Dragão-de-komodo"
+   ],
+   "correta": 0,
+   "fato": "O crocodilo-de-água-salgada passa de 6 metros."
+  },
+  {
+   "pergunta": "Qual planeta tem o dia mais curto?",
+   "opcoes": [
+    "Terra",
+    "Mercúrio",
+    "Júpiter"
+   ],
+   "correta": 2,
+   "fato": "Um dia em Júpiter dura cerca de 10 horas."
+  },
+  {
+   "pergunta": "Qual é o nome da nossa galáxia?",
+   "opcoes": [
+    "Andrômeda",
+    "Via Láctea",
+    "Sombrero"
+   ],
+   "correta": 1,
+   "fato": "A Via Láctea tem bilhões de estrelas."
+  },
+  {
+   "pergunta": "Quem foi o primeiro ser humano no espaço?",
+   "opcoes": [
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Yuri Gagarin"
+   ],
+   "correta": 2,
+   "fato": "Yuri Gagarin, em 1961."
+  },
+  {
+   "pergunta": "Quantos planetas tem o Sistema Solar?",
+   "opcoes": [
+    "9",
+    "8",
+    "10"
+   ],
+   "correta": 1,
+   "fato": "São 8; Plutão virou planeta-anão em 2006."
+  },
+  {
+   "pergunta": "Qual é o elemento mais abundante do universo?",
+   "opcoes": [
+    "Hélio",
+    "Oxigênio",
+    "Hidrogênio"
+   ],
+   "correta": 2,
+   "fato": "O hidrogênio é o combustível das estrelas."
+  },
+  {
+   "pergunta": "A que temperatura a água ferve ao nível do mar?",
+   "opcoes": [
+    "90 °C",
+    "120 °C",
+    "100 °C"
+   ],
+   "correta": 2,
+   "fato": "100 graus Celsius, ao nível do mar."
+  },
+  {
+   "pergunta": "Quem criou a teoria da relatividade?",
+   "opcoes": [
+    "Galileu",
+    "Isaac Newton",
+    "Albert Einstein"
+   ],
+   "correta": 2,
+   "fato": "Albert Einstein, no começo do século 20."
+  },
+  {
+   "pergunta": "Quem voou com o 14-Bis em Paris, em 1906?",
+   "opcoes": [
+    "Santos Dumont",
+    "Graham Bell",
+    "Irmãos Wright"
+   ],
+   "correta": 0,
+   "fato": "O brasileiro Alberto Santos Dumont."
+  },
+  {
+   "pergunta": "Quem venceu a Copa do Mundo de 2026?",
+   "opcoes": [
+    "Argentina",
+    "França",
+    "Espanha"
+   ],
+   "correta": 2,
+   "fato": "A Espanha bateu a Argentina na final."
+  },
+  {
+   "pergunta": "Quantas Copas do Mundo o Brasil tem?",
+   "opcoes": [
+    "4",
+    "5",
+    "6"
+   ],
+   "correta": 1,
+   "fato": "Cinco: 58, 62, 70, 94 e 2002."
+  },
+  {
+   "pergunta": "Em que país nasceu a pizza?",
+   "opcoes": [
+    "Estados Unidos",
+    "Grécia",
+    "Itália"
+   ],
+   "correta": 2,
+   "fato": "A pizza moderna nasceu em Nápoles."
+  },
+  {
+   "pergunta": "Qual fruta é a base do guacamole?",
+   "opcoes": [
+    "Limão",
+    "Abacate",
+    "Manga"
+   ],
+   "correta": 1,
+   "fato": "O guacamole é um prato mexicano."
+  },
+  {
+   "pergunta": "De qual grão é feito o tofu?",
+   "opcoes": [
+    "Trigo",
+    "Arroz",
+    "Soja"
+   ],
+   "correta": 2,
+   "fato": "O tofu é feito do leite de soja."
+  },
+  {
+   "pergunta": "Quem escreveu Dom Casmurro?",
+   "opcoes": [
+    "Machado de Assis",
+    "Jorge Amado",
+    "José de Alencar"
+   ],
+   "correta": 0,
+   "fato": "Machado de Assis, em 1899."
+  },
+  {
+   "pergunta": "Quem pintou A Noite Estrelada?",
+   "opcoes": [
+    "Monet",
+    "Van Gogh",
+    "Picasso"
+   ],
+   "correta": 1,
+   "fato": "Vincent van Gogh, em 1889."
+  },
+  {
+   "pergunta": "Quem compôs a Nona Sinfonia, a Ode à Alegria?",
+   "opcoes": [
+    "Mozart",
+    "Bach",
+    "Beethoven"
+   ],
+   "correta": 2,
+   "fato": "Beethoven já estava surdo quando a compôs."
+  },
+  {
+   "pergunta": "Quantas teclas tem um piano padrão?",
+   "opcoes": [
+    "88",
+    "100",
+    "76"
+   ],
+   "correta": 0,
+   "fato": "São 88: 52 brancas e 36 pretas."
+  },
+  {
+   "pergunta": "Qual é a moeda do Japão?",
+   "opcoes": [
+    "Won",
+    "Yuan",
+    "Iene"
+   ],
+   "correta": 2,
+   "fato": "O iene. O yuan é da China; o won, da Coreia."
+  },
+  {
+   "pergunta": "Em que cidade fica o Coliseu?",
+   "opcoes": [
+    "Milão",
+    "Atenas",
+    "Roma"
+   ],
+   "correta": 2,
+   "fato": "O Coliseu foi inaugurado no ano 80."
+  },
+  {
+   "pergunta": "Qual é o maior país do mundo em área?",
+   "opcoes": [
+    "Rússia",
+    "Canadá",
+    "China"
+   ],
+   "correta": 0,
+   "fato": "A Rússia ocupa mais de 17 milhões de km²."
+  },
+  {
+   "pergunta": "Qual é a capital da Turquia?",
+   "opcoes": [
+    "Ancara",
+    "Istambul",
+    "Esmirna"
+   ],
+   "correta": 0,
+   "fato": "É Ancara, e não Istambul!"
+  },
+  {
+   "pergunta": "Quanto é 7 vezes 8?",
+   "opcoes": [
+    "54",
+    "56",
+    "63"
+   ],
+   "correta": 1,
+   "fato": "7 vezes 8 dá 56."
+  },
+  {
+   "pergunta": "Qual é a raiz quadrada de 144?",
+   "opcoes": [
+    "12",
+    "11",
+    "14"
+   ],
+   "correta": 0,
+   "fato": "12 vezes 12 dá 144."
+  },
+  {
+   "pergunta": "Qual metal conduz melhor a eletricidade?",
+   "opcoes": [
+    "Prata",
+    "Ouro",
+    "Cobre"
+   ],
+   "correta": 0,
+   "fato": "A prata, mas o cobre é mais barato."
+  },
+  {
+   "pergunta": "Qual é o maior deserto do mundo, contando os frios?",
+   "opcoes": [
+    "Gobi",
+    "Antártida",
+    "Saara"
+   ],
+   "correta": 1,
+   "fato": "Deserto é onde quase não chove: a Antártida."
+  },
+  {
+   "pergunta": "Qual país inventou o papel?",
+   "opcoes": [
+    "Egito",
+    "Grécia",
+    "China"
+   ],
+   "correta": 2,
+   "fato": "A China, há cerca de 2 mil anos."
+  },
+  {
+   "pergunta": "Qual é a maior ilha fluviomarítima do mundo?",
+   "opcoes": [
+    "Bananal",
+    "Ilha Grande",
+    "Marajó"
+   ],
+   "correta": 2,
+   "fato": "Marajó, no Pará. Era a resposta do Short!"
+  },
+  {
+   "pergunta": "Quando Jumanji: Mundo Real estreia no Brasil?",
+   "opcoes": [
+    "24 de dezembro",
+    "31 de dezembro",
+    "17 de dezembro"
+   ],
+   "correta": 0,
+   "fato": "Na véspera de Natal. Era a resposta do Short!"
+  },
+  {
+   "pergunta": "Qual é a maior floresta tropical do mundo?",
+   "opcoes": [
+    "Congo",
+    "Amazônia",
+    "Bornéu"
+   ],
+   "correta": 1,
+   "fato": "A Amazônia se espalha por nove países."
+  }
+ ],
+ "fala_final": "Comenta quantas você acertou de quarenta! E se inscreve no canal Curioso em 60s pra não perder o próximo quiz completo!"
+}

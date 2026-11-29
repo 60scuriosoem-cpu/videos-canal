@@ -1,0 +1,39 @@
+{
+ "gancho": "Dezembro no cinema: acerta?",
+ "fala_gancho": "Dezembro vai lotar os cinemas. Duvido você acertar as três!",
+ "perguntas": [
+  {
+   "pergunta": "Quem dirige Duna: Parte Três?",
+   "opcoes": [
+    "Christopher Nolan",
+    "Denis Villeneuve",
+    "Ridley Scott"
+   ],
+   "correta": 1,
+   "fato": "Estreia nos cinemas do Brasil em 17 de dezembro."
+  },
+  {
+   "pergunta": "Quem dirige a animação Ray Gunn?",
+   "opcoes": [
+    "Brad Bird",
+    "Pete Docter",
+    "Chris Wedge"
+   ],
+   "correta": 0,
+   "fato": "O mesmo diretor de Os Incríveis."
+  },
+  {
+   "pergunta": "Quando Jumanji: Mundo Real estreia no Brasil?",
+   "opcoes": [
+    "31 de dezembro",
+    "17 de dezembro",
+    "24 de dezembro"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true,
+   "fato_real": "24 de dezembro, véspera de Natal."
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve!"
+}

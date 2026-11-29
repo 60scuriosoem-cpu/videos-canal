@@ -1,0 +1,37 @@
+{
+ "gancho": "3 fatos que parecem mentira!",
+ "fala_gancho": "Três curiosidades que parecem mentira. Vamos ver quantas você acerta!",
+ "perguntas": [
+  {
+   "pergunta": "Qual continente não tem formigas nativas?",
+   "opcoes": [
+    "Europa",
+    "Oceania",
+    "Antártida"
+   ],
+   "correta": 2,
+   "fato": "Na Antártida é frio demais para elas."
+  },
+  {
+   "pergunta": "Qual animal dorme até 22 horas por dia?",
+   "opcoes": [
+    "Coala",
+    "Preguiça",
+    "Gato"
+   ],
+   "correta": 0,
+   "fato": "O coala dorme de 18 a 22 horas por dia."
+  },
+  {
+   "pergunta": "Em qual planeta pode chover diamante?",
+   "opcoes": [
+    "Marte",
+    "Mercúrio",
+    "Netuno"
+   ],
+   "correta": 2,
+   "fato": "Netuno e Urano podem ter chuva de diamantes."
+  }
+ ],
+ "fala_final": "Comenta quantas acertou! E se inscreve no canal Curioso em 60s no YouTube!"
+}

@@ -97,7 +97,7 @@ def frame(state, t_global, total):
     elif kind == "final":
         ctext(d, "Quantas você", 104, 600, WHITE)
         ctext(d, "acertou?", 130, 730, YEL)
-        ctext(d, "0, 1, 2 ou 3?", 80, 960, WHITE)
+        ctext(d, "0, 1, 2 ou 3?" if state.get("tot", 3) <= 3 else f"De 0 a {state['tot']}?", 80, 960, WHITE)
         ctext(d, "Comenta aí! 👇".replace(" 👇", ""), 80, 1070, YEL)
         ctext(d, "Se inscreve no YouTube:", 58, 1250, (200, 185, 235))
         ctext(d, "Curioso em 60s", 72, 1330, YEL)
@@ -149,14 +149,15 @@ def build(roteiro, out):
         vq = tts(f"{q['pergunta']}", f"q{n}")
         st = {"q": q, "n": n, "tot": len(P)}
         timeline.append(({**st, "kind": "perg"}, len(vq) / SR + 0.2, [(0, vq)]))
-        for num in (3, 2, 1):
-            timeline.append(({**st, "kind": "conta", "num": num}, 0.8, [(0, tick())]))
+        cont = int(roteiro.get("contagem", 3))  # vídeo longo usa contagem maior
+        for num in range(cont, 0, -1):
+            timeline.append(({**st, "kind": "conta", "num": num}, 0.8 if cont <= 3 else 1.0, [(0, tick())]))
         # "aberto": True -> não revela a resposta (formato resposta em aberto)
         fala_r = q['fato'] if q.get("aberto") else f"Letra {'ABC'[q['correta']]}! {q['fato']}"
         vr = tts(fala_r, f"r{n}")
         timeline.append(({**st, "kind": "resp"}, len(vr) / SR + 0.5 + 0.35, [(0, ding()), (0.35, vr)]))
     vf = tts(roteiro["fala_final"], "f")
-    timeline.append(({"kind": "final"}, len(vf) / SR + 0.6, [(0, vf)]))
+    timeline.append(({"kind": "final", "tot": len(P)}, len(vf) / SR + 0.6, [(0, vf)]))
 
     total = sum(t[1] for t in timeline)
     n = int(SR * total) + SR

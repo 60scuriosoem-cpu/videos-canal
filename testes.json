@@ -7,10 +7,13 @@
    "versoes": {
     "aberto": [
      "quiz_009 (YT+IG)",
-     "quiz_010 (IG)"
+     "quiz_010 (IG)",
+     "quiz_013 (YT+IG)",
+     "quiz_014 (IG)"
     ],
     "completo": [
-     "quiz_011 (IG)"
+     "quiz_011 (IG)",
+     "quiz_012 (IG)"
     ]
    },
    "pendente_revelar": [
@@ -18,13 +21,25 @@
      "de": "quiz_009",
      "pergunta": "Qual filme representa o Brasil no Oscar 2027?",
      "resposta": "A) Feito Pipa, com Lázaro Ramos",
-     "revelar_em": "2026-11-29"
+     "revelar_em": "2026-11-29",
+     "revelado": "2026-11-29 na abertura do longo_001 (YT 16:38)"
     },
     {
      "de": "quiz_010",
      "pergunta": "Onde fica a ponte mais longa do mundo?",
      "resposta": "A) China — Danyang–Kunshan, ~164 km",
-     "revelar_em": "2026-11-29"
+     "revelar_em": "2026-11-29",
+     "revelado": "2026-11-29 na abertura do longo_001 (YT 16:38)"
+    },
+    {
+     "de": "quiz_013",
+     "resposta": "24 de dezembro",
+     "revelar_em": "longo_001 (mesmo dia)"
+    },
+    {
+     "de": "quiz_014",
+     "resposta": "Marajó",
+     "revelar_em": "longo_001 (mesmo dia)"
     }
    ],
    "linha_base": {
@@ -33,7 +48,11 @@
     "tiktok_views_total": 0,
     "obs": "métricas de 27/11 ainda não atualizadas no Buffer em 28/11 07h"
    },
-   "resultado": null
+   "resultado": null,
+   "parcial_2026-11-29": {
+    "obs": "métricas de 28/11 ainda não atualizadas no Buffer às 07h; YT short quiz_009 0 views no Buffer; IG reels 27/11: quiz_007 126 views, quiz_008 116; TikTok segue 0 views em todos os posts",
+    "yt_inscritos_metricool": "~2 (27/11)"
+   }
   }
  ],
  "fila": [

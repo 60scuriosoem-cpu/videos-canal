@@ -1,0 +1,39 @@
+{
+ "gancho": "Só brasileiro raiz acerta!",
+ "fala_gancho": "Quiz do Brasil! Só brasileiro raiz acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Qual é o ponto mais alto do Brasil?",
+   "opcoes": [
+    "Pico da Bandeira",
+    "Pico da Neblina",
+    "Monte Roraima"
+   ],
+   "correta": 1,
+   "fato": "São cerca de 2.995 metros, no Amazonas."
+  },
+  {
+   "pergunta": "Quantos países fazem fronteira com o Brasil?",
+   "opcoes": [
+    "12",
+    "8",
+    "10"
+   ],
+   "correta": 2,
+   "fato": "Na América do Sul, só Chile e Equador não."
+  },
+  {
+   "pergunta": "Qual é a maior ilha fluviomarítima do mundo?",
+   "opcoes": [
+    "Bananal",
+    "Ilha Grande",
+    "Marajó"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true,
+   "fato_real": "Marajó, no Pará."
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve!"
+}

@@ -1,0 +1,67 @@
+{
+ "gancho": "Dezembro no cinema: acerta?",
+ "fala_gancho": "Duna, Jumanji e as estreias de dezembro. Quantas você acerta?",
+ "perguntas": [
+  {
+   "pergunta": "Quem dirige Duna: Parte Três?",
+   "opcoes": [
+    "Christopher Nolan",
+    "Denis Villeneuve",
+    "Ridley Scott"
+   ],
+   "correta": 1,
+   "fato": "Estreia nos cinemas do Brasil em 17 de dezembro."
+  },
+  {
+   "pergunta": "Quem dirige a animação Ray Gunn?",
+   "opcoes": [
+    "Brad Bird",
+    "Pete Docter",
+    "Chris Wedge"
+   ],
+   "correta": 0,
+   "fato": "O mesmo diretor de Os Incríveis."
+  },
+  {
+   "pergunta": "Quando Jumanji: Mundo Real estreia no Brasil?",
+   "opcoes": [
+    "31 de dezembro",
+    "17 de dezembro",
+    "24 de dezembro"
+   ],
+   "correta": 2,
+   "fato": "Na véspera de Natal, 24 de dezembro."
+  },
+  {
+   "pergunta": "Duna: Parte Três adapta qual livro?",
+   "opcoes": [
+    "Filhos de Duna",
+    "Messias de Duna",
+    "Hereges de Duna"
+   ],
+   "correta": 1,
+   "fato": "Messias de Duna, de Frank Herbert."
+  },
+  {
+   "pergunta": "Quem vive Paul Atreides em Duna?",
+   "opcoes": [
+    "Timothée Chalamet",
+    "Tom Holland",
+    "Austin Butler"
+   ],
+   "correta": 0,
+   "fato": "Timothée Chalamet, ao lado de Zendaya."
+  },
+  {
+   "pergunta": "Quem estrela Behemoth, de Tony Gilroy?",
+   "opcoes": [
+    "Oscar Isaac",
+    "Pedro Pascal",
+    "Adam Driver"
+   ],
+   "correta": 1,
+   "fato": "Pedro Pascal, com estreia em 3 de dezembro."
+  }
+ ],
+ "fala_final": "Comenta quantas acertou! Quiz completo no YouTube, canal Curioso em 60s. Se inscreve!"
+}

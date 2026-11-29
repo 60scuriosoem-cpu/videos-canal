@@ -1,0 +1,67 @@
+{
+ "gancho": "6 fatos que parecem mentira!",
+ "fala_gancho": "Seis curiosidades que parecem mentira. Duvido você acertar todas!",
+ "perguntas": [
+  {
+   "pergunta": "Qual continente não tem formigas nativas?",
+   "opcoes": [
+    "Europa",
+    "Oceania",
+    "Antártida"
+   ],
+   "correta": 2,
+   "fato": "Na Antártida é frio demais para elas."
+  },
+  {
+   "pergunta": "Qual animal dorme até 22 horas por dia?",
+   "opcoes": [
+    "Coala",
+    "Preguiça",
+    "Gato"
+   ],
+   "correta": 0,
+   "fato": "O coala dorme de 18 a 22 horas por dia."
+  },
+  {
+   "pergunta": "Em qual planeta pode chover diamante?",
+   "opcoes": [
+    "Marte",
+    "Mercúrio",
+    "Netuno"
+   ],
+   "correta": 2,
+   "fato": "Netuno e Urano podem ter chuva de diamantes."
+  },
+  {
+   "pergunta": "Qual é a cor da pele do urso-polar?",
+   "opcoes": [
+    "Preta",
+    "Rosa",
+    "Branca"
+   ],
+   "correta": 0,
+   "fato": "A pele é preta; os pelos é que parecem brancos."
+  },
+  {
+   "pergunta": "Qual é o maior peixe do mundo?",
+   "opcoes": [
+    "Tubarão-branco",
+    "Tubarão-baleia",
+    "Peixe-lua"
+   ],
+   "correta": 1,
+   "fato": "O tubarão-baleia passa dos 12 metros."
+  },
+  {
+   "pergunta": "Qual é o maior animal terrestre?",
+   "opcoes": [
+    "Hipopótamo",
+    "Rinoceronte",
+    "Elefante-africano"
+   ],
+   "correta": 2,
+   "fato": "O elefante-africano pode passar de 6 toneladas."
+  }
+ ],
+ "fala_final": "Comenta quantas acertou! Tem quiz completo no YouTube, Curioso em 60s. Se inscreve lá!"
+}

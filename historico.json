@@ -400,5 +400,160 @@
   "buffer_ids": {
    "tt": "6b0aac4ee897dadb1d7231c3"
   }
+ },
+ {
+  "arquivo": "quiz_012.mp4",
+  "data": "2026-11-29",
+  "tema": "curiosidades gerais (natureza/espaço)",
+  "formato": "reel_completo",
+  "perguntas": [
+   "Qual continente não tem formigas nativas?",
+   "Qual animal dorme até 22 horas por dia?",
+   "Em qual planeta pode chover diamante?"
+  ],
+  "horarios": {
+   "ig": "12:13",
+   "ig_story": "13:47 (reuso quiz_011)"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_012_tt.mp4",
+  "data": "2026-11-29",
+  "tema": "curiosidades gerais (natureza/espaço)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual continente não tem formigas nativas?",
+   "Qual animal dorme até 22 horas por dia?",
+   "Em qual planeta pode chover diamante?",
+   "Qual é a cor da pele do urso-polar?",
+   "Qual é o maior peixe do mundo?",
+   "Qual é o maior animal terrestre?"
+  ],
+  "horarios": {
+   "tt": "12:22"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "longo_001.mp4",
+  "data": "2026-11-29",
+  "tema": "conhecimentos gerais (40 perguntas) + revelação quiz_009/010 e respostas de quiz_013/014",
+  "formato": "longo",
+  "perguntas": [
+   "Qual país tem mais pirâmides no mundo?",
+   "Qual é o menor país do mundo?",
+   "Qual é o maior lago do mundo?",
+   "Quantos fusos horários tem a Rússia?",
+   "Em que oceano fica a Fossa das Marianas?",
+   "Qual é a língua oficial de Angola?",
+   "Qual animal tem a gestação mais longa?",
+   "Quantos braços tem uma estrela-do-mar comum?",
+   "Qual é a ave mais rápida do mundo?",
+   "Qual mamífero vive mais tempo?",
+   "Qual é o maior réptil do mundo?",
+   "Qual planeta tem o dia mais curto?",
+   "Qual é o nome da nossa galáxia?",
+   "Quem foi o primeiro ser humano no espaço?",
+   "Quantos planetas tem o Sistema Solar?",
+   "Qual é o elemento mais abundante do universo?",
+   "A que temperatura a água ferve ao nível do mar?",
+   "Quem criou a teoria da relatividade?",
+   "Quem voou com o 14-Bis em Paris, em 1906?",
+   "Quem venceu a Copa do Mundo de 2026?",
+   "Quantas Copas do Mundo o Brasil tem?",
+   "Em que país nasceu a pizza?",
+   "Qual fruta é a base do guacamole?",
+   "De qual grão é feito o tofu?",
+   "Quem escreveu Dom Casmurro?",
+   "Quem pintou A Noite Estrelada?",
+   "Quem compôs a Nona Sinfonia, a Ode à Alegria?",
+   "Quantas teclas tem um piano padrão?",
+   "Qual é a moeda do Japão?",
+   "Em que cidade fica o Coliseu?",
+   "Qual é o maior país do mundo em área?",
+   "Qual é a capital da Turquia?",
+   "Quanto é 7 vezes 8?",
+   "Qual é a raiz quadrada de 144?",
+   "Qual metal conduz melhor a eletricidade?",
+   "Qual é o maior deserto do mundo, contando os frios?",
+   "Qual país inventou o papel?",
+   "Qual é a maior ilha fluviomarítima do mundo?",
+   "Quando Jumanji: Mundo Real estreia no Brasil?",
+   "Qual é a maior floresta tropical do mundo?"
+  ],
+  "horarios": {
+   "yt": "16:38"
+  },
+  "buffer_ids": {},
+  "copia": "live_002.mp4"
+ },
+ {
+  "arquivo": "quiz_013.mp4",
+  "data": "2026-11-29",
+  "tema": "cultura pop (estreias de dezembro: Duna 3, Ray Gunn, Jumanji)",
+  "formato": "short_aberto",
+  "perguntas": [
+   "Quem dirige Duna: Parte Três?",
+   "Quem dirige a animação Ray Gunn?",
+   "Quando Jumanji: Mundo Real estreia no Brasil?"
+  ],
+  "horarios": {
+   "tt": "18:26",
+   "yt": "18:33",
+   "ig": "18:41"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_013_tt.mp4",
+  "data": "2026-11-29",
+  "tema": "cultura pop (Duna 3, Jumanji, Behemoth)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Quem dirige Duna: Parte Três?",
+   "Quem dirige a animação Ray Gunn?",
+   "Quando Jumanji: Mundo Real estreia no Brasil?",
+   "Duna: Parte Três adapta qual livro?",
+   "Quem vive Paul Atreides em Duna?",
+   "Quem estrela Behemoth, de Tony Gilroy?"
+  ],
+  "horarios": {
+   "tt": "18:26"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_014.mp4",
+  "data": "2026-11-29",
+  "tema": "curiosidades do Brasil (geografia)",
+  "formato": "reel_aberto",
+  "perguntas": [
+   "Qual é o ponto mais alto do Brasil?",
+   "Quantos países fazem fronteira com o Brasil?",
+   "Qual é a maior ilha fluviomarítima do mundo?"
+  ],
+  "horarios": {
+   "ig": "21:09"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_014_tt.mp4",
+  "data": "2026-11-29",
+  "tema": "curiosidades do Brasil (geografia)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual é o ponto mais alto do Brasil?",
+   "Quantos países fazem fronteira com o Brasil?",
+   "Qual é a maior ilha fluviomarítima do mundo?",
+   "Qual estado tem o maior litoral do Brasil?",
+   "Em que estado ficam os Lençóis Maranhenses?",
+   "Qual foi a primeira capital do Brasil?"
+  ],
+  "horarios": {
+   "tt": "21:18"
+  },
+  "buffer_ids": {}
  }
 ]
