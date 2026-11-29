@@ -415,7 +415,10 @@
    "ig": "12:13",
    "ig_story": "13:47 (reuso quiz_011)"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "ig": "6b0bfe83ddde5ee10f18aa90",
+   "ig_story_reuso_quiz_011": "6b0bfe84d3271b9fa20e5824"
+  }
  },
  {
   "arquivo": "quiz_012_tt.mp4",
@@ -433,7 +436,9 @@
   "horarios": {
    "tt": "12:22"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "tt": "6b0bfe84d3271b9fa20e57e6"
+  }
  },
  {
   "arquivo": "longo_001.mp4",
@@ -485,7 +490,9 @@
   "horarios": {
    "yt": "16:38"
   },
-  "buffer_ids": {},
+  "buffer_ids": {
+   "yt": "6b0bfe85b0c89c1e601ce7ff"
+  },
   "copia": "live_002.mp4"
  },
  {
@@ -503,7 +510,10 @@
    "yt": "18:33",
    "ig": "18:41"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "yt": "6b0bfe86b0c89c1e601ce873",
+   "ig": "6b0bfe877efd61abd3296b9b"
+  }
  },
  {
   "arquivo": "quiz_013_tt.mp4",
@@ -521,7 +531,9 @@
   "horarios": {
    "tt": "18:26"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "tt": "6b0bfe866bb6589bea67954a"
+  }
  },
  {
   "arquivo": "quiz_014.mp4",
@@ -536,7 +548,9 @@
   "horarios": {
    "ig": "21:09"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "ig": "6b0bfe87b0c89c1e601ce8a3"
+  }
  },
  {
   "arquivo": "quiz_014_tt.mp4",
@@ -554,6 +568,8 @@
   "horarios": {
    "tt": "21:18"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "tt": "6b0bfe88b0c89c1e601ce8dd"
+  }
  }
 ]
