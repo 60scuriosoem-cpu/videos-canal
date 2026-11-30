@@ -1,0 +1,8 @@
+{"gancho": "Engenharia: acerta as 3?",
+ "fala_gancho": "Três perguntas de engenharia. Será que você acerta todas?",
+ "perguntas": [
+  {"pergunta": "Qual a altura do Cristo Redentor com o pedestal?", "opcoes": ["30 metros", "38 metros", "52 metros"], "correta": 1, "fato": "São 30 metros de estátua e 8 de pedestal."},
+  {"pergunta": "Em que ano a Ponte Hercílio Luz foi inaugurada?", "opcoes": ["1926", "1951", "1974"], "correta": 0, "fato": "É a maior ponte pênsil do Brasil."},
+  {"pergunta": "Quanto pesa a Torre Eiffel, mais ou menos?", "opcoes": ["1 mil toneladas", "10 mil toneladas", "100 mil toneladas"], "correta": 1, "fato": "E no calor ela cresce até 15 centímetros!"}
+ ],
+ "fala_final": "Tem quiz completo no YouTube. Se inscreve no canal Curioso em 60s!"}
