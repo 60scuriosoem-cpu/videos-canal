@@ -571,5 +571,142 @@
   "buffer_ids": {
    "tt": "6b0bfe88b0c89c1e601ce8dd"
   }
+ },
+ {
+  "arquivo": "quiz_015.mp4",
+  "data": "2026-11-30",
+  "tema": "curiosidades gerais (animais)",
+  "formato": "reel_completo",
+  "perguntas": [
+   "Qual inseto vive dias sem a cabeça?",
+   "Por que o flamingo é cor-de-rosa?",
+   "Que animal dorme de mãos dadas?"
+  ],
+  "horarios": {
+   "ig": "11:52"
+  },
+  "buffer_ids": {
+   "ig": "6b0d4eb9da19e0c925b4df85"
+  }
+ },
+ {
+  "arquivo": "quiz_015_tt.mp4",
+  "data": "2026-11-30",
+  "tema": "curiosidades gerais",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual inseto vive dias sem a cabeça?",
+   "Por que o flamingo é cor-de-rosa?",
+   "Que animal dorme de mãos dadas?",
+   "Qual destas é, na botânica, uma baga?",
+   "Os dentes de qual animal nunca param de crescer?",
+   "Quantos olhos tem a maioria das aranhas?"
+  ],
+  "horarios": {
+   "tt": "12:03"
+  },
+  "buffer_ids": {
+   "tt": "6b0d4eba0d16ebd1966a5ef4"
+  }
+ },
+ {
+  "arquivo": "quiz_013.mp4",
+  "data": "2026-11-30",
+  "tema": "reuso story",
+  "formato": "ig_story_reuso",
+  "perguntas": [],
+  "horarios": {
+   "ig_story": "13:38"
+  },
+  "buffer_ids": {
+   "ig_story": "6b0d4eba0d16ebd1966a62e8"
+  }
+ },
+ {
+  "arquivo": "quiz_016.mp4",
+  "data": "2026-11-30",
+  "tema": "engenharia e construções",
+  "formato": "reel_aberto",
+  "perguntas": [
+   "Qual canal liga o Mediterrâneo ao Mar Vermelho?",
+   "Quantos metros tem o Burj Khalifa?",
+   "A Grande Muralha tem cerca de quantos km?"
+  ],
+  "horarios": {
+   "ig": "18:07"
+  },
+  "buffer_ids": {
+   "ig": "6b0d4ebc10c3fef45552083c"
+  }
+ },
+ {
+  "arquivo": "quiz_016_tt.mp4",
+  "data": "2026-11-30",
+  "tema": "engenharia e construções",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual canal liga o Mediterrâneo ao Mar Vermelho?",
+   "Quantos metros tem o Burj Khalifa?",
+   "A Grande Muralha tem cerca de quantos km?",
+   "Qual túnel liga a Inglaterra à França?",
+   "Em que ano a Golden Gate foi inaugurada?",
+   "Qual material de obra o mundo mais usa?"
+  ],
+  "horarios": {
+   "tt": "17:56"
+  },
+  "buffer_ids": {
+   "tt": "6b0d4ebb810110e2f9748cd8"
+  }
+ },
+ {
+  "arquivo": "longo_001.mp4",
+  "data": "2026-11-30",
+  "tema": "REPOST (falhou 29/11 por limite diário do YouTube no Buffer)",
+  "formato": "longo",
+  "perguntas": [],
+  "horarios": {
+   "yt": "19:47"
+  },
+  "buffer_ids": {
+   "yt": "6b0d4ebcda19e0c925b4e0e7"
+  }
+ },
+ {
+  "arquivo": "quiz_017.mp4",
+  "data": "2026-11-30",
+  "tema": "cultura pop (Netflix dezembro / Oscar)",
+  "formato": "reel_aberto",
+  "perguntas": [
+   "Quem dirige o novo filme de Cliff Booth?",
+   "Emily em Paris chega a qual temporada?",
+   "Ainda Estou Aqui ganhou qual Oscar?"
+  ],
+  "horarios": {
+   "ig": "21:23"
+  },
+  "buffer_ids": {
+   "ig": "6b0d4ebd150bfaa95d9a887d"
+  }
+ },
+ {
+  "arquivo": "quiz_017_tt.mp4",
+  "data": "2026-11-30",
+  "tema": "cultura pop (Netflix dezembro)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Quem dirige o novo filme de Cliff Booth?",
+   "Emily em Paris chega a qual temporada?",
+   "Ainda Estou Aqui ganhou qual Oscar?",
+   "Em Gigantes de Aço, robôs lutam qual esporte?",
+   "Quem produziu Alita: Anjo de Combate?",
+   "Quem vive Eunice Paiva em Ainda Estou Aqui?"
+  ],
+  "horarios": {
+   "tt": "21:31"
+  },
+  "buffer_ids": {
+   "tt": "6b0d4ebe810110e2f97491db"
+  }
  }
 ]
