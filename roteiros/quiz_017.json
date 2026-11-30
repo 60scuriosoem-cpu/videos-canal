@@ -1,0 +1,39 @@
+{
+ "gancho": "Netflix e Oscar: acerta?",
+ "fala_gancho": "Dezembro na Netflix vem pesado. Acerta as três?",
+ "perguntas": [
+  {
+   "pergunta": "Quem dirige o novo filme de Cliff Booth?",
+   "opcoes": [
+    "Tarantino",
+    "David Fincher",
+    "Nolan"
+   ],
+   "correta": 1,
+   "fato": "Brad Pitt volta ao papel. Roteiro de Tarantino."
+  },
+  {
+   "pergunta": "Emily em Paris chega a qual temporada?",
+   "opcoes": [
+    "4ª",
+    "5ª",
+    "6ª"
+   ],
+   "correta": 2,
+   "fato": "E é a temporada final da série!"
+  },
+  {
+   "pergunta": "Ainda Estou Aqui ganhou qual Oscar?",
+   "opcoes": [
+    "Melhor Filme",
+    "Internacional",
+    "Melhor Atriz"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true,
+   "fato_real": "Filme Internacional, em 2025: o primeiro Oscar do Brasil."
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve pra não perder!"
+}

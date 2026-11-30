@@ -1,0 +1,67 @@
+{
+ "gancho": "6 curiosidades malucas!",
+ "fala_gancho": "Seis curiosidades que parecem mentira. Duvido você acertar todas!",
+ "perguntas": [
+  {
+   "pergunta": "Qual inseto vive dias sem a cabeça?",
+   "opcoes": [
+    "Barata",
+    "Formiga",
+    "Abelha"
+   ],
+   "correta": 0,
+   "fato": "Ela respira por furinhos no corpo."
+  },
+  {
+   "pergunta": "Por que o flamingo é cor-de-rosa?",
+   "opcoes": [
+    "Genética",
+    "Alimentação",
+    "Sol forte"
+   ],
+   "correta": 1,
+   "fato": "Os pigmentos vêm de algas e crustáceos."
+  },
+  {
+   "pergunta": "Que animal dorme de mãos dadas?",
+   "opcoes": [
+    "Pinguim",
+    "Lontra-marinha",
+    "Macaco"
+   ],
+   "correta": 1,
+   "fato": "Assim a correnteza não separa o grupo."
+  },
+  {
+   "pergunta": "Qual destas é, na botânica, uma baga?",
+   "opcoes": [
+    "Morango",
+    "Banana",
+    "Maçã"
+   ],
+   "correta": 1,
+   "fato": "E o morango, na botânica, nem é baga!"
+  },
+  {
+   "pergunta": "Os dentes de qual animal nunca param de crescer?",
+   "opcoes": [
+    "Coelho",
+    "Cachorro",
+    "Gato"
+   ],
+   "correta": 0,
+   "fato": "Ele gasta os dentes roendo o dia todo."
+  },
+  {
+   "pergunta": "Quantos olhos tem a maioria das aranhas?",
+   "opcoes": [
+    "Dois",
+    "Seis",
+    "Oito"
+   ],
+   "correta": 2,
+   "fato": "Mas muitas enxergam bem pouco."
+  }
+ ],
+ "fala_final": "Comenta sua nota! Tem quiz completo no YouTube, Curioso em 60s. Se inscreve lá!"
+}

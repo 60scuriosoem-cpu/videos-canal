@@ -48,17 +48,50 @@
     "tiktok_views_total": 0,
     "obs": "métricas de 27/11 ainda não atualizadas no Buffer em 28/11 07h"
    },
-   "resultado": null,
+   "resultado": {
+    "data": "2026-11-30",
+    "obs": "Empate técnico com poucos dados: IG aberto quiz_009 115 views/quiz_010 144 (1 comentário) vs completo quiz_011 126 (quiz_012 sem métrica). YT: só 1 Short aberto medido (39 views). Inscritos YT ~2 (sem atualização no Metricool desde 27/11). longo_001 FALHOU no YouTube (limite diário do Buffer, aparentemente janela de 24h) — as revelações de quiz_013/014 não saíram; repostado hoje 19:47.",
+    "decisao": "Manter 'resposta em aberto' como padrão (2 de 3 Reels), apontando para o vídeo longo; 1 completo/dia como controle."
+   },
    "parcial_2026-11-29": {
     "obs": "métricas de 28/11 ainda não atualizadas no Buffer às 07h; YT short quiz_009 0 views no Buffer; IG reels 27/11: quiz_007 126 views, quiz_008 116; TikTok segue 0 views em todos os posts",
     "yt_inscritos_metricool": "~2 (27/11)"
    }
+  },
+  {
+   "inicio": "2026-11-30",
+   "fim_previsto": "2026-12-02",
+   "variavel": "temas: cultura pop vs curiosidades vs engenharia (teste 2 'Story pro YouTube' adiado: stories/story_youtube_v2.jpg não existe)",
+   "versoes": {
+    "curiosidades": [
+     "quiz_015 (IG 11:52, completo)"
+    ],
+    "engenharia": [
+     "quiz_016 (IG 18:07, aberto)"
+    ],
+    "cultura_pop": [
+     "quiz_017 (IG 21:23, aberto)"
+    ]
+   },
+   "pendente_revelar": [
+    {
+     "de": "quiz_016",
+     "resposta": "C) 21 mil km",
+     "revelar_em": "longo_002 (02/12)"
+    },
+    {
+     "de": "quiz_017",
+     "resposta": "B) Filme Internacional",
+     "revelar_em": "longo_002 (02/12)"
+    }
+   ],
+   "resultado": null
   }
  ],
  "fila": [
   "com/sem Story chamando pro YouTube",
-  "temas: cultura pop vs curiosidades vs engenharia",
   "ganchos",
   "horário manhã vs noite"
- ]
+ ],
+ "obs_limite_youtube": "Buffer recusa 3º post no YouTube em janela móvel de 24h (29/11 16:38 falhou com 28/11 17:47 e 19:03 na janela). Conferir as últimas 24h antes de agendar."
 }

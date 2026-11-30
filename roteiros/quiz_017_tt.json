@@ -1,0 +1,67 @@
+{
+ "gancho": "Quiz Netflix de dezembro!",
+ "fala_gancho": "Seis perguntas sobre o que chega na Netflix em dezembro. Bora?",
+ "perguntas": [
+  {
+   "pergunta": "Quem dirige o novo filme de Cliff Booth?",
+   "opcoes": [
+    "Tarantino",
+    "David Fincher",
+    "Nolan"
+   ],
+   "correta": 1,
+   "fato": "Brad Pitt volta ao papel. Roteiro de Tarantino."
+  },
+  {
+   "pergunta": "Emily em Paris chega a qual temporada?",
+   "opcoes": [
+    "4ª",
+    "5ª",
+    "6ª"
+   ],
+   "correta": 2,
+   "fato": "E é a temporada final da série!"
+  },
+  {
+   "pergunta": "Ainda Estou Aqui ganhou qual Oscar?",
+   "opcoes": [
+    "Melhor Filme",
+    "Internacional",
+    "Melhor Atriz"
+   ],
+   "correta": 1,
+   "fato": "Filme Internacional, em 2025: o primeiro Oscar do Brasil."
+  },
+  {
+   "pergunta": "Em Gigantes de Aço, robôs lutam qual esporte?",
+   "opcoes": [
+    "Boxe",
+    "Futebol",
+    "Corrida"
+   ],
+   "correta": 0,
+   "fato": "Com Hugh Jackman. Chega à Netflix em dezembro."
+  },
+  {
+   "pergunta": "Quem produziu Alita: Anjo de Combate?",
+   "opcoes": [
+    "James Cameron",
+    "Spielberg",
+    "Peter Jackson"
+   ],
+   "correta": 0,
+   "fato": "O filme é baseado no mangá Gunnm."
+  },
+  {
+   "pergunta": "Quem vive Eunice Paiva em Ainda Estou Aqui?",
+   "opcoes": [
+    "F. Montenegro",
+    "Fernanda Torres",
+    "Glória Pires"
+   ],
+   "correta": 1,
+   "fato": "Ela levou o Globo de Ouro pelo papel."
+  }
+ ],
+ "fala_final": "Comenta sua nota! E se inscreve no canal Curioso em 60s no YouTube!"
+}

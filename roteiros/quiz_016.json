@@ -1,0 +1,39 @@
+{
+ "gancho": "Obras gigantes: acerta?",
+ "fala_gancho": "Três perguntas sobre as maiores obras do mundo. Bora?",
+ "perguntas": [
+  {
+   "pergunta": "Qual canal liga o Mediterrâneo ao Mar Vermelho?",
+   "opcoes": [
+    "Panamá",
+    "Suez",
+    "Kiel"
+   ],
+   "correta": 1,
+   "fato": "Inaugurado em 1869, no Egito."
+  },
+  {
+   "pergunta": "Quantos metros tem o Burj Khalifa?",
+   "opcoes": [
+    "628 m",
+    "728 m",
+    "828 m"
+   ],
+   "correta": 2,
+   "fato": "O prédio mais alto do mundo, em Dubai."
+  },
+  {
+   "pergunta": "A Grande Muralha tem cerca de quantos km?",
+   "opcoes": [
+    "2 mil",
+    "8 mil",
+    "21 mil"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true,
+   "fato_real": "Cerca de 21 mil km, segundo levantamento chinês de 2012."
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve!"
+}

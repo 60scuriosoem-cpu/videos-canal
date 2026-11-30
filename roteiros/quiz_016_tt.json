@@ -1,0 +1,67 @@
+{
+ "gancho": "6 obras gigantes!",
+ "fala_gancho": "Seis perguntas sobre as maiores obras da engenharia. Quantas você acerta?",
+ "perguntas": [
+  {
+   "pergunta": "Qual canal liga o Mediterrâneo ao Mar Vermelho?",
+   "opcoes": [
+    "Panamá",
+    "Suez",
+    "Kiel"
+   ],
+   "correta": 1,
+   "fato": "Inaugurado em 1869, no Egito."
+  },
+  {
+   "pergunta": "Quantos metros tem o Burj Khalifa?",
+   "opcoes": [
+    "628 m",
+    "728 m",
+    "828 m"
+   ],
+   "correta": 2,
+   "fato": "O prédio mais alto do mundo, em Dubai."
+  },
+  {
+   "pergunta": "A Grande Muralha tem cerca de quantos km?",
+   "opcoes": [
+    "2 mil",
+    "8 mil",
+    "21 mil"
+   ],
+   "correta": 2,
+   "fato": "Cerca de 21 mil km, segundo levantamento chinês de 2012."
+  },
+  {
+   "pergunta": "Qual túnel liga a Inglaterra à França?",
+   "opcoes": [
+    "Eurotúnel",
+    "Gotardo",
+    "Seikan"
+   ],
+   "correta": 0,
+   "fato": "São cerca de 50 km, boa parte sob o mar."
+  },
+  {
+   "pergunta": "Em que ano a Golden Gate foi inaugurada?",
+   "opcoes": [
+    "1917",
+    "1937",
+    "1967"
+   ],
+   "correta": 1,
+   "fato": "Foi a ponte pênsil mais longa da época."
+  },
+  {
+   "pergunta": "Qual material de obra o mundo mais usa?",
+   "opcoes": [
+    "Aço",
+    "Madeira",
+    "Concreto"
+   ],
+   "correta": 2,
+   "fato": "Só a água é mais consumida que ele."
+  }
+ ],
+ "fala_final": "Comenta quantas acertou! E procura Curioso em 60s no YouTube pra ver o quiz completo!"
+}
