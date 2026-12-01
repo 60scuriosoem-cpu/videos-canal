@@ -708,5 +708,132 @@
   "buffer_ids": {
    "tt": "6b0d4ebe810110e2f97491db"
   }
+ },
+ {
+  "arquivo": "quiz_019.mp4",
+  "data": "2026-12-01",
+  "tema": "curiosidades gerais (ciência/geografia)",
+  "formato": "reel_completo",
+  "perguntas": [
+   "Qual é a cor do sangue do polvo?",
+   "Qual país tem mais ilhas no mundo?",
+   "Qual fruta é levemente radioativa?"
+  ],
+  "horarios": {
+   "ig": "12:17"
+  },
+  "buffer_ids": {
+   "ig": "6b0ea2a19e1db2469642101d"
+  }
+ },
+ {
+  "arquivo": "quiz_019_tt.mp4",
+  "data": "2026-12-01",
+  "tema": "curiosidades gerais",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual é a cor do sangue do polvo?",
+   "Qual país tem mais ilhas no mundo?",
+   "Qual fruta é levemente radioativa?",
+   "Qual planeta tem o dia mais curto?",
+   "Quantos dentes tem um adulto, com sisos?",
+   "Qual é a montanha mais alta medida da base?"
+  ],
+  "horarios": {
+   "tt": "12:26"
+  },
+  "buffer_ids": {
+   "tt": "6b0ea2a2d5b3e86c0165290e"
+  }
+ },
+ {
+  "arquivo": "quiz_015.mp4",
+  "data": "2026-12-01",
+  "tema": "reuso story",
+  "formato": "ig_story_reuso",
+  "perguntas": [],
+  "horarios": {
+   "ig_story": "13:41"
+  },
+  "buffer_ids": {
+   "ig_story": "6b0ea2a2d5b3e86c01652942"
+  }
+ },
+ {
+  "arquivo": "quiz_018.mp4",
+  "data": "2026-12-01",
+  "tema": "cultura pop (cinema de dezembro)",
+  "formato": "reel_aberto",
+  "perguntas": [
+   "Ultimato desbancou qual filme na bilheteria?",
+   "Que astro de Stranger Things vira Papai Noel?",
+   "Quem estrela a comédia Os Corretores?"
+  ],
+  "horarios": {
+   "ig": "17:52"
+  },
+  "buffer_ids": {
+   "ig": "6b0ea2a445173748ff0fef85"
+  }
+ },
+ {
+  "arquivo": "quiz_018_tt.mp4",
+  "data": "2026-12-01",
+  "tema": "cultura pop (cinema de dezembro)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Ultimato desbancou qual filme na bilheteria?",
+   "Que astro de Stranger Things vira Papai Noel?",
+   "Quem estrela a comédia Os Corretores?",
+   "Que humorista dubla Angry Birds 3?",
+   "Scarlet é do diretor de qual anime?",
+   "Chopper, de One Piece, é qual animal?"
+  ],
+  "horarios": {
+   "tt": "17:44"
+  },
+  "buffer_ids": {
+   "tt": "6b0ea2a3ce33e0c8b19c6a1e"
+  }
+ },
+ {
+  "arquivo": "quiz_020.mp4",
+  "data": "2026-12-01",
+  "tema": "curiosidades (Brasil)",
+  "formato": "short_aberto",
+  "perguntas": [
+   "Qual é o menor estado do Brasil?",
+   "Qual destas capitais fica numa ilha?",
+   "Qual estado tem mais municípios?"
+  ],
+  "horarios": {
+   "tt": "20:49",
+   "yt": "20:54",
+   "ig": "21:03"
+  },
+  "buffer_ids": {
+   "yt": "6b0ea2a5d5b3e86c01652a16",
+   "ig": "6b0ea2a6206a1ab07afc95d4"
+  }
+ },
+ {
+  "arquivo": "quiz_020_tt.mp4",
+  "data": "2026-12-01",
+  "tema": "curiosidades (Brasil)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual é o menor estado do Brasil?",
+   "Qual destas capitais fica numa ilha?",
+   "Qual estado tem mais municípios?",
+   "Qual é o bioma mais extenso do Brasil?",
+   "Fernando de Noronha pertence a qual estado?",
+   "Qual é a capital mais ao norte do Brasil?"
+  ],
+  "horarios": {
+   "tt": "20:49"
+  },
+  "buffer_ids": {
+   "tt": "6b0ea2a5d5b3e86c016529e4"
+  }
  }
 ]

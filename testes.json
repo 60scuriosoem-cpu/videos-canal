@@ -64,13 +64,16 @@
    "variavel": "temas: cultura pop vs curiosidades vs engenharia (teste 2 'Story pro YouTube' adiado: stories/story_youtube_v2.jpg não existe)",
    "versoes": {
     "curiosidades": [
-     "quiz_015 (IG 11:52, completo)"
+     "quiz_015 (IG 11:52, completo)",
+     "quiz_019 (IG 12:17, completo)",
+     "quiz_020 Brasil (YT 20:54 + IG 21:03, aberto)"
     ],
     "engenharia": [
      "quiz_016 (IG 18:07, aberto)"
     ],
     "cultura_pop": [
-     "quiz_017 (IG 21:23, aberto)"
+     "quiz_017 (IG 21:23, aberto)",
+     "quiz_018 (IG 17:52, aberto)"
     ]
    },
    "pendente_revelar": [
@@ -83,9 +86,22 @@
      "de": "quiz_017",
      "resposta": "B) Filme Internacional",
      "revelar_em": "longo_002 (02/12)"
+    },
+    {
+     "de": "quiz_018",
+     "resposta": "A) Fernanda Torres",
+     "revelar_em": "longo_002 (02/12)"
+    },
+    {
+     "de": "quiz_020",
+     "resposta": "A) Minas Gerais (853 municípios)",
+     "revelar_em": "longo_002 (02/12)"
     }
    ],
-   "resultado": null
+   "resultado": null,
+   "parcial_2026-12-01": {
+    "obs": "Métricas de 30/11 ainda não atualizadas no Buffer às 07h. Melhor Reel recente: quiz_014 (Brasil, aberto) 522 views/443 alcance; quiz_013 IG 115, YT 51. TikTok segue sem métricas/0 views. Story YouTube v2 inexistente (404) — não postado."
+   }
   }
  ],
  "fila": [
@@ -93,5 +109,6 @@
   "ganchos",
   "horário manhã vs noite"
  ],
- "obs_limite_youtube": "Buffer recusa 3º post no YouTube em janela móvel de 24h (29/11 16:38 falhou com 28/11 17:47 e 19:03 na janela). Conferir as últimas 24h antes de agendar."
+ "obs_limite_youtube": "Buffer recusa 3º post no YouTube em janela móvel de 24h (29/11 16:38 falhou com 28/11 17:47 e 19:03 na janela). Conferir as últimas 24h antes de agendar.",
+ "obs_limite_youtube_0212": "YT em 01/12: Traço 19:26 + quiz_020 20:54. Em 02/12 o longo_002 deve sair entre 20:55 e 21:20 (janela móvel de 24h), e conferir se a Traço tem post no YT no dia."
 }
