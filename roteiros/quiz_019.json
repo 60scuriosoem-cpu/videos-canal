@@ -1,0 +1,37 @@
+{
+ "gancho": "Isso parece mentira!",
+ "fala_gancho": "Três fatos que parecem mentira, mas são verdade. Bora?",
+ "perguntas": [
+  {
+   "pergunta": "Qual é a cor do sangue do polvo?",
+   "opcoes": [
+    "Azul",
+    "Verde",
+    "Vermelho"
+   ],
+   "correta": 0,
+   "fato": "Por causa do cobre na hemocianina."
+  },
+  {
+   "pergunta": "Qual país tem mais ilhas no mundo?",
+   "opcoes": [
+    "Indonésia",
+    "Suécia",
+    "Filipinas"
+   ],
+   "correta": 1,
+   "fato": "São mais de 267 mil ilhas!"
+  },
+  {
+   "pergunta": "Qual fruta é levemente radioativa?",
+   "opcoes": [
+    "Banana",
+    "Uva",
+    "Maçã"
+   ],
+   "correta": 0,
+   "fato": "Pelo potássio-40. Pode comer sem medo!"
+  }
+ ],
+ "fala_final": "Quer mais? Se inscreve no canal Curioso em 60s no YouTube!"
+}

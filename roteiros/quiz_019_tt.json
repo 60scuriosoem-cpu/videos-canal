@@ -1,0 +1,67 @@
+{
+ "gancho": "Isso parece mentira!",
+ "fala_gancho": "Fatos que parecem mentira, mas são verdade. Bora?",
+ "perguntas": [
+  {
+   "pergunta": "Qual é a cor do sangue do polvo?",
+   "opcoes": [
+    "Azul",
+    "Verde",
+    "Vermelho"
+   ],
+   "correta": 0,
+   "fato": "Por causa do cobre na hemocianina."
+  },
+  {
+   "pergunta": "Qual país tem mais ilhas no mundo?",
+   "opcoes": [
+    "Indonésia",
+    "Suécia",
+    "Filipinas"
+   ],
+   "correta": 1,
+   "fato": "São mais de 267 mil ilhas!"
+  },
+  {
+   "pergunta": "Qual fruta é levemente radioativa?",
+   "opcoes": [
+    "Banana",
+    "Uva",
+    "Maçã"
+   ],
+   "correta": 0,
+   "fato": "Pelo potássio-40. Pode comer sem medo!"
+  },
+  {
+   "pergunta": "Qual planeta tem o dia mais curto?",
+   "opcoes": [
+    "Mercúrio",
+    "Júpiter",
+    "Marte"
+   ],
+   "correta": 1,
+   "fato": "Um dia lá dura cerca de 10 horas."
+  },
+  {
+   "pergunta": "Quantos dentes tem um adulto, com sisos?",
+   "opcoes": [
+    "28",
+    "36",
+    "32"
+   ],
+   "correta": 2,
+   "fato": "São 32 contando os 4 sisos."
+  },
+  {
+   "pergunta": "Qual é a montanha mais alta medida da base?",
+   "opcoes": [
+    "K2",
+    "Mauna Kea",
+    "Everest"
+   ],
+   "correta": 1,
+   "fato": "Tem mais de 10 mil metros, quase tudo no mar."
+  }
+ ],
+ "fala_final": "Quiz completo no YouTube: Curioso em 60s. Se inscreve lá!"
+}

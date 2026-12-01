@@ -1,0 +1,67 @@
+{
+ "gancho": "Só brasileiro raiz acerta",
+ "fala_gancho": "Quiz do Brasil, só pra brasileiro raiz. Quantas você acerta?",
+ "perguntas": [
+  {
+   "pergunta": "Qual é o menor estado do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Alagoas",
+    "Sergipe"
+   ],
+   "correta": 2,
+   "fato": "Tem cerca de 21,9 mil km²."
+  },
+  {
+   "pergunta": "Qual destas capitais fica numa ilha?",
+   "opcoes": [
+    "Florianópolis",
+    "Natal",
+    "Recife"
+   ],
+   "correta": 0,
+   "fato": "São Luís e Vitória também ficam em ilhas!"
+  },
+  {
+   "pergunta": "Qual estado tem mais municípios?",
+   "opcoes": [
+    "Minas Gerais",
+    "Bahia",
+    "São Paulo"
+   ],
+   "correta": 0,
+   "fato": "São 853 municípios."
+  },
+  {
+   "pergunta": "Qual é o bioma mais extenso do Brasil?",
+   "opcoes": [
+    "Cerrado",
+    "Amazônia",
+    "Caatinga"
+   ],
+   "correta": 1,
+   "fato": "Cobre quase metade do território."
+  },
+  {
+   "pergunta": "Fernando de Noronha pertence a qual estado?",
+   "opcoes": [
+    "Rio G. do Norte",
+    "Pernambuco",
+    "Paraíba"
+   ],
+   "correta": 1,
+   "fato": "É um distrito estadual de Pernambuco."
+  },
+  {
+   "pergunta": "Qual é a capital mais ao norte do Brasil?",
+   "opcoes": [
+    "Belém",
+    "Boa Vista",
+    "Macapá"
+   ],
+   "correta": 1,
+   "fato": "Boa Vista fica no hemisfério norte!"
+  }
+ ],
+ "fala_final": "Tem mais no YouTube! Se inscreve no canal Curioso em 60s."
+}

@@ -1,0 +1,39 @@
+{
+ "gancho": "Só brasileiro raiz acerta",
+ "fala_gancho": "Esse é só pra brasileiro raiz. Acerta as três?",
+ "perguntas": [
+  {
+   "pergunta": "Qual é o menor estado do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Alagoas",
+    "Sergipe"
+   ],
+   "correta": 2,
+   "fato": "Tem cerca de 21,9 mil km²."
+  },
+  {
+   "pergunta": "Qual destas capitais fica numa ilha?",
+   "opcoes": [
+    "Florianópolis",
+    "Natal",
+    "Recife"
+   ],
+   "correta": 0,
+   "fato": "São Luís e Vitória também ficam em ilhas!"
+  },
+  {
+   "pergunta": "Qual estado tem mais municípios?",
+   "opcoes": [
+    "Minas Gerais",
+    "Bahia",
+    "São Paulo"
+   ],
+   "correta": 0,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true,
+   "fato_real": "A) Minas Gerais, com 853 municípios."
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve pra não perder!"
+}

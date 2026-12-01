@@ -1,0 +1,67 @@
+{
+ "gancho": "Cinema de dezembro: acerta?",
+ "fala_gancho": "Dezembro no cinema vai ferver. Quantas você acerta?",
+ "perguntas": [
+  {
+   "pergunta": "Ultimato desbancou qual filme na bilheteria?",
+   "opcoes": [
+    "Star Wars",
+    "Titanic",
+    "Avatar"
+   ],
+   "correta": 2,
+   "fato": "Com o relançamento, chegou a US$ 2,92 bilhões."
+  },
+  {
+   "pergunta": "Que astro de Stranger Things vira Papai Noel?",
+   "opcoes": [
+    "Joe Keery",
+    "David Harbour",
+    "Finn Wolfhard"
+   ],
+   "correta": 1,
+   "fato": "Noite Ainda Mais Infeliz estreia dia 3."
+  },
+  {
+   "pergunta": "Quem estrela a comédia Os Corretores?",
+   "opcoes": [
+    "Fernanda Torres",
+    "Glória Pires",
+    "Regina Casé"
+   ],
+   "correta": 0,
+   "fato": "Direção de Andrucha Waddington. Estreia 31/12."
+  },
+  {
+   "pergunta": "Que humorista dubla Angry Birds 3?",
+   "opcoes": [
+    "Whindersson",
+    "Marcelo Adnet",
+    "Paulo Vieira"
+   ],
+   "correta": 1,
+   "fato": "Fábio Porchat também está na dublagem."
+  },
+  {
+   "pergunta": "Scarlet é do diretor de qual anime?",
+   "opcoes": [
+    "Naruto",
+    "Dragon Ball",
+    "Mirai"
+   ],
+   "correta": 2,
+   "fato": "Mamoru Hosoda. Estreia no Brasil em 31/12."
+  },
+  {
+   "pergunta": "Chopper, de One Piece, é qual animal?",
+   "opcoes": [
+    "Urso",
+    "Rena",
+    "Raposa"
+   ],
+   "correta": 1,
+   "fato": "E tem filme dele nos cinemas dia 3!"
+  }
+ ],
+ "fala_final": "Tem quiz completo no YouTube. Procura Curioso em 60s e se inscreve!"
+}

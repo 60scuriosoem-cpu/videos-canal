@@ -1,0 +1,39 @@
+{
+ "gancho": "Cinema de dezembro: acerta?",
+ "fala_gancho": "Dezembro no cinema vai ferver. Você acerta as três?",
+ "perguntas": [
+  {
+   "pergunta": "Ultimato desbancou qual filme na bilheteria?",
+   "opcoes": [
+    "Star Wars",
+    "Titanic",
+    "Avatar"
+   ],
+   "correta": 2,
+   "fato": "Com o relançamento, chegou a US$ 2,92 bilhões."
+  },
+  {
+   "pergunta": "Que astro de Stranger Things vira Papai Noel?",
+   "opcoes": [
+    "Joe Keery",
+    "David Harbour",
+    "Finn Wolfhard"
+   ],
+   "correta": 1,
+   "fato": "Noite Ainda Mais Infeliz estreia dia 3."
+  },
+  {
+   "pergunta": "Quem estrela a comédia Os Corretores?",
+   "opcoes": [
+    "Fernanda Torres",
+    "Glória Pires",
+    "Regina Casé"
+   ],
+   "correta": 0,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true,
+   "fato_real": "A) Fernanda Torres, com direção de Andrucha Waddington."
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve no Curioso em 60s!"
+}
