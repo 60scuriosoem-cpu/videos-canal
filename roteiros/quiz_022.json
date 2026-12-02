@@ -1,0 +1,37 @@
+{
+ "gancho": "Você conhece o Brasil?",
+ "fala_gancho": "Três perguntas sobre o Brasil. Será que você conhece o seu país?",
+ "perguntas": [
+  {
+   "pergunta": "Qual estado faz fronteira com mais países?",
+   "opcoes": [
+    "Acre",
+    "Amazonas",
+    "Roraima"
+   ],
+   "correta": 1,
+   "fato": "Peru, Colômbia e Venezuela: três países!"
+  },
+  {
+   "pergunta": "Qual destes estados NÃO tem Pantanal?",
+   "opcoes": [
+    "Goiás",
+    "Mato Grosso",
+    "Mato Grosso do Sul"
+   ],
+   "correta": 0,
+   "fato": "O Pantanal brasileiro fica só em MT e MS."
+  },
+  {
+   "pergunta": "Qual é a capital do Tocantins?",
+   "opcoes": [
+    "Porto Velho",
+    "Boa Vista",
+    "Palmas"
+   ],
+   "correta": 2,
+   "fato": "Fundada em 1989, é a capital mais jovem do país."
+  }
+ ],
+ "fala_final": "Gostou? Tem quiz novo todo dia no YouTube. Se inscreve no canal Curioso em 60s!"
+}

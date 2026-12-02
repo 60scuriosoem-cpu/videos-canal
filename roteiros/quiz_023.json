@@ -1,0 +1,39 @@
+{
+ "gancho": "Engenharia que parece mentira",
+ "fala_gancho": "Engenharia que parece mentira. Acerta as três?",
+ "perguntas": [
+  {
+   "pergunta": "Quanto a Torre Eiffel pode crescer no verão?",
+   "opcoes": [
+    "1 milímetro",
+    "Até 15 cm",
+    "Até 2 metros"
+   ],
+   "correta": 1,
+   "fato": "O ferro dilata com o calor!"
+  },
+  {
+   "pergunta": "Em quanto tempo ergueram o Empire State?",
+   "opcoes": [
+    "Uns 13 meses",
+    "Uns 10 anos",
+    "Uns 30 anos"
+   ],
+   "correta": 0,
+   "fato": "Ficou pronto em 1931, em cerca de 410 dias."
+  },
+  {
+   "pergunta": "Qual é a ponte mais alta do mundo?",
+   "opcoes": [
+    "Golden Gate",
+    "Viaduto de Millau",
+    "Rio-Niterói"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true,
+   "fato_real": "B) Viaduto de Millau, França, 343 m"
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve no YouTube e confere!"
+}

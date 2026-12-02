@@ -218,7 +218,7 @@ def frame(st, tg, total, lt):
 
 # ---------- montagem (áudio igual ao v1, vídeo direto pro ffmpeg) ----------
 def build(roteiro, out):
-    v1.TMP = TMP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "_tmp2")
+    v1.TMP = TMP = os.environ.get("QUIZ_TMP") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "_tmp2")
     shutil.rmtree(TMP, ignore_errors=True); os.makedirs(TMP)
     tts = v1.tts
     tl = []

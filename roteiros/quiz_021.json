@@ -1,0 +1,39 @@
+{
+ "gancho": "Cinema de dezembro: você manja?",
+ "fala_gancho": "Dezembro chegou com filme grande no cinema. Você manja? Acerta as três?",
+ "perguntas": [
+  {
+   "pergunta": "Quem vive o Doutor Destino no novo Vingadores?",
+   "opcoes": [
+    "Pedro Pascal",
+    "Robert Downey Jr.",
+    "Chris Evans"
+   ],
+   "correta": 1,
+   "fato": "O ex-Homem de Ferro agora é o vilão!"
+  },
+  {
+   "pergunta": "Quem é a protagonista do filme Cinco Júlias?",
+   "opcoes": [
+    "Larissa Manoela",
+    "Maisa",
+    "Jade Picon"
+   ],
+   "correta": 2,
+   "fato": "É a estreia dela como protagonista no cinema."
+  },
+  {
+   "pergunta": "Quem dirige a comédia Os Corretores?",
+   "opcoes": [
+    "Walter Salles",
+    "Andrucha Waddington",
+    "Kleber Mendonça"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true,
+   "fato_real": "B) Andrucha Waddington"
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve no YouTube pra conferir!"
+}
