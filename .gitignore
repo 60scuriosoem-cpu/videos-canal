@@ -1,2 +1,3 @@
 scripts/voz/
 scripts/_tmp/
+__pycache__/
