@@ -1,0 +1,408 @@
+{
+ "gancho": "40 perguntas: quantas você acerta?",
+ "contagem": 5,
+ "fala_gancho": "Antes, as respostas que ficaram em aberto. A Grande Muralha tem cerca de vinte e um mil quilômetros. Ainda Estou Aqui ganhou o Oscar de Filme Internacional, com Fernanda Torres como Eunice Paiva. E o estado com mais municípios é Minas Gerais. Agora, quarenta perguntas. Conta quantas você acerta. Valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Qual planeta é o mais distante do Sol?",
+   "opcoes": [
+    "Netuno",
+    "Urano",
+    "Saturno"
+   ],
+   "correta": 0,
+   "fato": "Netuno leva uns 165 anos pra dar uma volta no Sol."
+  },
+  {
+   "pergunta": "Qual é o continente mais frio do planeta?",
+   "opcoes": [
+    "Ásia",
+    "Antártida",
+    "América do Norte"
+   ],
+   "correta": 1,
+   "fato": "Lá já fez 89 graus negativos, em 1983."
+  },
+  {
+   "pergunta": "Qual é a capital do Egito?",
+   "opcoes": [
+    "Alexandria",
+    "Luxor",
+    "Cairo"
+   ],
+   "correta": 2,
+   "fato": "O Cairo fica às margens do rio Nilo."
+  },
+  {
+   "pergunta": "Que cor surge ao misturar tinta azul e amarela?",
+   "opcoes": [
+    "Verde",
+    "Roxo",
+    "Laranja"
+   ],
+   "correta": 0,
+   "fato": "Azul mais amarelo dá verde."
+  },
+  {
+   "pergunta": "Qual oceano banha o litoral do Brasil?",
+   "opcoes": [
+    "Pacífico",
+    "Atlântico",
+    "Índico"
+   ],
+   "correta": 1,
+   "fato": "São mais de 7 mil km de costa no Atlântico."
+  },
+  {
+   "pergunta": "Qual planeta fica mais perto do Sol?",
+   "opcoes": [
+    "Vênus",
+    "Mercúrio",
+    "Marte"
+   ],
+   "correta": 1,
+   "fato": "Mercúrio dá uma volta no Sol em 88 dias."
+  },
+  {
+   "pergunta": "Quantos minutos dura uma partida de futebol?",
+   "opcoes": [
+    "80",
+    "100",
+    "90"
+   ],
+   "correta": 2,
+   "fato": "Dois tempos de 45, fora os acréscimos."
+  },
+  {
+   "pergunta": "Qual destes instrumentos tem seis cordas?",
+   "opcoes": [
+    "Violão",
+    "Violino",
+    "Cavaquinho"
+   ],
+   "correta": 0,
+   "fato": "Violino e cavaquinho têm quatro."
+  },
+  {
+   "pergunta": "Qual é a fórmula química da água?",
+   "opcoes": [
+    "CO2",
+    "H2O",
+    "O2"
+   ],
+   "correta": 1,
+   "fato": "Dois hidrogênios e um oxigênio."
+  },
+  {
+   "pergunta": "Qual é o maior felino do mundo?",
+   "opcoes": [
+    "Leão",
+    "Onça-pintada",
+    "Tigre"
+   ],
+   "correta": 2,
+   "fato": "O tigre-siberiano pode passar de 300 kg."
+  },
+  {
+   "pergunta": "Qual é a cidade mais populosa do Brasil?",
+   "opcoes": [
+    "São Paulo",
+    "Rio de Janeiro",
+    "Brasília"
+   ],
+   "correta": 0,
+   "fato": "Tem mais de 11 milhões de moradores."
+  },
+  {
+   "pergunta": "Qual é o animal mais alto do mundo?",
+   "opcoes": [
+    "Girafa",
+    "Elefante",
+    "Avestruz"
+   ],
+   "correta": 0,
+   "fato": "Uma girafa adulta pode passar de 5 metros."
+  },
+  {
+   "pergunta": "Em que país fica a Acrópole?",
+   "opcoes": [
+    "Turquia",
+    "Grécia",
+    "Itália"
+   ],
+   "correta": 1,
+   "fato": "Ela fica em Atenas."
+  },
+  {
+   "pergunta": "Qual é a ponte mais alta do mundo?",
+   "opcoes": [
+    "Golden Gate",
+    "Viaduto de Millau",
+    "Rio-Niterói"
+   ],
+   "correta": 1,
+   "fato": "Viaduto de Millau, na França: 343 metros."
+  },
+  {
+   "pergunta": "Qual é o idioma oficial do México?",
+   "opcoes": [
+    "Português",
+    "Inglês",
+    "Espanhol"
+   ],
+   "correta": 2,
+   "fato": "É o país com mais falantes de espanhol."
+  },
+  {
+   "pergunta": "Quantos lados tem um octógono?",
+   "opcoes": [
+    "8",
+    "6",
+    "10"
+   ],
+   "correta": 0,
+   "fato": "Igual à placa de PARE!"
+  },
+  {
+   "pergunta": "Qual vitamina o corpo produz com a luz do sol?",
+   "opcoes": [
+    "Vitamina C",
+    "Vitamina D",
+    "Vitamina A"
+   ],
+   "correta": 1,
+   "fato": "A pele produz vitamina D com o sol."
+  },
+  {
+   "pergunta": "Quantos centímetros tem um metro?",
+   "opcoes": [
+    "10",
+    "1.000",
+    "100"
+   ],
+   "correta": 2,
+   "fato": "Um metro tem 100 centímetros."
+  },
+  {
+   "pergunta": "De que metal são feitas as latinhas de bebida?",
+   "opcoes": [
+    "Ferro",
+    "Cobre",
+    "Alumínio"
+   ],
+   "correta": 2,
+   "fato": "E o Brasil é campeão em reciclar latinhas."
+  },
+  {
+   "pergunta": "Quem pintou o quadro O Grito?",
+   "opcoes": [
+    "Edvard Munch",
+    "Van Gogh",
+    "Picasso"
+   ],
+   "correta": 0,
+   "fato": "Munch era norueguês."
+  },
+  {
+   "pergunta": "Qual é o país mais populoso da África?",
+   "opcoes": [
+    "Egito",
+    "Nigéria",
+    "Etiópia"
+   ],
+   "correta": 1,
+   "fato": "A Nigéria passa de 200 milhões de habitantes."
+  },
+  {
+   "pergunta": "Qual é a capital da Argentina?",
+   "opcoes": [
+    "Córdoba",
+    "Rosário",
+    "Buenos Aires"
+   ],
+   "correta": 2,
+   "fato": "Fica às margens do Rio da Prata."
+  },
+  {
+   "pergunta": "Em que país fica o Monte Fuji?",
+   "opcoes": [
+    "Japão",
+    "China",
+    "Coreia do Sul"
+   ],
+   "correta": 0,
+   "fato": "Tem 3.776 metros de altura."
+  },
+  {
+   "pergunta": "Qual é a capital da Itália?",
+   "opcoes": [
+    "Milão",
+    "Roma",
+    "Veneza"
+   ],
+   "correta": 1,
+   "fato": "Roma é chamada de Cidade Eterna."
+  },
+  {
+   "pergunta": "Quantas horas tem uma semana?",
+   "opcoes": [
+    "148",
+    "168",
+    "172"
+   ],
+   "correta": 1,
+   "fato": "Sete vezes vinte e quatro: 168."
+  },
+  {
+   "pergunta": "Qual é a sigla da agência espacial dos EUA?",
+   "opcoes": [
+    "ESA",
+    "ONU",
+    "NASA"
+   ],
+   "correta": 2,
+   "fato": "A NASA foi criada em 1958."
+  },
+  {
+   "pergunta": "Qual animal é símbolo da Austrália?",
+   "opcoes": [
+    "Canguru",
+    "Panda",
+    "Lhama"
+   ],
+   "correta": 0,
+   "fato": "Ele aparece até no brasão do país."
+  },
+  {
+   "pergunta": "Que planeta tem a Grande Mancha Vermelha?",
+   "opcoes": [
+    "Marte",
+    "Júpiter",
+    "Vênus"
+   ],
+   "correta": 1,
+   "fato": "É uma tempestade maior que a Terra."
+  },
+  {
+   "pergunta": "Quem dirige a comédia Os Corretores?",
+   "opcoes": [
+    "Walter Salles",
+    "Andrucha Waddington",
+    "Kleber Mendonça"
+   ],
+   "correta": 1,
+   "fato": "Andrucha Waddington, com Fernanda Torres no elenco."
+  },
+  {
+   "pergunta": "Qual é o maior país de língua portuguesa?",
+   "opcoes": [
+    "Portugal",
+    "Angola",
+    "Brasil"
+   ],
+   "correta": 2,
+   "fato": "O Brasil passa de 200 milhões de habitantes."
+  },
+  {
+   "pergunta": "Qual é o maior estado do Nordeste em área?",
+   "opcoes": [
+    "Maranhão",
+    "Piauí",
+    "Bahia"
+   ],
+   "correta": 2,
+   "fato": "A Bahia tem mais de 560 mil km²."
+  },
+  {
+   "pergunta": "Qual é a capital de Portugal?",
+   "opcoes": [
+    "Lisboa",
+    "Porto",
+    "Coimbra"
+   ],
+   "correta": 0,
+   "fato": "Lisboa fica na foz do rio Tejo."
+  },
+  {
+   "pergunta": "Qual destes animais é um mamífero?",
+   "opcoes": [
+    "Tubarão",
+    "Golfinho",
+    "Atum"
+   ],
+   "correta": 1,
+   "fato": "O golfinho respira ar e mama quando filhote."
+  },
+  {
+   "pergunta": "Quantos graus tem um ângulo reto?",
+   "opcoes": [
+    "45",
+    "180",
+    "90"
+   ],
+   "correta": 2,
+   "fato": "Um quarto de volta: 90 graus."
+  },
+  {
+   "pergunta": "De qual fruto vem o chocolate?",
+   "opcoes": [
+    "Cacau",
+    "Café",
+    "Baunilha"
+   ],
+   "correta": 0,
+   "fato": "As sementes do cacau viram chocolate."
+  },
+  {
+   "pergunta": "Qual é a cor do círculo da bandeira do Japão?",
+   "opcoes": [
+    "Vermelho",
+    "Amarelo",
+    "Azul"
+   ],
+   "correta": 0,
+   "fato": "O círculo vermelho representa o Sol."
+  },
+  {
+   "pergunta": "Qual é o menor osso do corpo humano?",
+   "opcoes": [
+    "Rótula",
+    "Estribo",
+    "Falange"
+   ],
+   "correta": 1,
+   "fato": "Ele fica dentro do ouvido."
+  },
+  {
+   "pergunta": "Qual gás existe em maior quantidade no ar?",
+   "opcoes": [
+    "Oxigênio",
+    "Gás carbônico",
+    "Nitrogênio"
+   ],
+   "correta": 2,
+   "fato": "O nitrogênio é cerca de 78% do ar."
+  },
+  {
+   "pergunta": "Em que ano o Brasil sediou a Copa pela 2ª vez?",
+   "opcoes": [
+    "2014",
+    "2010",
+    "2018"
+   ],
+   "correta": 0,
+   "fato": "A primeira foi em 1950."
+  },
+  {
+   "pergunta": "Qual país tem o formato de uma bota?",
+   "opcoes": [
+    "Chile",
+    "Itália",
+    "Portugal"
+   ],
+   "correta": 1,
+   "fato": "A Itália parece uma bota no mapa."
+  }
+ ],
+ "fala_final": "Fim do quiz! Se você chegou até aqui, se inscreve no canal Curioso em 60s. Toda quarta e domingo tem quiz completo novo!"
+}

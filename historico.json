@@ -835,5 +835,229 @@
   "buffer_ids": {
    "tt": "6b0ea2a5d5b3e86c016529e4"
   }
+ },
+ {
+  "arquivo": "hist_001.mp4",
+  "data": "2026-12-01",
+  "tema": "Por que a Torre de Pisa não cai?",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "obra",
+   "inclina",
+   "pausa",
+   "perigo",
+   "conserto",
+   "final"
+  ],
+  "horarios": {
+   "ig": "20:47",
+   "tt": "20:56"
+  },
+  "buffer_ids": {
+   "tt": "6b0f51d0c64318af5248abda"
+  },
+  "obs": "registrado em 02/12; YouTube sem vaga em 01/12"
+ },
+ {
+  "arquivo": "quiz_022.mp4",
+  "data": "2026-12-02",
+  "tema": "curiosidades (Brasil)",
+  "formato": "reel_completo",
+  "perguntas": [
+   "Qual estado faz fronteira com mais países?",
+   "Qual destes estados NÃO tem Pantanal?",
+   "Qual é a capital do Tocantins?"
+  ],
+  "horarios": {
+   "ig": "11:47"
+  },
+  "buffer_ids": {
+   "ig": "6b0ff31b7118f0758984ab87"
+  }
+ },
+ {
+  "arquivo": "quiz_022_tt.mp4",
+  "data": "2026-12-02",
+  "tema": "curiosidades (Brasil)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual estado faz fronteira com mais países?",
+   "Qual é o maior rio totalmente brasileiro?",
+   "Qual destes estados NÃO tem Pantanal?",
+   "Em que estado fica Foz do Iguaçu?",
+   "O Encontro das Águas fica perto de qual capital?",
+   "Qual é a capital do Tocantins?"
+  ],
+  "horarios": {
+   "tt": "11:41"
+  },
+  "buffer_ids": {
+   "tt": "6b0ff4ae0234c2341dfeed95"
+  }
+ },
+ {
+  "arquivo": "quiz_023.mp4",
+  "data": "2026-12-02",
+  "tema": "engenharia e construções",
+  "formato": "reel_aberto",
+  "perguntas": [
+   "Quanto a Torre Eiffel pode crescer no verão?",
+   "Em quanto tempo ergueram o Empire State?",
+   "Qual é a ponte mais alta do mundo?"
+  ],
+  "horarios": {
+   "ig": "13:49"
+  },
+  "buffer_ids": {
+   "ig": "6b0ff31bdf958c360537d68a"
+  }
+ },
+ {
+  "arquivo": "quiz_023_tt.mp4",
+  "data": "2026-12-02",
+  "tema": "engenharia e construções",
+  "formato": "tiktok",
+  "perguntas": [
+   "Quanto a Torre Eiffel pode crescer no verão?",
+   "Qual é o túnel ferroviário mais longo do mundo?",
+   "Em quanto tempo ergueram o Empire State?",
+   "Qual é o nome oficial da Ponte Estaiada de SP?",
+   "Qual cidade tem o metrô mais antigo do mundo?",
+   "Qual é a ponte mais alta do mundo?"
+  ],
+  "horarios": {
+   "tt": "13:44"
+  },
+  "buffer_ids": {
+   "tt": "6b0ff4af8029845c565ee482"
+  }
+ },
+ {
+  "arquivo": "quiz_020.mp4",
+  "data": "2026-12-02",
+  "tema": "reuso story",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig_story": "15:23"
+  },
+  "buffer_ids": {
+   "ig_story": "6b0ff31c52e3098307653160"
+  }
+ },
+ {
+  "arquivo": "quiz_021.mp4",
+  "data": "2026-12-02",
+  "tema": "cultura pop (estreias de dezembro)",
+  "formato": "reel_aberto",
+  "perguntas": [
+   "Quem vive o Doutor Destino no novo Vingadores?",
+   "Quem é a protagonista do filme Cinco Júlias?",
+   "Quem dirige a comédia Os Corretores?"
+  ],
+  "horarios": {
+   "ig": "18:52"
+  },
+  "buffer_ids": {
+   "ig": "6b0ff31c8029845c565e1945"
+  }
+ },
+ {
+  "arquivo": "quiz_021_tt.mp4",
+  "data": "2026-12-02",
+  "tema": "cultura pop (estreias de dezembro)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Quem vive o Doutor Destino no novo Vingadores?",
+   "Quem volta como Chani em Duna: Parte Três?",
+   "Quem é a protagonista do filme Cinco Júlias?",
+   "Angry Birds 3 estreia em que dia no Brasil?",
+   "Quem volta como Bravestone em Jumanji?",
+   "Quem dirige a comédia Os Corretores?"
+  ],
+  "horarios": {
+   "tt": "18:59"
+  },
+  "buffer_ids": {
+   "tt": "6b0ff4af7118f075898581a2"
+  }
+ },
+ {
+  "arquivo": "longo_002.mp4",
+  "data": "2026-12-02",
+  "tema": "conhecimentos gerais (40 perguntas; revela quiz_016/017/018/020/021/023)",
+  "formato": "longo",
+  "perguntas": [
+   "Qual planeta é o mais distante do Sol?",
+   "Qual é o continente mais frio do planeta?",
+   "Qual é a capital do Egito?",
+   "Que cor surge ao misturar tinta azul e amarela?",
+   "Qual oceano banha o litoral do Brasil?",
+   "Qual planeta fica mais perto do Sol?",
+   "Quantos minutos dura uma partida de futebol?",
+   "Qual destes instrumentos tem seis cordas?",
+   "Qual é a fórmula química da água?",
+   "Qual é o maior felino do mundo?",
+   "Qual é a cidade mais populosa do Brasil?",
+   "Qual é o animal mais alto do mundo?",
+   "Em que país fica a Acrópole?",
+   "Qual é a ponte mais alta do mundo?",
+   "Qual é o idioma oficial do México?",
+   "Quantos lados tem um octógono?",
+   "Qual vitamina o corpo produz com a luz do sol?",
+   "Quantos centímetros tem um metro?",
+   "De que metal são feitas as latinhas de bebida?",
+   "Quem pintou o quadro O Grito?",
+   "Qual é o país mais populoso da África?",
+   "Qual é a capital da Argentina?",
+   "Em que país fica o Monte Fuji?",
+   "Qual é a capital da Itália?",
+   "Quantas horas tem uma semana?",
+   "Qual é a sigla da agência espacial dos EUA?",
+   "Qual animal é símbolo da Austrália?",
+   "Que planeta tem a Grande Mancha Vermelha?",
+   "Quem dirige a comédia Os Corretores?",
+   "Qual é o maior país de língua portuguesa?",
+   "Qual é o maior estado do Nordeste em área?",
+   "Qual é a capital de Portugal?",
+   "Qual destes animais é um mamífero?",
+   "Quantos graus tem um ângulo reto?",
+   "De qual fruto vem o chocolate?",
+   "Qual é a cor do círculo da bandeira do Japão?",
+   "Qual é o menor osso do corpo humano?",
+   "Qual gás existe em maior quantidade no ar?",
+   "Em que ano o Brasil sediou a Copa pela 2ª vez?",
+   "Qual país tem o formato de uma bota?"
+  ],
+  "horarios": {
+   "yt": "19:37"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "hist_002.mp4",
+  "data": "2026-12-02",
+  "tema": "Por que o céu é azul?",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "luz branca",
+   "espalhamento",
+   "violeta",
+   "pôr do sol",
+   "Lua",
+   "Marte",
+   "final"
+  ],
+  "horarios": {
+   "ig": "21:27",
+   "tt": "21:33",
+   "yt": "21:39"
+  },
+  "buffer_ids": {
+   "ig": "6b0ff31d8d0b249d43bfe3d3",
+   "tt": "6b0ff31e8029845c565e199c",
+   "yt": "6b0ff31e7118f0758984ac67"
+  }
  }
 ]
