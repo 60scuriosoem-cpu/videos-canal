@@ -1,0 +1,67 @@
+{
+ "gancho": "Engenharia que parece mentira",
+ "fala_gancho": "Cinco perguntas de engenharia que parecem mentira. Valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Quanto a Torre Eiffel pode crescer no verão?",
+   "opcoes": [
+    "1 milímetro",
+    "Até 15 cm",
+    "Até 2 metros"
+   ],
+   "correta": 1,
+   "fato": "O ferro dilata com o calor!"
+  },
+  {
+   "pergunta": "Qual é o túnel ferroviário mais longo do mundo?",
+   "opcoes": [
+    "Eurotúnel",
+    "Seikan",
+    "São Gotardo"
+   ],
+   "correta": 2,
+   "fato": "Na Suíça, com cerca de 57 km."
+  },
+  {
+   "pergunta": "Em quanto tempo ergueram o Empire State?",
+   "opcoes": [
+    "Uns 13 meses",
+    "Uns 10 anos",
+    "Uns 30 anos"
+   ],
+   "correta": 0,
+   "fato": "Ficou pronto em 1931, em cerca de 410 dias."
+  },
+  {
+   "pergunta": "Qual é o nome oficial da Ponte Estaiada de SP?",
+   "opcoes": [
+    "Octavio Frias",
+    "Rio Branco",
+    "Anhangabaú"
+   ],
+   "correta": 0,
+   "fato": "Inaugurada em 2008, tem um mastro em X."
+  },
+  {
+   "pergunta": "Qual cidade tem o metrô mais antigo do mundo?",
+   "opcoes": [
+    "Paris",
+    "Londres",
+    "Nova York"
+   ],
+   "correta": 1,
+   "fato": "O metrô de Londres abriu em 1863."
+  },
+  {
+   "pergunta": "Qual é a ponte mais alta do mundo?",
+   "opcoes": [
+    "Golden Gate",
+    "Viaduto de Millau",
+    "Rio-Niterói"
+   ],
+   "correta": 1,
+   "fato": "Viaduto de Millau, na França: 343 metros."
+  }
+ ],
+ "fala_final": "Tem muito mais no YouTube, no canal Curioso em 60s. Se inscreve!"
+}

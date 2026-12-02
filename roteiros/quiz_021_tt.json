@@ -1,0 +1,67 @@
+{
+ "gancho": "Cinema de dezembro: você manja?",
+ "fala_gancho": "Quiz do cinema de dezembro. Cinco perguntas, quantas você acerta?",
+ "perguntas": [
+  {
+   "pergunta": "Quem vive o Doutor Destino no novo Vingadores?",
+   "opcoes": [
+    "Pedro Pascal",
+    "Robert Downey Jr.",
+    "Chris Evans"
+   ],
+   "correta": 1,
+   "fato": "O ex-Homem de Ferro agora é o vilão!"
+  },
+  {
+   "pergunta": "Quem volta como Chani em Duna: Parte Três?",
+   "opcoes": [
+    "Florence Pugh",
+    "Zendaya",
+    "Anya Taylor-Joy"
+   ],
+   "correta": 1,
+   "fato": "Ao lado de Timothée Chalamet de novo."
+  },
+  {
+   "pergunta": "Quem é a protagonista do filme Cinco Júlias?",
+   "opcoes": [
+    "Larissa Manoela",
+    "Maisa",
+    "Jade Picon"
+   ],
+   "correta": 2,
+   "fato": "É a estreia dela como protagonista no cinema."
+  },
+  {
+   "pergunta": "Angry Birds 3 estreia em que dia no Brasil?",
+   "opcoes": [
+    "25 de dezembro",
+    "31 de dezembro",
+    "1º de janeiro"
+   ],
+   "correta": 1,
+   "fato": "Chega no último dia do ano!"
+  },
+  {
+   "pergunta": "Quem volta como Bravestone em Jumanji?",
+   "opcoes": [
+    "Vin Diesel",
+    "Jason Momoa",
+    "Dwayne Johnson"
+   ],
+   "correta": 2,
+   "fato": "Com Jack Black e Karen Gillan também!"
+  },
+  {
+   "pergunta": "Quem dirige a comédia Os Corretores?",
+   "opcoes": [
+    "Walter Salles",
+    "Andrucha Waddington",
+    "Kleber Mendonça"
+   ],
+   "correta": 1,
+   "fato": "Andrucha Waddington, com Fernanda Torres no elenco."
+  }
+ ],
+ "fala_final": "Tem quiz completo no YouTube, no canal Curioso em 60s. Se inscreve lá!"
+}

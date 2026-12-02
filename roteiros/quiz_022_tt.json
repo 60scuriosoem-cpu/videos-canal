@@ -1,0 +1,67 @@
+{
+ "gancho": "Você conhece o Brasil?",
+ "fala_gancho": "Cinco perguntas sobre o Brasil. Quantas você acerta?",
+ "perguntas": [
+  {
+   "pergunta": "Qual estado faz fronteira com mais países?",
+   "opcoes": [
+    "Acre",
+    "Amazonas",
+    "Roraima"
+   ],
+   "correta": 1,
+   "fato": "Peru, Colômbia e Venezuela: três países!"
+  },
+  {
+   "pergunta": "Qual é o maior rio totalmente brasileiro?",
+   "opcoes": [
+    "São Francisco",
+    "Tocantins",
+    "Paraíba do Sul"
+   ],
+   "correta": 0,
+   "fato": "O Velho Chico nasce em Minas Gerais."
+  },
+  {
+   "pergunta": "Qual destes estados NÃO tem Pantanal?",
+   "opcoes": [
+    "Goiás",
+    "Mato Grosso",
+    "Mato Grosso do Sul"
+   ],
+   "correta": 0,
+   "fato": "O Pantanal brasileiro fica só em MT e MS."
+  },
+  {
+   "pergunta": "Em que estado fica Foz do Iguaçu?",
+   "opcoes": [
+    "Santa Catarina",
+    "Paraná",
+    "Mato Grosso do Sul"
+   ],
+   "correta": 1,
+   "fato": "As Cataratas ficam na divisa com a Argentina."
+  },
+  {
+   "pergunta": "O Encontro das Águas fica perto de qual capital?",
+   "opcoes": [
+    "Belém",
+    "Manaus",
+    "Macapá"
+   ],
+   "correta": 1,
+   "fato": "Os rios Negro e Solimões correm lado a lado."
+  },
+  {
+   "pergunta": "Qual é a capital do Tocantins?",
+   "opcoes": [
+    "Porto Velho",
+    "Boa Vista",
+    "Palmas"
+   ],
+   "correta": 2,
+   "fato": "Fundada em 1989, é a capital mais jovem do país."
+  }
+ ],
+ "fala_final": "Quer mais? O quiz completo tá no YouTube, no Curioso em 60s. Se inscreve!"
+}
