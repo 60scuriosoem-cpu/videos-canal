@@ -1032,7 +1032,9 @@
   "horarios": {
    "yt": "19:37"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "yt": "6b0ff93acff421dcd022c82b"
+  }
  },
  {
   "arquivo": "hist_002.mp4",
