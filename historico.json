@@ -1061,5 +1061,168 @@
    "tt": "6b0ff31e8029845c565e199c",
    "yt": "6b0ff31e7118f0758984ac67"
   }
+ },
+ {
+  "arquivo": "quiz_024.mp4",
+  "data": "2026-12-03",
+  "tema": "cultura pop (série Harry Potter HBO, estreia 25/12)",
+  "formato": "reel_aberto",
+  "perguntas": [
+   "Quem vive Harry na nova série da HBO?",
+   "Quando estreia a série de Harry Potter?",
+   "Quem vive Dumbledore na série?"
+  ],
+  "horarios": {
+   "ig": "08:17"
+  },
+  "buffer_ids": {
+   "ig": "6b1147659a67767a82a4037d"
+  }
+ },
+ {
+  "arquivo": "quiz_024_tt.mp4",
+  "data": "2026-12-03",
+  "tema": "cultura pop (série Harry Potter HBO)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Quem vive Harry na nova série da HBO?",
+   "Quando estreia a série de Harry Potter?",
+   "A 1ª temporada adapta qual livro?",
+   "Quem vive Hagrid na nova série?",
+   "Quem vive o professor Snape?",
+   "Quantos episódios tem a 1ª temporada?"
+  ],
+  "horarios": {
+   "tt": "08:26"
+  },
+  "buffer_ids": {
+   "tt": "6b11476682c28bcb3ae8a637"
+  }
+ },
+ {
+  "arquivo": "quiz_026.mp4",
+  "data": "2026-12-03",
+  "tema": "curiosidades (animais/corpo)",
+  "formato": "reel_aberto",
+  "perguntas": [
+   "O tigre tem listras também na…",
+   "Qual destes animais não consegue pular?",
+   "Quanto sangue tem um adulto, mais ou menos?"
+  ],
+  "horarios": {
+   "ig": "12:43"
+  },
+  "buffer_ids": {
+   "ig": "6b114768d954e760aeaf75d8"
+  }
+ },
+ {
+  "arquivo": "quiz_026_tt.mp4",
+  "data": "2026-12-03",
+  "tema": "curiosidades (animais/corpo)",
+  "formato": "tiktok",
+  "perguntas": [
+   "O tigre tem listras também na…",
+   "Qual destes animais não consegue pular?",
+   "Quanto sangue tem um adulto, mais ou menos?",
+   "Onde fica o coração do camarão?",
+   "Que animal tem a língua azul-escura?",
+   "Que animal dorme com metade do cérebro?"
+  ],
+  "horarios": {
+   "tt": "12:36"
+  },
+  "buffer_ids": {
+   "tt": "6b114767a89de4ba5f54567b"
+  }
+ },
+ {
+  "arquivo": "quiz_022.mp4",
+  "data": "2026-12-03",
+  "tema": "reuso story (melhor Reel de 02/12: 125 views, 8,8 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig_story": "14:31"
+  },
+  "buffer_ids": {
+   "ig_story": "6b1147699a67767a82a406d7"
+  }
+ },
+ {
+  "arquivo": "quiz_023_tt.mp4",
+  "data": "2026-12-03",
+  "tema": "engenharia (repost: falhou no TikTok em 02/12)",
+  "formato": "tiktok_repost",
+  "horarios": {
+   "tt": "17:51"
+  },
+  "buffer_ids": {
+   "tt": "6b11476aed0b1b1680f04b76"
+  }
+ },
+ {
+  "arquivo": "hist_003.mp4",
+  "data": "2026-12-03",
+  "tema": "Como o navio sobe 26 m no Canal do Panamá (eclusas)",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "atalho",
+   "lago",
+   "eclusa",
+   "degraus",
+   "gravidade",
+   "agua",
+   "final"
+  ],
+  "horarios": {
+   "ig": "19:46",
+   "tt": "19:53",
+   "yt": "20:02"
+  },
+  "buffer_ids": {
+   "ig": "6b11476ad954e760aeaf76bf",
+   "tt": "6b11476ba89de4ba5f54586b",
+   "yt": "6b11476cd954e760aeaf779f"
+  }
+ },
+ {
+  "arquivo": "quiz_025.mp4",
+  "data": "2026-12-03",
+  "tema": "curiosidades (Brasil)",
+  "formato": "reel_completo",
+  "perguntas": [
+   "Qual capital é cortada pela Linha do Equador?",
+   "Qual é o maior município do Brasil em área?",
+   "Quantos fusos horários tem o Brasil?"
+  ],
+  "horarios": {
+   "ig": "22:04",
+   "yt": "22:11"
+  },
+  "buffer_ids": {
+   "ig": "6b11476ded0b1b1680f04d0c",
+   "yt": "6b11476ea89de4ba5f545975"
+  }
+ },
+ {
+  "arquivo": "quiz_025_tt.mp4",
+  "data": "2026-12-03",
+  "tema": "curiosidades (Brasil)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual capital é cortada pela Linha do Equador?",
+   "Qual é o maior município do Brasil em área?",
+   "Quantos fusos horários tem o Brasil?",
+   "Em que estado fica a Chapada Diamantina?",
+   "Em que estado fica o Jalapão?",
+   "Em que estado fica a cidade de Gramado?"
+  ],
+  "horarios": {
+   "tt": "21:57"
+  },
+  "buffer_ids": {
+   "tt": "6b11476ded0b1b1680f04ca0"
+  }
  }
 ]

@@ -118,12 +118,16 @@
    "versoes": {
     "historinha": [
      "hist_001 (01/12 IG 20:47: 141 views, 14,0 s médios)",
-     "hist_002 céu azul (02/12 IG 21:27, TT 21:33, YT 21:39)"
+     "hist_002 céu azul (02/12 IG 21:27, TT 21:33, YT 21:39)",
+     "hist_003 Canal do Panamá (03/12 IG 19:46, TT 19:53, YT 20:02)"
     ],
     "quiz": [
      "quiz_021 pop aberto (IG 18:52)",
      "quiz_022 Brasil completo (IG 11:47)",
-     "quiz_023 engenharia aberto (IG 13:49)"
+     "quiz_023 engenharia aberto (IG 13:49)",
+     "quiz_024 pop aberto (IG 08:17)",
+     "quiz_026 curiosidades aberto (IG 12:43)",
+     "quiz_025 Brasil completo (IG 22:04, YT 22:11)"
     ]
    },
    "pendente_revelar": [
@@ -136,6 +140,16 @@
      "de": "quiz_023",
      "resposta": "B) Viaduto de Millau",
      "revelar_em": "longo_002 pergunta 14 (mesmo dia)"
+    },
+    {
+     "de": "quiz_024",
+     "resposta": "B) John Lithgow",
+     "revelar_em": "longo_003 (domingo 06/12)"
+    },
+    {
+     "de": "quiz_026",
+     "resposta": "B) Uns 5 litros",
+     "revelar_em": "longo_003 (domingo 06/12)"
     }
    ],
    "linha_base": {
@@ -144,7 +158,11 @@
     "quiz_020_ig_views": 162,
     "quiz_020_avg_s": 6.9
    },
-   "resultado": null
+   "resultado": null,
+   "parcial_2026-12-03": {
+    "obs": "IG (Buffer, 03/12 08h): hist_001 Torre de Pisa 143 views, 13,8 s médios (melhor retenção do canal); quiz Brasil quiz_020 179 views/7,3 s, quiz_022 125/8,8 s; cultura pop quiz_017 129/2,0 s. Posts da noite de 02/12 (quiz_021, hist_002) ainda sem métricas completas. YT: quiz_020 199 views (melhor Short), Traço 38; longo_002 e hist_002 sem métricas ainda. TikTok: 1 view no total em todos os posts; quiz_023_tt falhou (erro desconhecido) e foi reagendado hoje 17:51.",
+    "tendencia": "historinha segura o público ~2x mais tempo que o quiz; views parecidas. Decisão final em 04/12."
+   }
   }
  ],
  "fila": [
@@ -154,5 +172,6 @@
  ],
  "obs_limite_youtube": "Buffer recusa 3º post no YouTube em janela móvel de 24h (29/11 16:38 falhou com 28/11 17:47 e 19:03 na janela). Conferir as últimas 24h antes de agendar.",
  "obs_limite_youtube_0212": "YT em 01/12: Traço 19:26 + quiz_020 20:54. Em 02/12 o longo_002 deve sair entre 20:55 e 21:20 (janela móvel de 24h), e conferir se a Traço tem post no YT no dia.",
- "obs_limite_youtube_0312": "YT em 02/12: longo_002 19:37 + hist_002 21:39. Em 03/12 o 1º post no YT só depois de 19:40 e o 2º depois de 21:41 (janela móvel de 24h)."
+ "obs_limite_youtube_0312": "YT em 02/12: longo_002 19:37 + hist_002 21:39. Em 03/12 o 1º post no YT só depois de 19:40 e o 2º depois de 21:41 (janela móvel de 24h).",
+ "obs_limite_youtube_0412": "YT em 03/12: hist_003 20:02 + quiz_025 22:11. Em 04/12 o 1º post no YT só depois de 20:04 e o 2º depois de 22:13 (janela móvel de 24h)."
 }
