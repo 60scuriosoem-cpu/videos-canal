@@ -1,0 +1,39 @@
+{
+ "gancho": "Quiz da série de Harry Potter",
+ "fala_gancho": "A série de Harry Potter tá chegando! Três perguntas: você tá por dentro?",
+ "perguntas": [
+  {
+   "pergunta": "Quem vive Harry na nova série da HBO?",
+   "opcoes": [
+    "Dominic McLaughlin",
+    "Tom Holland",
+    "Finn Wolfhard"
+   ],
+   "correta": 0,
+   "fato": "Hermione é Arabella Stanton; Rony, Alastair Stout."
+  },
+  {
+   "pergunta": "Quando estreia a série de Harry Potter?",
+   "opcoes": [
+    "25 de dezembro",
+    "1º de janeiro",
+    "14 de fevereiro"
+   ],
+   "correta": 0,
+   "fato": "Estreia de Natal na HBO Max!"
+  },
+  {
+   "pergunta": "Quem vive Dumbledore na série?",
+   "opcoes": [
+    "Nick Frost",
+    "John Lithgow",
+    "Paapa Essiedu"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true,
+   "fato_real": "B) John Lithgow"
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve no YouTube Curioso em 60s!"
+}

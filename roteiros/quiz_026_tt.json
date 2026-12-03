@@ -1,0 +1,67 @@
+{
+ "gancho": "Curiosidades que parecem mentira",
+ "fala_gancho": "Seis curiosidades que parecem mentira. Quantas você sabia?",
+ "perguntas": [
+  {
+   "pergunta": "O tigre tem listras também na…",
+   "opcoes": [
+    "Pele",
+    "Língua",
+    "Unha"
+   ],
+   "correta": 0,
+   "fato": "Raspado, o pelo mostraria as listras na pele."
+  },
+  {
+   "pergunta": "Qual destes animais não consegue pular?",
+   "opcoes": [
+    "Canguru",
+    "Elefante",
+    "Cabra"
+   ],
+   "correta": 1,
+   "fato": "Pesado demais: sempre tem um pé no chão."
+  },
+  {
+   "pergunta": "Quanto sangue tem um adulto, mais ou menos?",
+   "opcoes": [
+    "Uns 2 litros",
+    "Uns 5 litros",
+    "Uns 10 litros"
+   ],
+   "correta": 1,
+   "fato": "Cerca de 5 litros circulando sem parar."
+  },
+  {
+   "pergunta": "Onde fica o coração do camarão?",
+   "opcoes": [
+    "Na cauda",
+    "Na cabeça",
+    "Nas patas"
+   ],
+   "correta": 1,
+   "fato": "Fica na parte da frente, junto à cabeça."
+  },
+  {
+   "pergunta": "Que animal tem a língua azul-escura?",
+   "opcoes": [
+    "Girafa",
+    "Zebra",
+    "Leão"
+   ],
+   "correta": 0,
+   "fato": "Cientistas acham que protege do sol."
+  },
+  {
+   "pergunta": "Que animal dorme com metade do cérebro?",
+   "opcoes": [
+    "Golfinho",
+    "Coruja",
+    "Cavalo"
+   ],
+   "correta": 0,
+   "fato": "A outra metade fica alerta para respirar."
+  }
+ ],
+ "fala_final": "Mais curiosidades no YouTube, canal Curioso em 60s. Se inscreve pra não perder!"
+}

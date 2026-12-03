@@ -1,0 +1,67 @@
+{
+ "gancho": "Quiz da série de Harry Potter",
+ "fala_gancho": "A série de Harry Potter estreia no Natal. Seis perguntas: quantas você sabe?",
+ "perguntas": [
+  {
+   "pergunta": "Quem vive Harry na nova série da HBO?",
+   "opcoes": [
+    "Dominic McLaughlin",
+    "Tom Holland",
+    "Finn Wolfhard"
+   ],
+   "correta": 0,
+   "fato": "Hermione é Arabella Stanton; Rony, Alastair Stout."
+  },
+  {
+   "pergunta": "Quando estreia a série de Harry Potter?",
+   "opcoes": [
+    "25 de dezembro",
+    "1º de janeiro",
+    "14 de fevereiro"
+   ],
+   "correta": 0,
+   "fato": "Estreia de Natal na HBO Max!"
+  },
+  {
+   "pergunta": "A 1ª temporada adapta qual livro?",
+   "opcoes": [
+    "Pedra Filosofal",
+    "Cálice de Fogo",
+    "Prisioneiro"
+   ],
+   "correta": 0,
+   "fato": "A ideia é uma temporada por livro."
+  },
+  {
+   "pergunta": "Quem vive Hagrid na nova série?",
+   "opcoes": [
+    "John Lithgow",
+    "Nick Frost",
+    "Daniel Rigby"
+   ],
+   "correta": 1,
+   "fato": "O ator inglês de Todo Mundo Quase Morto."
+  },
+  {
+   "pergunta": "Quem vive o professor Snape?",
+   "opcoes": [
+    "Paapa Essiedu",
+    "Nick Frost",
+    "Lox Pratt"
+   ],
+   "correta": 0,
+   "fato": "Lox Pratt é o Draco Malfoy."
+  },
+  {
+   "pergunta": "Quantos episódios tem a 1ª temporada?",
+   "opcoes": [
+    "5",
+    "8",
+    "12"
+   ],
+   "correta": 1,
+   "fato": "Oito episódios para a Pedra Filosofal."
+  }
+ ],
+ "fala_final": "Quiz completo e muito mais no YouTube. Procura Curioso em 60s e se inscreve!"
+}

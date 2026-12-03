@@ -1,0 +1,39 @@
+{
+ "gancho": "Curiosidades que parecem mentira",
+ "fala_gancho": "Três curiosidades que parecem mentira. Você sabe as respostas?",
+ "perguntas": [
+  {
+   "pergunta": "O tigre tem listras também na…",
+   "opcoes": [
+    "Pele",
+    "Língua",
+    "Unha"
+   ],
+   "correta": 0,
+   "fato": "Raspado, o pelo mostraria as listras na pele."
+  },
+  {
+   "pergunta": "Qual destes animais não consegue pular?",
+   "opcoes": [
+    "Canguru",
+    "Elefante",
+    "Cabra"
+   ],
+   "correta": 1,
+   "fato": "Pesado demais: sempre tem um pé no chão."
+  },
+  {
+   "pergunta": "Quanto sangue tem um adulto, mais ou menos?",
+   "opcoes": [
+    "Uns 2 litros",
+    "Uns 5 litros",
+    "Uns 10 litros"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true,
+   "fato_real": "B) Uns 5 litros"
+  }
+ ],
+ "fala_final": "A resposta da última tá no quiz completo do canal. Se inscreve no YouTube!"
+}

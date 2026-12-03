@@ -1,0 +1,67 @@
+{
+ "gancho": "Brasil que pouca gente sabe",
+ "fala_gancho": "Seis perguntas sobre o Brasil. Será que você gabarita?",
+ "perguntas": [
+  {
+   "pergunta": "Qual capital é cortada pela Linha do Equador?",
+   "opcoes": [
+    "Macapá",
+    "Belém",
+    "São Luís"
+   ],
+   "correta": 0,
+   "fato": "Tem até o monumento Marco Zero do Equador."
+  },
+  {
+   "pergunta": "Qual é o maior município do Brasil em área?",
+   "opcoes": [
+    "Manaus",
+    "Altamira",
+    "Corumbá"
+   ],
+   "correta": 1,
+   "fato": "No Pará, com mais de 159 mil km²."
+  },
+  {
+   "pergunta": "Quantos fusos horários tem o Brasil?",
+   "opcoes": [
+    "Dois",
+    "Três",
+    "Quatro"
+   ],
+   "correta": 2,
+   "fato": "Contando as ilhas, como Fernando de Noronha."
+  },
+  {
+   "pergunta": "Em que estado fica a Chapada Diamantina?",
+   "opcoes": [
+    "Bahia",
+    "Minas Gerais",
+    "Goiás"
+   ],
+   "correta": 0,
+   "fato": "No coração da Bahia."
+  },
+  {
+   "pergunta": "Em que estado fica o Jalapão?",
+   "opcoes": [
+    "Bahia",
+    "Tocantins",
+    "Piauí"
+   ],
+   "correta": 1,
+   "fato": "Dunas, fervedouros e cachoeiras."
+  },
+  {
+   "pergunta": "Em que estado fica a cidade de Gramado?",
+   "opcoes": [
+    "Santa Catarina",
+    "Rio Grande do Sul",
+    "Paraná"
+   ],
+   "correta": 1,
+   "fato": "Famosa pelo Natal Luz na Serra Gaúcha."
+  }
+ ],
+ "fala_final": "Tem quiz novo todo dia no YouTube. Se inscreve no canal Curioso em 60s!"
+}
