@@ -1224,5 +1224,160 @@
   "buffer_ids": {
    "tt": "6b11476ded0b1b1680f04ca0"
   }
+ },
+ {
+  "arquivo": "quiz_027.mp4",
+  "data": "2026-12-04",
+  "tema": "cultura pop (Netflix dezembro)",
+  "formato": "reel_aberto",
+  "gancho": "desafio",
+  "perguntas": [
+   "A nova série Orgulho e Preconceito adapta quem?",
+   "Quem vive o Sr. Darcy na série da Netflix?",
+   "Quem estrela a comédia Dia Ruim, de 11/12?"
+  ],
+  "horarios": {
+   "ig": "13:07"
+  },
+  "buffer_ids": {
+   "ig": "6b1296ee12ffb28ae13b7d4d"
+  }
+ },
+ {
+  "arquivo": "quiz_027_tt.mp4",
+  "data": "2026-12-04",
+  "tema": "cultura pop (Netflix dezembro)",
+  "formato": "tiktok",
+  "perguntas": [
+   "A nova série Orgulho e Preconceito adapta quem?",
+   "Quem vive o Sr. Darcy na série da Netflix?",
+   "Quem estrela a comédia Dia Ruim, de 11/12?",
+   "A série nacional Rauls é parceria com quem?",
+   "A última temporada de Emily em Paris passa por…",
+   "O Primeiro Homem mostra a preparação de quem?"
+  ],
+  "horarios": {
+   "tt": "12:58"
+  },
+  "buffer_ids": {
+   "tt": "6b1296ed6e4a4454e3ae6f3d"
+  }
+ },
+ {
+  "arquivo": "quiz_026.mp4",
+  "data": "2026-12-04",
+  "tema": "reuso story (melhor Reel de 03/12: 63 views, 9,6 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig_story": "15:02"
+  },
+  "buffer_ids": {
+   "ig_story": "6b1296efc5f2114be6a8f2cf"
+  }
+ },
+ {
+  "arquivo": "quiz_028.mp4",
+  "data": "2026-12-04",
+  "tema": "curiosidades gerais (ciência)",
+  "formato": "reel_completo",
+  "gancho": "curiosidade",
+  "perguntas": [
+   "Por que a maçã boia na água?",
+   "O que é mais quente que a superfície do Sol?",
+   "Qual parte do corpo não tem vasos sanguíneos?"
+  ],
+  "horarios": {
+   "ig": "17:43"
+  },
+  "buffer_ids": {
+   "ig": "6b1296efd2344030d8ccecbb"
+  }
+ },
+ {
+  "arquivo": "quiz_028_tt.mp4",
+  "data": "2026-12-04",
+  "tema": "curiosidades gerais (ciência)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Por que a maçã boia na água?",
+   "O que é mais quente que a superfície do Sol?",
+   "Qual parte do corpo não tem vasos sanguíneos?",
+   "Qual metal é o mais comum na crosta da Terra?",
+   "Onde o som viaja mais rápido?",
+   "De que cor é a luz do Sol, de verdade?"
+  ],
+  "horarios": {
+   "tt": "17:52"
+  },
+  "buffer_ids": {
+   "tt": "6b1296f0a70c372f940b39cf"
+  }
+ },
+ {
+  "arquivo": "hist_004.mp4",
+  "data": "2026-12-04",
+  "tema": "Por que a pipoca estoura?",
+  "formato": "historinha",
+  "cenas": [
+   "gancho antes/depois",
+   "água escondida",
+   "vapor",
+   "pressão 10x",
+   "180 °C crack",
+   "pulo de mola 0,02 s",
+   "barulho = vapor",
+   "final YouTube"
+  ],
+  "horarios": {
+   "ig": "19:59",
+   "tt": "20:06",
+   "yt": "20:14"
+  },
+  "buffer_ids": {
+   "ig": "6b1296f1a70c372f940b3a40",
+   "tt": "6b1296f1a70c372f940b3a7e",
+   "yt": "6b1296f2a70c372f940b3af5"
+  }
+ },
+ {
+  "arquivo": "quiz_029.mp4",
+  "data": "2026-12-04",
+  "tema": "engenharia e construções",
+  "formato": "short_aberto",
+  "gancho": "desafio",
+  "perguntas": [
+   "O Cristo Redentor é coberto por qual pedra?",
+   "Por que pontes têm juntas de dilatação?",
+   "Em que ano começou a obra da Sagrada Família?"
+  ],
+  "horarios": {
+   "ig": "22:06",
+   "yt": "22:19"
+  },
+  "buffer_ids": {
+   "ig": "6b1296f3c5f2114be6a8f3cf",
+   "yt": "6b1296f4ab1784d8815fd785"
+  }
+ },
+ {
+  "arquivo": "quiz_029_tt.mp4",
+  "data": "2026-12-04",
+  "tema": "engenharia e construções",
+  "formato": "tiktok",
+  "perguntas": [
+   "O Cristo Redentor é coberto por qual pedra?",
+   "Por que pontes têm juntas de dilatação?",
+   "Em que ano começou a obra da Sagrada Família?",
+   "O Elevador Lacerda fica em qual cidade?",
+   "A Ponte JK, de três arcos, fica onde?",
+   "Itaipu fica na fronteira com qual país?",
+   "O Elevador Lacerda tem cerca de quantos metros?"
+  ],
+  "horarios": {
+   "tt": "22:13"
+  },
+  "buffer_ids": {
+   "tt": "6b1296f4a70c372f940b3c4c"
+  }
  }
 ]

@@ -158,20 +158,53 @@
     "quiz_020_ig_views": 162,
     "quiz_020_avg_s": 6.9
    },
-   "resultado": null,
+   "resultado": {
+    "data": "2026-12-04",
+    "obs": "IG (Buffer, 04/12 07h): historinhas hist_001 141 views/14,0 s, hist_002 115/1,9 s, hist_003 23/7,1 s (ainda fresco) → média das 2 maduras 128 views. Quizzes do mesmo período: quiz_022 126/8,8 s, quiz_021 125/1,5 s, quiz_026 63/9,6 s, quiz_023 35/3,7 s, quiz_024 30/1,7 s → média 76. YT: hist_002 23 views; quizzes 0–7 nas primeiras horas. Inscritos YT seguem 2 (Metricool); TikTok 0 views/0 seguidores.",
+    "decisao": "Historinha vence (≈1,7x views no IG, retenção maior). Mantida todo dia com a 1ª vaga do YouTube; quizzes continuam (3/dia) mas o Reel de pior tema (cultura pop, retenção ~1,5–2 s) passa a ter gancho mais forte. Considerar 2 historinhas/dia se o próximo ciclo confirmar."
+   },
    "parcial_2026-12-03": {
     "obs": "IG (Buffer, 03/12 08h): hist_001 Torre de Pisa 143 views, 13,8 s médios (melhor retenção do canal); quiz Brasil quiz_020 179 views/7,3 s, quiz_022 125/8,8 s; cultura pop quiz_017 129/2,0 s. Posts da noite de 02/12 (quiz_021, hist_002) ainda sem métricas completas. YT: quiz_020 199 views (melhor Short), Traço 38; longo_002 e hist_002 sem métricas ainda. TikTok: 1 view no total em todos os posts; quiz_023_tt falhou (erro desconhecido) e foi reagendado hoje 17:51.",
     "tendencia": "historinha segura o público ~2x mais tempo que o quiz; views parecidas. Decisão final em 04/12."
    }
+  },
+  {
+   "inicio": "2026-12-04",
+   "fim_previsto": "2026-12-06",
+   "variavel": "ganchos: DESAFIO (\"Só quem X acerta as 3\") vs CURIOSIDADE (pergunta intrigante direta: \"Por que a maçã boia?\")",
+   "versoes": {
+    "desafio": [
+     "quiz_027 pop (IG 13:07)",
+     "quiz_029 engenharia (IG 22:06, YT 22:19)"
+    ],
+    "curiosidade": [
+     "quiz_028 curiosidades (IG 17:43)"
+    ]
+   },
+   "metrica": "views e tempo médio no IG/YT; alternar a proporção amanhã (2 curiosidade, 1 desafio)",
+   "pendente_revelar": [
+    {
+     "de": "quiz_027",
+     "resposta": "C) Cameron Diaz (Dia Ruim)",
+     "revelar_em": "longo_003 (domingo 06/12)"
+    },
+    {
+     "de": "quiz_029",
+     "resposta": "A) 1882 (Sagrada Família)",
+     "revelar_em": "longo_003 (domingo 06/12)"
+    }
+   ],
+   "resultado": null
   }
  ],
  "fila": [
   "com/sem Story chamando pro YouTube",
-  "ganchos",
   "horário manhã vs noite"
  ],
  "obs_limite_youtube": "Buffer recusa 3º post no YouTube em janela móvel de 24h (29/11 16:38 falhou com 28/11 17:47 e 19:03 na janela). Conferir as últimas 24h antes de agendar.",
  "obs_limite_youtube_0212": "YT em 01/12: Traço 19:26 + quiz_020 20:54. Em 02/12 o longo_002 deve sair entre 20:55 e 21:20 (janela móvel de 24h), e conferir se a Traço tem post no YT no dia.",
  "obs_limite_youtube_0312": "YT em 02/12: longo_002 19:37 + hist_002 21:39. Em 03/12 o 1º post no YT só depois de 19:40 e o 2º depois de 21:41 (janela móvel de 24h).",
- "obs_limite_youtube_0412": "YT em 03/12: hist_003 20:02 + quiz_025 22:11. Em 04/12 o 1º post no YT só depois de 20:04 e o 2º depois de 22:13 (janela móvel de 24h)."
+ "obs_limite_youtube_0412": "YT em 03/12: hist_003 20:02 + quiz_025 22:11. Em 04/12 o 1º post no YT só depois de 20:04 e o 2º depois de 22:13 (janela móvel de 24h).",
+ "obs_limite_youtube_0512": "YT em 04/12: hist_004 20:14 + quiz_029 22:19. Em 05/12 o 1º post no YT só depois de 20:16 e o 2º depois de 22:21 (janela móvel de 24h) — 22:21 passa da faixa 22:20, então no máx. 1 YT em 05/12 à noite, ou usar 1 vaga cedo só se a janela permitir.",
+ "obs_story_youtube": "stories/story_youtube_v2.jpg segue inexistente (404) em 04/12 — Story do YouTube não postado."
 }
