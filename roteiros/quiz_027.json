@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem maratona acerta as 3",
+ "fala_gancho": "Só quem maratona Netflix acerta as três. Bora testar?",
+ "perguntas": [
+  {
+   "pergunta": "A nova série Orgulho e Preconceito adapta quem?",
+   "opcoes": [
+    "Jane Austen",
+    "Agatha Christie",
+    "Emily Brontë"
+   ],
+   "correta": 0,
+   "fato": "Estreou dia 3, com Emma Corrin como Elizabeth."
+  },
+  {
+   "pergunta": "Quem vive o Sr. Darcy na série da Netflix?",
+   "opcoes": [
+    "Tom Holland",
+    "Jack Lowden",
+    "Paul Mescal"
+   ],
+   "correta": 1,
+   "fato": "Ele contracena com Emma Corrin."
+  },
+  {
+   "pergunta": "Quem estrela a comédia Dia Ruim, de 11/12?",
+   "opcoes": [
+    "Julia Roberts",
+    "Jennifer Aniston",
+    "Cameron Diaz"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta da última tá no quiz completo do canal, domingo. Se inscreve no YouTube pra não perder!"
+}

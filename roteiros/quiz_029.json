@@ -1,0 +1,38 @@
+{
+ "gancho": "Só engenheiro acerta as 3",
+ "fala_gancho": "Três perguntas de engenharia que só engenheiro acerta. Topa?",
+ "perguntas": [
+  {
+   "pergunta": "O Cristo Redentor é coberto por qual pedra?",
+   "opcoes": [
+    "Mármore",
+    "Pedra-sabão",
+    "Granito"
+   ],
+   "correta": 1,
+   "fato": "Um mosaico de milhares de pecinhas."
+  },
+  {
+   "pergunta": "Por que pontes têm juntas de dilatação?",
+   "opcoes": [
+    "Enfeite",
+    "Drenar chuva",
+    "Calor e frio"
+   ],
+   "correta": 2,
+   "fato": "Aço e concreto crescem no calor."
+  },
+  {
+   "pergunta": "Em que ano começou a obra da Sagrada Família?",
+   "opcoes": [
+    "1882",
+    "1950",
+    "1990"
+   ],
+   "correta": 0,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta da terceira tá no quiz completo do canal. Se inscreve no YouTube!"
+}

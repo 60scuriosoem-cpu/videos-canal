@@ -1,0 +1,67 @@
+{
+ "gancho": "O que a escola não te contou",
+ "fala_gancho": "Por que a maçã boia? E o que é mais quente que o Sol? Descubra agora.",
+ "perguntas": [
+  {
+   "pergunta": "Por que a maçã boia na água?",
+   "opcoes": [
+    "É oca",
+    "Tem ar dentro",
+    "Tem óleo"
+   ],
+   "correta": 1,
+   "fato": "Cerca de um quarto dela é ar."
+  },
+  {
+   "pergunta": "O que é mais quente que a superfície do Sol?",
+   "opcoes": [
+    "Lava",
+    "Um raio",
+    "Ferro derretido"
+   ],
+   "correta": 1,
+   "fato": "Um raio aquece o ar a quase 30 mil °C."
+  },
+  {
+   "pergunta": "Qual parte do corpo não tem vasos sanguíneos?",
+   "opcoes": [
+    "Córnea",
+    "Língua",
+    "Lábio"
+   ],
+   "correta": 0,
+   "fato": "Ela pega oxigênio direto do ar."
+  },
+  {
+   "pergunta": "Qual metal é o mais comum na crosta da Terra?",
+   "opcoes": [
+    "Ferro",
+    "Cobre",
+    "Alumínio"
+   ],
+   "correta": 2,
+   "fato": "É cerca de 8% da crosta."
+  },
+  {
+   "pergunta": "Onde o som viaja mais rápido?",
+   "opcoes": [
+    "No ar",
+    "Na água",
+    "No vácuo"
+   ],
+   "correta": 1,
+   "fato": "Na água, uns 1.500 m/s: 4x mais que no ar."
+  },
+  {
+   "pergunta": "De que cor é a luz do Sol, de verdade?",
+   "opcoes": [
+    "Amarela",
+    "Laranja",
+    "Branca"
+   ],
+   "correta": 2,
+   "fato": "Parece amarela por causa da atmosfera."
+  }
+ ],
+ "fala_final": "Quer mais? O quiz completo tá no YouTube, canal Curioso em 60s. Se inscreve!"
+}

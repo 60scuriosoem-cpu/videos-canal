@@ -1,0 +1,37 @@
+{
+ "gancho": "O que a escola não te contou",
+ "fala_gancho": "Por que a maçã boia? E o que é mais quente que o Sol? Descubra agora.",
+ "perguntas": [
+  {
+   "pergunta": "Por que a maçã boia na água?",
+   "opcoes": [
+    "É oca",
+    "Tem ar dentro",
+    "Tem óleo"
+   ],
+   "correta": 1,
+   "fato": "Cerca de um quarto dela é ar."
+  },
+  {
+   "pergunta": "O que é mais quente que a superfície do Sol?",
+   "opcoes": [
+    "Lava",
+    "Um raio",
+    "Ferro derretido"
+   ],
+   "correta": 1,
+   "fato": "Um raio aquece o ar a quase 30 mil °C."
+  },
+  {
+   "pergunta": "Qual parte do corpo não tem vasos sanguíneos?",
+   "opcoes": [
+    "Córnea",
+    "Língua",
+    "Lábio"
+   ],
+   "correta": 0,
+   "fato": "Ela pega oxigênio direto do ar."
+  }
+ ],
+ "fala_final": "Curtiu aprender? Todo dia tem mais no YouTube. Se inscreve no Curioso em 60s!"
+}

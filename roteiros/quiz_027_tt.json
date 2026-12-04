@@ -1,0 +1,67 @@
+{
+ "gancho": "Só quem maratona acerta tudo",
+ "fala_gancho": "Só quem maratona Netflix acerta as seis. Bora?",
+ "perguntas": [
+  {
+   "pergunta": "A nova série Orgulho e Preconceito adapta quem?",
+   "opcoes": [
+    "Jane Austen",
+    "Agatha Christie",
+    "Emily Brontë"
+   ],
+   "correta": 0,
+   "fato": "Estreou dia 3, com Emma Corrin como Elizabeth."
+  },
+  {
+   "pergunta": "Quem vive o Sr. Darcy na série da Netflix?",
+   "opcoes": [
+    "Tom Holland",
+    "Jack Lowden",
+    "Paul Mescal"
+   ],
+   "correta": 1,
+   "fato": "Ele contracena com Emma Corrin."
+  },
+  {
+   "pergunta": "Quem estrela a comédia Dia Ruim, de 11/12?",
+   "opcoes": [
+    "Julia Roberts",
+    "Jennifer Aniston",
+    "Cameron Diaz"
+   ],
+   "correta": 2,
+   "fato": "Uma mãe solo num dia caótico."
+  },
+  {
+   "pergunta": "A série nacional Rauls é parceria com quem?",
+   "opcoes": [
+    "KondZilla",
+    "Anitta",
+    "Porta dos Fundos"
+   ],
+   "correta": 0,
+   "fato": "Mesma equipe de Sintonia; estreia 9/12."
+  },
+  {
+   "pergunta": "A última temporada de Emily em Paris passa por…",
+   "opcoes": [
+    "Japão e Coreia",
+    "Grécia e Mônaco",
+    "Itália e Suíça"
+   ],
+   "correta": 1,
+   "fato": "É a 6ª e última, com estreia em 24/12."
+  },
+  {
+   "pergunta": "O Primeiro Homem mostra a preparação de quem?",
+   "opcoes": [
+    "Yuri Gagarin",
+    "Buzz Aldrin",
+    "Neil Armstrong"
+   ],
+   "correta": 2,
+   "fato": "Chega à Netflix em 11 de dezembro."
+  }
+ ],
+ "fala_final": "Tem quiz completo no YouTube, no canal Curioso em 60s. Se inscreve lá!"
+}
