@@ -1,0 +1,67 @@
+{
+ "gancho": "De onde vem o nome Brasil?",
+ "fala_gancho": "De onde vem o nome Brasil? E por que a bandeira tem vinte e sete estrelas? Descubra agora.",
+ "perguntas": [
+  {
+   "pergunta": "O nome Brasil vem de quê?",
+   "opcoes": [
+    "De uma árvore",
+    "De um rio",
+    "De um navegador"
+   ],
+   "correta": 0,
+   "fato": "Do pau-brasil, madeira cor de brasa."
+  },
+  {
+   "pergunta": "Quantas estrelas tem a bandeira do Brasil?",
+   "opcoes": [
+    "21",
+    "26",
+    "27"
+   ],
+   "correta": 2,
+   "fato": "Uma por estado e uma pelo DF."
+  },
+  {
+   "pergunta": "Qual ave é o símbolo nacional do Brasil?",
+   "opcoes": [
+    "Arara-azul",
+    "Tucano",
+    "Sabiá-laranjeira"
+   ],
+   "correta": 2,
+   "fato": "Oficializado por decreto em 2002."
+  },
+  {
+   "pergunta": "A estrela acima da faixa representa qual estado?",
+   "opcoes": [
+    "Pará",
+    "Amazonas",
+    "Bahia"
+   ],
+   "correta": 0,
+   "fato": "É a estrela Espiga, de Virgem."
+  },
+  {
+   "pergunta": "O céu da bandeira mostra qual cidade?",
+   "opcoes": [
+    "Salvador",
+    "Rio de Janeiro",
+    "Brasília"
+   ],
+   "correta": 1,
+   "fato": "Como estava na manhã de 15/11/1889."
+  },
+  {
+   "pergunta": "Quem nasce em Salvador é chamado de…",
+   "opcoes": [
+    "Soteropolitano",
+    "Salvadorense",
+    "Baiano-mirim"
+   ],
+   "correta": 0,
+   "fato": "Vem do grego: cidade do Salvador."
+  }
+ ],
+ "fala_final": "Quer o quiz completo? Tá no YouTube. Se inscreve no Curioso em 60s!"
+}

@@ -1,0 +1,67 @@
+{
+ "gancho": "Tubarão não tem nenhum osso?!",
+ "fala_gancho": "Tubarão sem nenhum osso? E por que o raio chega antes do trovão? Descubra agora.",
+ "perguntas": [
+  {
+   "pergunta": "Do que é feito o esqueleto do tubarão?",
+   "opcoes": [
+    "Osso",
+    "Cartilagem",
+    "Chifre"
+   ],
+   "correta": 1,
+   "fato": "O mesmo material da ponta do nariz."
+  },
+  {
+   "pergunta": "Por que o raio aparece antes do trovão?",
+   "opcoes": [
+    "Luz é mais rápida",
+    "Trovão é fraco",
+    "Vento atrasa"
+   ],
+   "correta": 0,
+   "fato": "A luz é quase 1 milhão de vezes mais rápida."
+  },
+  {
+   "pergunta": "Na botânica, a bananeira é uma…",
+   "opcoes": [
+    "Árvore",
+    "Erva gigante",
+    "Palmeira"
+   ],
+   "correta": 1,
+   "fato": "O 'tronco' dela não tem madeira."
+  },
+  {
+   "pergunta": "Qual é o maior órgão interno do corpo?",
+   "opcoes": [
+    "Pulmão",
+    "Coração",
+    "Fígado"
+   ],
+   "correta": 2,
+   "fato": "Pesa cerca de 1,5 kg num adulto."
+  },
+  {
+   "pergunta": "Quantas vezes por segundo o beija-flor bate as asas?",
+   "opcoes": [
+    "Umas 5",
+    "Umas 50",
+    "Umas 500"
+   ],
+   "correta": 1,
+   "fato": "Por isso ele para no ar."
+  },
+  {
+   "pergunta": "Qual destes animais não tem ossos?",
+   "opcoes": [
+    "Polvo",
+    "Pinguim",
+    "Morcego"
+   ],
+   "correta": 0,
+   "fato": "Por isso passa por buracos pequenos."
+  }
+ ],
+ "fala_final": "Mais quizzes assim no YouTube. Se inscreve no Curioso em 60s!"
+}

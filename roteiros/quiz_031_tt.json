@@ -1,0 +1,67 @@
+{
+ "gancho": "Só fã de verdade acerta",
+ "fala_gancho": "A CCXP tá rolando em São Paulo. Só fã de verdade acerta todas!",
+ "perguntas": [
+  {
+   "pergunta": "Onde acontece a CCXP26?",
+   "opcoes": [
+    "São Paulo Expo",
+    "Maracanã",
+    "Mineirão"
+   ],
+   "correta": 0,
+   "fato": "De 3 a 6 de dezembro, em São Paulo."
+  },
+  {
+   "pergunta": "Elijah Wood viveu qual hobbit?",
+   "opcoes": [
+    "Frodo",
+    "Sam",
+    "Pippin"
+   ],
+   "correta": 0,
+   "fato": "O Senhor dos Anéis faz 25 anos."
+  },
+  {
+   "pergunta": "Christopher Lloyd é o Doc de qual filme?",
+   "opcoes": [
+    "De Volta p/ Futuro",
+    "Jurassic Park",
+    "Gremlins"
+   ],
+   "correta": 0,
+   "fato": "É a 1ª vez dele na CCXP."
+  },
+  {
+   "pergunta": "Alok é personagem jogável de qual game?",
+   "opcoes": [
+    "Free Fire",
+    "Fortnite",
+    "Minecraft"
+   ],
+   "correta": 0,
+   "fato": "Ele faz show na CCXP neste sábado."
+  },
+  {
+   "pergunta": "A CCXP26 deu um dia inteiro a qual estúdio?",
+   "opcoes": [
+    "Marvel",
+    "DC",
+    "Pixar"
+   ],
+   "correta": 0,
+   "fato": "O Marvel Day foi na quinta, dia 3."
+  },
+  {
+   "pergunta": "A dublagem de Sailor Moon faz quantos anos?",
+   "opcoes": [
+    "10",
+    "20",
+    "30"
+   ],
+   "correta": 2,
+   "fato": "Tem painel especial na CCXP26."
+  }
+ ],
+ "fala_final": "Tem quiz completo toda semana no YouTube. Se inscreve no Curioso em 60s!"
+}

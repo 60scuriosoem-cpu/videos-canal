@@ -1,0 +1,38 @@
+{
+ "gancho": "Tubarão não tem nenhum osso?!",
+ "fala_gancho": "Tubarão sem nenhum osso? E por que o raio chega antes do trovão? Descubra agora.",
+ "perguntas": [
+  {
+   "pergunta": "Do que é feito o esqueleto do tubarão?",
+   "opcoes": [
+    "Osso",
+    "Cartilagem",
+    "Chifre"
+   ],
+   "correta": 1,
+   "fato": "O mesmo material da ponta do nariz."
+  },
+  {
+   "pergunta": "Por que o raio aparece antes do trovão?",
+   "opcoes": [
+    "Luz é mais rápida",
+    "Trovão é fraco",
+    "Vento atrasa"
+   ],
+   "correta": 0,
+   "fato": "A luz é quase 1 milhão de vezes mais rápida."
+  },
+  {
+   "pergunta": "Na botânica, a bananeira é uma…",
+   "opcoes": [
+    "Árvore",
+    "Erva gigante",
+    "Palmeira"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta da terceira sai no quiz completo do canal, domingo. Se inscreve!"
+}

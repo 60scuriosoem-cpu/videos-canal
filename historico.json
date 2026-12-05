@@ -1379,5 +1379,139 @@
   "buffer_ids": {
    "tt": "6b1296f4a70c372f940b3c4c"
   }
+ },
+ {
+  "arquivo": "quiz_030.mp4",
+  "data": "2026-12-05",
+  "tema": "curiosidades (Brasil: nome e bandeira)",
+  "formato": "reel_completo",
+  "gancho": "curiosidade",
+  "perguntas": [
+   "O nome Brasil vem de quê?",
+   "Quantas estrelas tem a bandeira do Brasil?",
+   "Qual ave é o símbolo nacional do Brasil?"
+  ],
+  "horarios": {
+   "ig": "12:03"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_030_tt.mp4",
+  "data": "2026-12-05",
+  "tema": "curiosidades (Brasil: nome e bandeira)",
+  "formato": "tiktok",
+  "perguntas": [
+   "O nome Brasil vem de quê?",
+   "Quantas estrelas tem a bandeira do Brasil?",
+   "Qual ave é o símbolo nacional do Brasil?",
+   "A estrela acima da faixa representa qual estado?",
+   "O céu da bandeira mostra qual cidade?",
+   "Quem nasce em Salvador é chamado de…"
+  ],
+  "horarios": {
+   "tt": "11:52"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_029.mp4",
+  "data": "2026-12-05",
+  "tema": "reuso story (melhor Reel de 04/12: 74 views, 7,3 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig_story": "13:41"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_031.mp4",
+  "data": "2026-12-05",
+  "tema": "cultura pop (CCXP26)",
+  "formato": "reel_aberto",
+  "gancho": "desafio",
+  "perguntas": [
+   "Onde acontece a CCXP26?",
+   "Elijah Wood viveu qual hobbit?",
+   "Christopher Lloyd é o Doc de qual filme?"
+  ],
+  "horarios": {
+   "ig": "17:46"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_031_tt.mp4",
+  "data": "2026-12-05",
+  "tema": "cultura pop (CCXP26)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Onde acontece a CCXP26?",
+   "Elijah Wood viveu qual hobbit?",
+   "Christopher Lloyd é o Doc de qual filme?",
+   "Alok é personagem jogável de qual game?",
+   "A CCXP26 deu um dia inteiro a qual estúdio?",
+   "A dublagem de Sailor Moon faz quantos anos?"
+  ],
+  "horarios": {
+   "tt": "17:55"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "hist_005.mp4",
+  "data": "2026-12-05",
+  "tema": "Por que o gelo boia?",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "liquida",
+   "cristal",
+   "volume",
+   "iceberg",
+   "garrafa",
+   "lago",
+   "final"
+  ],
+  "horarios": {
+   "ig": "20:09",
+   "tt": "20:18",
+   "yt": "20:27"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_032.mp4",
+  "data": "2026-12-05",
+  "tema": "curiosidades gerais (animais/ciência)",
+  "formato": "reel_aberto",
+  "gancho": "curiosidade",
+  "perguntas": [
+   "Do que é feito o esqueleto do tubarão?",
+   "Por que o raio aparece antes do trovão?",
+   "Na botânica, a bananeira é uma…"
+  ],
+  "horarios": {
+   "ig": "22:11"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_032_tt.mp4",
+  "data": "2026-12-05",
+  "tema": "curiosidades gerais (animais/ciência)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Do que é feito o esqueleto do tubarão?",
+   "Por que o raio aparece antes do trovão?",
+   "Na botânica, a bananeira é uma…",
+   "Qual é o maior órgão interno do corpo?",
+   "Quantas vezes por segundo o beija-flor bate as asas?",
+   "Qual destes animais não tem ossos?"
+  ],
+  "horarios": {
+   "tt": "22:19"
+  },
+  "buffer_ids": {}
  }
 ]

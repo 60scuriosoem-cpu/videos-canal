@@ -1,0 +1,38 @@
+{
+ "gancho": "Só fã de verdade acerta as 3",
+ "fala_gancho": "A CCXP tá rolando em São Paulo. Só fã de verdade acerta as três!",
+ "perguntas": [
+  {
+   "pergunta": "Onde acontece a CCXP26?",
+   "opcoes": [
+    "São Paulo Expo",
+    "Maracanã",
+    "Mineirão"
+   ],
+   "correta": 0,
+   "fato": "De 3 a 6 de dezembro, em São Paulo."
+  },
+  {
+   "pergunta": "Elijah Wood viveu qual hobbit?",
+   "opcoes": [
+    "Frodo",
+    "Sam",
+    "Pippin"
+   ],
+   "correta": 0,
+   "fato": "O Senhor dos Anéis faz 25 anos."
+  },
+  {
+   "pergunta": "Christopher Lloyd é o Doc de qual filme?",
+   "opcoes": [
+    "De Volta p/ Futuro",
+    "Jurassic Park",
+    "Gremlins"
+   ],
+   "correta": 0,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta da terceira tá no quiz completo do canal, domingo. Se inscreve no YouTube!"
+}
