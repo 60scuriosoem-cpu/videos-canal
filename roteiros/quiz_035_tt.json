@@ -1,0 +1,67 @@
+{
+ "gancho": "Só quem manja de obra acerta as 6",
+ "fala_gancho": "Engenharia! Só quem manja de construção acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Big Ben, em Londres, é o nome de quê?",
+   "opcoes": [
+    "Da torre",
+    "Do sino",
+    "Do relógio"
+   ],
+   "correta": 1,
+   "fato": "O nome é do grande sino; a torre é Elizabeth."
+  },
+  {
+   "pergunta": "Depois da água, qual material o mundo mais usa?",
+   "opcoes": [
+    "Aço",
+    "Madeira",
+    "Concreto"
+   ],
+   "correta": 2,
+   "fato": "Concreto está em quase toda obra do planeta."
+  },
+  {
+   "pergunta": "Quem fez o Plano Piloto de Brasília?",
+   "opcoes": [
+    "Lúcio Costa",
+    "Burle Marx",
+    "Santos Dumont"
+   ],
+   "correta": 0,
+   "fato": "Lúcio Costa venceu o concurso de 1957."
+  },
+  {
+   "pergunta": "Em que país fica o Taj Mahal?",
+   "opcoes": [
+    "Índia",
+    "Egito",
+    "Turquia"
+   ],
+   "correta": 0,
+   "fato": "Ele é todo revestido de mármore branco."
+  },
+  {
+   "pergunta": "A Represa Hoover fica em qual país?",
+   "opcoes": [
+    "Canadá",
+    "Estados Unidos",
+    "México"
+   ],
+   "correta": 1,
+   "fato": "Foi concluída em 1936, no rio Colorado."
+  },
+  {
+   "pergunta": "Em que cidade fica a Ponte Vasco da Gama?",
+   "opcoes": [
+    "Porto",
+    "Lisboa",
+    "Madri"
+   ],
+   "correta": 1,
+   "fato": "Ela cruza o rio Tejo por uns 12 km."
+  }
+ ],
+ "fala_final": "Mais engenharia no YouTube, no canal Curioso em 60s. Se inscreve!"
+}

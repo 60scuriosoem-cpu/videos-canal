@@ -1,0 +1,67 @@
+{
+ "gancho": "Só brasileiro raiz acerta as 6",
+ "fala_gancho": "Só brasileiro raiz acerta as seis. Bora testar?",
+ "perguntas": [
+  {
+   "pergunta": "Qual capital é a Terra da Garoa?",
+   "opcoes": [
+    "Curitiba",
+    "São Paulo",
+    "Porto Alegre"
+   ],
+   "correta": 1,
+   "fato": "O apelido vem da garoa fininha de antigamente."
+  },
+  {
+   "pergunta": "Qual capital tem o ponto mais a leste das Américas?",
+   "opcoes": [
+    "Recife",
+    "Natal",
+    "João Pessoa"
+   ],
+   "correta": 2,
+   "fato": "É a Ponta do Seixas, na Paraíba."
+  },
+  {
+   "pergunta": "Qual estado é o maior produtor de café do Brasil?",
+   "opcoes": [
+    "Minas Gerais",
+    "Bahia",
+    "Paraná"
+   ],
+   "correta": 0,
+   "fato": "Minas colhe perto da metade do café do país."
+  },
+  {
+   "pergunta": "Em que estado fica o Monte Roraima?",
+   "opcoes": [
+    "Amazonas",
+    "Roraima",
+    "Acre"
+   ],
+   "correta": 1,
+   "fato": "Ele fica na tríplice fronteira com Venezuela e Guiana."
+  },
+  {
+   "pergunta": "Qual estado é o berço do frevo?",
+   "opcoes": [
+    "Pernambuco",
+    "Bahia",
+    "Ceará"
+   ],
+   "correta": 0,
+   "fato": "O frevo nasceu no Recife e em Olinda."
+  },
+  {
+   "pergunta": "Qual é a capital de Roraima?",
+   "opcoes": [
+    "Macapá",
+    "Boa Vista",
+    "Rio Branco"
+   ],
+   "correta": 1,
+   "fato": "Única capital toda no hemisfério norte."
+  }
+ ],
+ "fala_final": "Mais quiz assim no YouTube: Curioso em 60s. Se inscreve!"
+}

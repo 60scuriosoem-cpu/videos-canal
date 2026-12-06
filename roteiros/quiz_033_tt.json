@@ -1,0 +1,67 @@
+{
+ "gancho": "Só fã de cinema acerta as 6",
+ "fala_gancho": "Último dia de CCXP em São Paulo! Só fã de cinema acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Shrek volta aos cinemas pra festejar quantos anos?",
+   "opcoes": [
+    "10 anos",
+    "25 anos",
+    "40 anos"
+   ],
+   "correta": 1,
+   "fato": "O filme é de 2001 e volta em 10/12."
+  },
+  {
+   "pergunta": "Pedro Pascal vive quem em Doutor Destino?",
+   "opcoes": [
+    "Sr. Fantástico",
+    "Tocha Humana",
+    "O Coisa"
+   ],
+   "correta": 0,
+   "fato": "Ele lidera o Quarteto Fantástico."
+  },
+  {
+   "pergunta": "Patrick Stewart volta como qual mutante?",
+   "opcoes": [
+    "Magneto",
+    "Professor X",
+    "Ciclope"
+   ],
+   "correta": 1,
+   "fato": "Ele volta ao papel em Doutor Destino."
+  },
+  {
+   "pergunta": "Jake Gyllenhaal veio à CCXP em painel de quem?",
+   "opcoes": [
+    "Prime Video",
+    "Netflix",
+    "Disney+"
+   ],
+   "correta": 0,
+   "fato": "Ele falou de Matador de Aluguel 2."
+  },
+  {
+   "pergunta": "O Amor Não Tira Férias volta pra festejar quantos anos?",
+   "opcoes": [
+    "5 anos",
+    "20 anos",
+    "30 anos"
+   ],
+   "correta": 1,
+   "fato": "O filme é de 2006, com Kate Winslet e Cameron Diaz."
+  },
+  {
+   "pergunta": "Em Behemoth, Pedro Pascal toca qual instrumento?",
+   "opcoes": [
+    "Violoncelo",
+    "Piano",
+    "Bateria"
+   ],
+   "correta": 0,
+   "fato": "Ele vive um violoncelista de volta a Los Angeles."
+  }
+ ],
+ "fala_final": "Quer mais? O quiz completo tá no YouTube, no Curioso em 60s. Se inscreve!"
+}

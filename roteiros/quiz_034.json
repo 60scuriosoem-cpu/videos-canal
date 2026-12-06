@@ -1,0 +1,37 @@
+{
+ "gancho": "Só brasileiro raiz acerta as 3",
+ "fala_gancho": "Só brasileiro raiz acerta as três. Bora testar?",
+ "perguntas": [
+  {
+   "pergunta": "Qual capital é a Terra da Garoa?",
+   "opcoes": [
+    "Curitiba",
+    "São Paulo",
+    "Porto Alegre"
+   ],
+   "correta": 1,
+   "fato": "O apelido vem da garoa fininha de antigamente."
+  },
+  {
+   "pergunta": "Qual capital tem o ponto mais a leste das Américas?",
+   "opcoes": [
+    "Recife",
+    "Natal",
+    "João Pessoa"
+   ],
+   "correta": 2,
+   "fato": "É a Ponta do Seixas, na Paraíba."
+  },
+  {
+   "pergunta": "Qual estado é o maior produtor de café do Brasil?",
+   "opcoes": [
+    "Minas Gerais",
+    "Bahia",
+    "Paraná"
+   ],
+   "correta": 0,
+   "fato": "Minas colhe perto da metade do café do país."
+  }
+ ],
+ "fala_final": "Acertou as três? Tem quiz completo no canal. Se inscreve no YouTube, Curioso em 60s!"
+}

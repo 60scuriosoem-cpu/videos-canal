@@ -1,0 +1,408 @@
+{
+ "gancho": "40 perguntas: quantas você acerta?",
+ "contagem": 5,
+ "fala_gancho": "Antes, as respostas que ficaram em aberto. Dumbledore, na série de Harry Potter, é John Lithgow. Um adulto tem uns cinco litros de sangue. Cameron Diaz estrela a comédia Dia Ruim. A obra da Sagrada Família começou em mil oitocentos e oitenta e dois. Christopher Lloyd é o Doc de De Volta para o Futuro. E a bananeira, na botânica, é uma erva gigante. Agora, quarenta perguntas novas. Conta quantas você acerta. Valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Qual é a capital do Japão?",
+   "opcoes": [
+    "Tóquio",
+    "Osaka",
+    "Kyoto"
+   ],
+   "correta": 0,
+   "fato": "Tóquio é uma das maiores metrópoles do mundo."
+  },
+  {
+   "pergunta": "Qual é a capital da Espanha?",
+   "opcoes": [
+    "Barcelona",
+    "Madri",
+    "Sevilha"
+   ],
+   "correta": 1,
+   "fato": "Madri fica bem no centro do país."
+  },
+  {
+   "pergunta": "Quantos lados tem um pentágono?",
+   "opcoes": [
+    "5",
+    "6",
+    "7"
+   ],
+   "correta": 0,
+   "fato": "Penta vem do grego e quer dizer cinco."
+  },
+  {
+   "pergunta": "Quanto é 9 vezes 9?",
+   "opcoes": [
+    "72",
+    "81",
+    "99"
+   ],
+   "correta": 1,
+   "fato": "Nove vezes nove dá oitenta e um."
+  },
+  {
+   "pergunta": "Qual gás é o mais abundante no ar?",
+   "opcoes": [
+    "Oxigênio",
+    "Nitrogênio",
+    "Gás carbônico"
+   ],
+   "correta": 1,
+   "fato": "Cerca de 78% do ar é nitrogênio."
+  },
+  {
+   "pergunta": "Qual planeta é chamado de estrela-d'alva?",
+   "opcoes": [
+    "Marte",
+    "Júpiter",
+    "Vênus"
+   ],
+   "correta": 2,
+   "fato": "Vênus brilha forte perto do amanhecer."
+  },
+  {
+   "pergunta": "Qual é o maior animal terrestre?",
+   "opcoes": [
+    "Elefante-africano",
+    "Rinoceronte",
+    "Hipopótamo"
+   ],
+   "correta": 0,
+   "fato": "Ele pode passar de 6 toneladas."
+  },
+  {
+   "pergunta": "Qual é o animal mais alto do mundo?",
+   "opcoes": [
+    "Girafa",
+    "Elefante",
+    "Avestruz"
+   ],
+   "correta": 0,
+   "fato": "A girafa pode passar de 5 metros."
+  },
+  {
+   "pergunta": "Quantas patas tem um inseto?",
+   "opcoes": [
+    "6",
+    "8",
+    "4"
+   ],
+   "correta": 0,
+   "fato": "Aranha não é inseto: ela tem oito."
+  },
+  {
+   "pergunta": "Como se chama o filhote do cavalo?",
+   "opcoes": [
+    "Bezerro",
+    "Potro",
+    "Cordeiro"
+   ],
+   "correta": 1,
+   "fato": "Potro, ou potra se for fêmea."
+  },
+  {
+   "pergunta": "Quem escreveu O Pequeno Príncipe?",
+   "opcoes": [
+    "Saint-Exupéry",
+    "Júlio Verne",
+    "Victor Hugo"
+   ],
+   "correta": 0,
+   "fato": "Antoine de Saint-Exupéry também era aviador."
+  },
+  {
+   "pergunta": "Quem pintou o Abaporu?",
+   "opcoes": [
+    "Anita Malfatti",
+    "Tarsila do Amaral",
+    "Portinari"
+   ],
+   "correta": 1,
+   "fato": "Pintado em 1928, é ícone do modernismo."
+  },
+  {
+   "pergunta": "Quem escreveu Grande Sertão: Veredas?",
+   "opcoes": [
+    "Guimarães Rosa",
+    "Jorge Amado",
+    "Graciliano Ramos"
+   ],
+   "correta": 0,
+   "fato": "O livro saiu em 1956."
+  },
+  {
+   "pergunta": "Quem compôs As Quatro Estações?",
+   "opcoes": [
+    "Mozart",
+    "Vivaldi",
+    "Beethoven"
+   ],
+   "correta": 1,
+   "fato": "Antonio Vivaldi era italiano."
+  },
+  {
+   "pergunta": "Qual é o feijão da feijoada tradicional?",
+   "opcoes": [
+    "Feijão-preto",
+    "Lentilha",
+    "Grão-de-bico"
+   ],
+   "correta": 0,
+   "fato": "Com carnes de porco, couve e farofa."
+  },
+  {
+   "pergunta": "De que país vem o sushi?",
+   "opcoes": [
+    "China",
+    "Japão",
+    "Coreia"
+   ],
+   "correta": 1,
+   "fato": "O sushi é um prato típico japonês."
+  },
+  {
+   "pergunta": "Quantos jogadores de vôlei cada time põe em quadra?",
+   "opcoes": [
+    "6",
+    "5",
+    "7"
+   ],
+   "correta": 0,
+   "fato": "Seis de cada lado da rede."
+  },
+  {
+   "pergunta": "Quantos jogadores de basquete cada time põe em quadra?",
+   "opcoes": [
+    "5",
+    "6",
+    "7"
+   ],
+   "correta": 0,
+   "fato": "São cinco titulares por time."
+  },
+  {
+   "pergunta": "Quantos anéis tem a bandeira olímpica?",
+   "opcoes": [
+    "4",
+    "5",
+    "6"
+   ],
+   "correta": 1,
+   "fato": "São cinco anéis entrelaçados."
+  },
+  {
+   "pergunta": "Qual cidade sediou as Olimpíadas de 2016?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Tóquio",
+    "Londres"
+   ],
+   "correta": 0,
+   "fato": "Foi a primeira na América do Sul."
+  },
+  {
+   "pergunta": "Qual osso protege o cérebro?",
+   "opcoes": [
+    "Crânio",
+    "Fêmur",
+    "Costela"
+   ],
+   "correta": 0,
+   "fato": "O crânio é formado por vários ossos unidos."
+  },
+  {
+   "pergunta": "Em que unidade se mede a corrente elétrica?",
+   "opcoes": [
+    "Volt",
+    "Ampère",
+    "Watt"
+   ],
+   "correta": 1,
+   "fato": "Homenagem ao francês André-Marie Ampère."
+  },
+  {
+   "pergunta": "Quem patenteou o telefone em 1876?",
+   "opcoes": [
+    "Graham Bell",
+    "Thomas Edison",
+    "Santos Dumont"
+   ],
+   "correta": 0,
+   "fato": "Alexander Graham Bell, nos Estados Unidos."
+  },
+  {
+   "pergunta": "A quantos graus Celsius a água pura congela?",
+   "opcoes": [
+    "0 °C",
+    "10 °C",
+    "-10 °C"
+   ],
+   "correta": 0,
+   "fato": "Zero grau, ao nível do mar."
+  },
+  {
+   "pergunta": "Qual é a capital do Pará?",
+   "opcoes": [
+    "Manaus",
+    "Belém",
+    "Macapá"
+   ],
+   "correta": 1,
+   "fato": "Belém é famosa pelo mercado Ver-o-Peso."
+  },
+  {
+   "pergunta": "Qual é a capital do Amazonas?",
+   "opcoes": [
+    "Manaus",
+    "Belém",
+    "Porto Velho"
+   ],
+   "correta": 0,
+   "fato": "Manaus fica no meio da floresta."
+  },
+  {
+   "pergunta": "Qual é a capital do Piauí?",
+   "opcoes": [
+    "Parnaíba",
+    "Teresina",
+    "São Luís"
+   ],
+   "correta": 1,
+   "fato": "É a única capital do Nordeste longe do mar."
+  },
+  {
+   "pergunta": "Qual é a capital de Goiás?",
+   "opcoes": [
+    "Goiânia",
+    "Anápolis",
+    "Catalão"
+   ],
+   "correta": 0,
+   "fato": "Goiânia foi planejada nos anos 1930."
+  },
+  {
+   "pergunta": "Em que continente fica o Egito?",
+   "opcoes": [
+    "África",
+    "Ásia",
+    "Europa"
+   ],
+   "correta": 0,
+   "fato": "Só a Península do Sinai fica na Ásia."
+  },
+  {
+   "pergunta": "Quantos meses do ano têm 31 dias?",
+   "opcoes": [
+    "5",
+    "6",
+    "7"
+   ],
+   "correta": 2,
+   "fato": "Jan, mar, mai, jul, ago, out e dez."
+  },
+  {
+   "pergunta": "Quantos dias tem um ano bissexto?",
+   "opcoes": [
+    "365",
+    "366",
+    "364"
+   ],
+   "correta": 1,
+   "fato": "O dia extra é 29 de fevereiro."
+  },
+  {
+   "pergunta": "Qual é a montanha mais alta da África?",
+   "opcoes": [
+    "Kilimanjaro",
+    "Monte Quênia",
+    "Atlas"
+   ],
+   "correta": 0,
+   "fato": "Fica na Tanzânia, com uns 5.900 metros."
+  },
+  {
+   "pergunta": "Qual destes metais o ímã atrai?",
+   "opcoes": [
+    "Ferro",
+    "Alumínio",
+    "Cobre"
+   ],
+   "correta": 0,
+   "fato": "Alumínio e cobre não grudam no ímã."
+  },
+  {
+   "pergunta": "Tinta vermelha com azul dá qual cor?",
+   "opcoes": [
+    "Verde",
+    "Roxo",
+    "Laranja"
+   ],
+   "correta": 1,
+   "fato": "A mistura dá roxo, ou violeta."
+  },
+  {
+   "pergunta": "Qual é o maior músculo do corpo?",
+   "opcoes": [
+    "Glúteo máximo",
+    "Bíceps",
+    "Panturrilha"
+   ],
+   "correta": 0,
+   "fato": "Ele fica no bumbum!"
+  },
+  {
+   "pergunta": "Em que país fica a Torre de Pisa?",
+   "opcoes": [
+    "Itália",
+    "França",
+    "Espanha"
+   ],
+   "correta": 0,
+   "fato": "Fica em Pisa, na região da Toscana."
+  },
+  {
+   "pergunta": "Qual é a capital da Alemanha?",
+   "opcoes": [
+    "Berlim",
+    "Munique",
+    "Frankfurt"
+   ],
+   "correta": 0,
+   "fato": "Berlim é também a maior cidade do país."
+  },
+  {
+   "pergunta": "Que animal produz o mel?",
+   "opcoes": [
+    "Abelha",
+    "Vespa",
+    "Formiga"
+   ],
+   "correta": 0,
+   "fato": "Uma colmeia pode ter dezenas de milhares delas."
+  },
+  {
+   "pergunta": "Patrick Stewart volta como qual mutante?",
+   "opcoes": [
+    "Magneto",
+    "Professor X",
+    "Ciclope"
+   ],
+   "correta": 1,
+   "fato": "Ele volta como Professor X em Doutor Destino."
+  },
+  {
+   "pergunta": "Quem fez o Plano Piloto de Brasília?",
+   "opcoes": [
+    "Lúcio Costa",
+    "Burle Marx",
+    "Santos Dumont"
+   ],
+   "correta": 0,
+   "fato": "Lúcio Costa venceu o concurso de 1957."
+  }
+ ],
+ "fala_final": "Fim do quiz! Se você chegou até aqui, se inscreve no canal Curioso em 60s. Toda quarta e domingo tem quiz completo novo!"
+}

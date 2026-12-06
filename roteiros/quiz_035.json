@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem manja de obra acerta as 3",
+ "fala_gancho": "Engenharia! Só quem manja de construção acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Big Ben, em Londres, é o nome de quê?",
+   "opcoes": [
+    "Da torre",
+    "Do sino",
+    "Do relógio"
+   ],
+   "correta": 1,
+   "fato": "O nome é do grande sino; a torre é Elizabeth."
+  },
+  {
+   "pergunta": "Depois da água, qual material o mundo mais usa?",
+   "opcoes": [
+    "Aço",
+    "Madeira",
+    "Concreto"
+   ],
+   "correta": 2,
+   "fato": "Concreto está em quase toda obra do planeta."
+  },
+  {
+   "pergunta": "Quem fez o Plano Piloto de Brasília?",
+   "opcoes": [
+    "Lúcio Costa",
+    "Burle Marx",
+    "Santos Dumont"
+   ],
+   "correta": 0,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta da terceira tá no quiz completo do canal. Se inscreve!"
+}

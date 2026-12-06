@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem é fã de cinema acerta as 3",
+ "fala_gancho": "Último dia de CCXP! Só quem é fã de cinema acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Shrek volta aos cinemas pra festejar quantos anos?",
+   "opcoes": [
+    "10 anos",
+    "25 anos",
+    "40 anos"
+   ],
+   "correta": 1,
+   "fato": "O filme é de 2001 e volta em 10/12."
+  },
+  {
+   "pergunta": "Pedro Pascal vive quem em Doutor Destino?",
+   "opcoes": [
+    "Sr. Fantástico",
+    "Tocha Humana",
+    "O Coisa"
+   ],
+   "correta": 0,
+   "fato": "Ele lidera o Quarteto Fantástico."
+  },
+  {
+   "pergunta": "Patrick Stewart volta como qual mutante?",
+   "opcoes": [
+    "Magneto",
+    "Professor X",
+    "Ciclope"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta da terceira tá no quiz completo do canal, hoje. Se inscreve no YouTube pra ver!"
+}
