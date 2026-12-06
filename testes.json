@@ -189,40 +189,80 @@
     {
      "de": "quiz_027",
      "resposta": "C) Cameron Diaz (Dia Ruim)",
-     "revelar_em": "longo_003 (domingo 06/12)"
+     "revelar_em": "longo_003 (domingo 06/12)",
+     "revelado": "2026-12-06 na abertura do longo_003 (YT 16:47)"
     },
     {
      "de": "quiz_029",
      "resposta": "A) 1882 (Sagrada Família)",
-     "revelar_em": "longo_003 (domingo 06/12)"
+     "revelar_em": "longo_003 (domingo 06/12)",
+     "revelado": "2026-12-06 na abertura do longo_003 (YT 16:47)"
     },
     {
      "de": "quiz_031",
      "resposta": "A) De Volta para o Futuro",
-     "revelar_em": "longo_003 (domingo 06/12)"
+     "revelar_em": "longo_003 (domingo 06/12)",
+     "revelado": "2026-12-06 na abertura do longo_003 (YT 16:47)"
     },
     {
      "de": "quiz_032",
      "resposta": "B) Erva gigante",
-     "revelar_em": "longo_003 (domingo 06/12)"
+     "revelar_em": "longo_003 (domingo 06/12)",
+     "revelado": "2026-12-06 na abertura do longo_003 (YT 16:47)"
     }
    ],
-   "resultado": null,
+   "resultado": {
+    "data": "2026-12-06",
+    "obs": "IG (Buffer 06/12 07h): DESAFIO quiz_027 122 views/1,8 s, quiz_029 103/6,7 s (YT 598 views — melhor Short do canal), quiz_031 13 (fresco); CURIOSIDADE quiz_028 76/6,5 s, quiz_030 50/4,7 s, quiz_032 12 (fresco). Médias maduras: desafio 113 IG + YT 598 vs curiosidade 63. Historinhas: hist_005 150/12,2 s IG; hist_004 YT 256. Inscritos YT: 3 (Metricool 05/12, +1). TikTok: 0 views em todos os posts.",
+    "decisao": "Vence o gancho DESAFIO ('Só quem X acerta as 3'): vira padrão nos quizzes. Curiosidade fica só nas historinhas (pergunta 'Por que...')."
+   },
    "parcial_2026-12-05": {
     "obs": "IG (Buffer, 05/12 07h): desafio quiz_027 pop 19 views/4,6 s, quiz_029 engenharia 74/7,3 s; curiosidade quiz_028 63/7,2 s. Historinhas: hist_003 89/10,5 s (YT 48), hist_004 23/4,7 s (fresca, YT 0). quiz_025 Brasil 139/13,0 s IG e 103 YT (melhor da semana). TikTok: 0 views em TODOS os posts (03–04/12). Inscritos YT 2 (Metricool, sem atualização desde 03/12).",
     "tendencia": "empate entre ganchos; tema Brasil segue liderando. Decisão em 06/12."
    }
+  },
+  {
+   "inicio": "2026-12-06",
+   "fim_previsto": "2026-12-08",
+   "variavel": "horário: manhã (07:40–08:50) vs noite (19:00–22:20) para o Reel de quiz",
+   "versoes": {
+    "manha": [
+     "quiz_034 Brasil completo (IG 08:37, TT 08:44)"
+    ],
+    "tarde": [
+     "quiz_033 pop aberto (IG 13:01)"
+    ],
+    "noite": [
+     "quiz_035 engenharia aberto (IG 21:56)",
+     "hist_006 (IG 19:34)"
+    ]
+   },
+   "metrica": "views e tempo médio do Reel nas primeiras 24 h; mesmo gancho desafio em todos",
+   "pendente_revelar": [
+    {
+     "de": "quiz_033",
+     "resposta": "B) Professor X",
+     "revelar_em": "longo_003 pergunta 39 (mesmo dia)"
+    },
+    {
+     "de": "quiz_035",
+     "resposta": "A) Lúcio Costa",
+     "revelar_em": "longo_003 pergunta 40 (mesmo dia)"
+    }
+   ],
+   "resultado": null
   }
  ],
  "fila": [
   "com/sem Story chamando pro YouTube",
-  "horário manhã vs noite"
+  "2 historinhas/dia vs 1 (historinha segue com melhor retenção)"
  ],
  "obs_limite_youtube": "Buffer recusa 3º post no YouTube em janela móvel de 24h (29/11 16:38 falhou com 28/11 17:47 e 19:03 na janela). Conferir as últimas 24h antes de agendar.",
  "obs_limite_youtube_0212": "YT em 01/12: Traço 19:26 + quiz_020 20:54. Em 02/12 o longo_002 deve sair entre 20:55 e 21:20 (janela móvel de 24h), e conferir se a Traço tem post no YT no dia.",
  "obs_limite_youtube_0312": "YT em 02/12: longo_002 19:37 + hist_002 21:39. Em 03/12 o 1º post no YT só depois de 19:40 e o 2º depois de 21:41 (janela móvel de 24h).",
  "obs_limite_youtube_0412": "YT em 03/12: hist_003 20:02 + quiz_025 22:11. Em 04/12 o 1º post no YT só depois de 20:04 e o 2º depois de 22:13 (janela móvel de 24h).",
  "obs_limite_youtube_0512": "YT em 04/12: hist_004 20:14 + quiz_029 22:19. Em 05/12 o 1º post no YT só depois de 20:16 e o 2º depois de 22:21 (janela móvel de 24h) — 22:21 passa da faixa 22:20, então no máx. 1 YT em 05/12 à noite, ou usar 1 vaga cedo só se a janela permitir.",
- "obs_story_youtube": "stories/story_youtube_v2.jpg segue inexistente (404) em 05/12 — Story do YouTube não postado.",
- "obs_limite_youtube_0612": "YT em 05/12: só hist_005 20:27 (janela móvel impedia 2º post antes de 22:21). Em 06/12 (domingo, longo_003) qualquer horário a partir de 15:10 está livre; 2º post do dia ≥2h depois."
+ "obs_story_youtube": "stories/story_youtube_v2.jpg segue 404 em 06/12 — Story do YouTube não postado.",
+ "obs_limite_youtube_0612": "YT em 05/12: só hist_005 20:27 (janela móvel impedia 2º post antes de 22:21). Em 06/12 (domingo, longo_003) qualquer horário a partir de 15:10 está livre; 2º post do dia ≥2h depois.",
+ "obs_limite_youtube_0712": "YT em 06/12: longo_003 16:47 + hist_006 19:52. Em 07/12 o 1º post no YT só depois de 16:49 e o 2º depois de 19:54 (janela móvel de 24h)."
 }

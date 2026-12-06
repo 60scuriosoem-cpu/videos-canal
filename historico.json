@@ -1531,5 +1531,209 @@
   "buffer_ids": {
    "tt": "6b13e672d04dd1d045f40823"
   }
+ },
+ {
+  "arquivo": "quiz_034.mp4",
+  "data": "2026-12-06",
+  "tema": "curiosidades (Brasil: capitais e estados)",
+  "formato": "reel_completo (teste manhã)",
+  "perguntas": [
+   "Qual capital é a Terra da Garoa?",
+   "Qual capital tem o ponto mais a leste das Américas?",
+   "Qual estado é o maior produtor de café do Brasil?"
+  ],
+  "horarios": {
+   "ig": "08:37"
+  },
+  "buffer_ids": {
+   "ig": "6b153cdf8f3fff7d72e2f94e"
+  }
+ },
+ {
+  "arquivo": "quiz_034_tt.mp4",
+  "data": "2026-12-06",
+  "tema": "curiosidades (Brasil)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual capital é a Terra da Garoa?",
+   "Qual capital tem o ponto mais a leste das Américas?",
+   "Qual estado é o maior produtor de café do Brasil?",
+   "Em que estado fica o Monte Roraima?",
+   "Qual estado é o berço do frevo?",
+   "Qual é a capital de Roraima?"
+  ],
+  "horarios": {
+   "tt": "08:44"
+  },
+  "buffer_ids": {
+   "tt": "6b153cdf1835e1e9e93df0cb"
+  }
+ },
+ {
+  "arquivo": "quiz_033.mp4",
+  "data": "2026-12-06",
+  "tema": "cultura pop (CCXP26 último dia / estreias de dezembro)",
+  "formato": "reel_aberto",
+  "perguntas": [
+   "Shrek volta aos cinemas pra festejar quantos anos?",
+   "Pedro Pascal vive quem em Doutor Destino?",
+   "Patrick Stewart volta como qual mutante?"
+  ],
+  "horarios": {
+   "ig": "13:01"
+  },
+  "buffer_ids": {
+   "ig": "6b153ce01835e1e9e93df115"
+  }
+ },
+ {
+  "arquivo": "quiz_033_tt.mp4",
+  "data": "2026-12-06",
+  "tema": "cultura pop (CCXP26)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Shrek volta aos cinemas pra festejar quantos anos?",
+   "Pedro Pascal vive quem em Doutor Destino?",
+   "Patrick Stewart volta como qual mutante?",
+   "Jake Gyllenhaal veio à CCXP em painel de quem?",
+   "O Amor Não Tira Férias volta pra festejar quantos anos?",
+   "Em Behemoth, Pedro Pascal toca qual instrumento?"
+  ],
+  "horarios": {
+   "tt": "12:52"
+  },
+  "buffer_ids": {
+   "tt": "6b153ce06f7991d6c537e43f"
+  }
+ },
+ {
+  "arquivo": "hist_005.mp4",
+  "data": "2026-12-06",
+  "tema": "reuso story (melhor Reel de 05/12: 150 views, 12,2 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:23"
+  },
+  "buffer_ids": {
+   "ig": "6b153ce16f7991d6c537e4c2"
+  }
+ },
+ {
+  "arquivo": "longo_003.mp4",
+  "data": "2026-12-06",
+  "tema": "conhecimentos gerais (40 perguntas; revela quiz_024/026/027/029/031/032 e, no fim, quiz_033/035)",
+  "formato": "longo",
+  "perguntas": [
+   "Qual é a capital do Japão?",
+   "Qual é a capital da Espanha?",
+   "Quantos lados tem um pentágono?",
+   "Quanto é 9 vezes 9?",
+   "Qual gás é o mais abundante no ar?",
+   "Qual planeta é chamado de estrela-d'alva?",
+   "Qual é o maior animal terrestre?",
+   "Qual é o animal mais alto do mundo?",
+   "Quantas patas tem um inseto?",
+   "Como se chama o filhote do cavalo?",
+   "Quem escreveu O Pequeno Príncipe?",
+   "Quem pintou o Abaporu?",
+   "Quem escreveu Grande Sertão: Veredas?",
+   "Quem compôs As Quatro Estações?",
+   "Qual é o feijão da feijoada tradicional?",
+   "De que país vem o sushi?",
+   "Quantos jogadores de vôlei cada time põe em quadra?",
+   "Quantos jogadores de basquete cada time põe em quadra?",
+   "Quantos anéis tem a bandeira olímpica?",
+   "Qual cidade sediou as Olimpíadas de 2016?",
+   "Qual osso protege o cérebro?",
+   "Em que unidade se mede a corrente elétrica?",
+   "Quem patenteou o telefone em 1876?",
+   "A quantos graus Celsius a água pura congela?",
+   "Qual é a capital do Pará?",
+   "Qual é a capital do Amazonas?",
+   "Qual é a capital do Piauí?",
+   "Qual é a capital de Goiás?",
+   "Em que continente fica o Egito?",
+   "Quantos meses do ano têm 31 dias?",
+   "Quantos dias tem um ano bissexto?",
+   "Qual é a montanha mais alta da África?",
+   "Qual destes metais o ímã atrai?",
+   "Tinta vermelha com azul dá qual cor?",
+   "Qual é o maior músculo do corpo?",
+   "Em que país fica a Torre de Pisa?",
+   "Qual é a capital da Alemanha?",
+   "Que animal produz o mel?",
+   "Patrick Stewart volta como qual mutante?",
+   "Quem fez o Plano Piloto de Brasília?"
+  ],
+  "horarios": {
+   "yt": "16:47"
+  },
+  "buffer_ids": {
+   "yt": "6b153cfa8f3fff7d72e304ec"
+  },
+  "copia": "live_004.mp4"
+ },
+ {
+  "arquivo": "hist_006.mp4",
+  "data": "2026-12-06",
+  "tema": "Por que o mar é salgado?",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "chuva",
+   "rocha",
+   "rio",
+   "evapora",
+   "litro",
+   "predio",
+   "final"
+  ],
+  "horarios": {
+   "ig": "19:34",
+   "tt": "19:41",
+   "yt": "19:52"
+  },
+  "buffer_ids": {
+   "ig": "6b153cfb917a597febb13da5",
+   "tt": "6b153cfb1835e1e9e93dfce6",
+   "yt": "6b153cfc6f7991d6c537f17b"
+  }
+ },
+ {
+  "arquivo": "quiz_035.mp4",
+  "data": "2026-12-06",
+  "tema": "engenharia e construções",
+  "formato": "reel_aberto",
+  "perguntas": [
+   "Big Ben, em Londres, é o nome de quê?",
+   "Depois da água, qual material o mundo mais usa?",
+   "Quem fez o Plano Piloto de Brasília?"
+  ],
+  "horarios": {
+   "ig": "21:56"
+  },
+  "buffer_ids": {
+   "ig": "6b153cfcb4760ec00e6d54cc"
+  }
+ },
+ {
+  "arquivo": "quiz_035_tt.mp4",
+  "data": "2026-12-06",
+  "tema": "engenharia e construções",
+  "formato": "tiktok",
+  "perguntas": [
+   "Big Ben, em Londres, é o nome de quê?",
+   "Depois da água, qual material o mundo mais usa?",
+   "Quem fez o Plano Piloto de Brasília?",
+   "Em que país fica o Taj Mahal?",
+   "A Represa Hoover fica em qual país?",
+   "Em que cidade fica a Ponte Vasco da Gama?"
+  ],
+  "horarios": {
+   "tt": "22:07"
+  },
+  "buffer_ids": {
+   "tt": "6b153cfd1835e1e9e93dfd80"
+  }
  }
 ]
