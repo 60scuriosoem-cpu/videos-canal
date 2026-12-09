@@ -1735,5 +1735,209 @@
   "buffer_ids": {
    "tt": "6b153cfd1835e1e9e93dfd80"
   }
+ },
+ {
+  "arquivo": "quiz_037.mp4",
+  "data": "2026-12-09",
+  "tema": "curiosidades gerais (animais/ciência)",
+  "formato": "reel_completo (teste manhã)",
+  "perguntas": [
+   "Qual animal tem o focinho com desenho único?",
+   "Qual é o único planeta sem nome de deus?",
+   "Como as abelhas mostram onde há flores?"
+  ],
+  "horarios": {
+   "ig": "08:47"
+  },
+  "buffer_ids": {
+   "ig": "6b192fb47ae706b2432a6106"
+  }
+ },
+ {
+  "arquivo": "quiz_037_tt.mp4",
+  "data": "2026-12-09",
+  "tema": "curiosidades gerais",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual animal tem o focinho com desenho único?",
+   "Qual é o único planeta sem nome de deus?",
+   "Como as abelhas mostram onde há flores?",
+   "Qual é o nome do osso do joelho?",
+   "De que cor fica o pôr do sol em Marte?",
+   "Quantas patas tem um caranguejo?"
+  ],
+  "horarios": {
+   "tt": "08:39"
+  },
+  "buffer_ids": {
+   "tt": "6b192fd9eaf211e0c9444a31"
+  }
+ },
+ {
+  "arquivo": "quiz_036.mp4",
+  "data": "2026-12-09",
+  "tema": "cultura pop (Retrospectiva Spotify 2026)",
+  "formato": "reel_aberto (teste tarde)",
+  "perguntas": [
+   "Artista mais ouvido do Brasil no Spotify em 2026?",
+   "Música mais ouvida do mundo no Spotify em 2026?",
+   "Quantas vezes Bad Bunny liderou o Spotify mundial?"
+  ],
+  "horarios": {
+   "ig": "12:34"
+  },
+  "buffer_ids": {
+   "ig": "6b192fdaeaf211e0c9444af8"
+  }
+ },
+ {
+  "arquivo": "quiz_036_tt.mp4",
+  "data": "2026-12-09",
+  "tema": "cultura pop (Spotify 2026 + The Game Awards)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Artista mais ouvido do Brasil no Spotify em 2026?",
+   "Música mais ouvida do mundo no Spotify em 2026?",
+   "Quantas vezes Bad Bunny liderou o Spotify mundial?",
+   "Qual jogo lidera as indicações do The Game Awards?",
+   "Podcast mais ouvido do Brasil no Spotify em 2026?",
+   "Qual álbum foi o mais ouvido do mundo em 2026?"
+  ],
+  "horarios": {
+   "tt": "12:26"
+  },
+  "buffer_ids": {
+   "tt": "6b192fd965553483e01c2675"
+  }
+ },
+ {
+  "arquivo": "quiz_034.mp4",
+  "data": "2026-12-09",
+  "tema": "reuso story (melhor retenção recente: 155 views, 9,9 s; não houve posts em 07-08/12)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:16"
+  },
+  "buffer_ids": {
+   "ig": "6b192fdb7ae706b2432a75aa"
+  }
+ },
+ {
+  "arquivo": "quiz_038.mp4",
+  "data": "2026-12-09",
+  "tema": "engenharia e construções",
+  "formato": "reel_aberto (teste noite)",
+  "perguntas": [
+   "Qual metal reforça o concreto armado?",
+   "Qual monumento tem a maior cúpula sem armadura?",
+   "Em que cidade fica a famosa Opera House?"
+  ],
+  "horarios": {
+   "ig": "18:21"
+  },
+  "buffer_ids": {
+   "ig": "6b192fdc7ae706b2432a76e3"
+  }
+ },
+ {
+  "arquivo": "quiz_038_tt.mp4",
+  "data": "2026-12-09",
+  "tema": "engenharia e construções",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual metal reforça o concreto armado?",
+   "Qual monumento tem a maior cúpula sem armadura?",
+   "Em que cidade fica a famosa Opera House?",
+   "Para que serve o para-raios?",
+   "Como se chama a pedra do topo de um arco?",
+   "Em que cidade fica o Burj Khalifa?"
+  ],
+  "horarios": {
+   "tt": "18:13"
+  },
+  "buffer_ids": {
+   "tt": "6b192fdc65553483e01c2844"
+  }
+ },
+ {
+  "arquivo": "longo_004.mp4",
+  "data": "2026-12-09",
+  "tema": "conhecimentos gerais (40 perguntas; no fim revela quiz_036 e quiz_038)",
+  "formato": "longo",
+  "perguntas": [
+   "Qual é a capital do Chile?",
+   "Qual é a capital da Noruega?",
+   "Qual é a capital de Santa Catarina?",
+   "Qual é a capital de Mato Grosso?",
+   "Em que país fica a cidade antiga de Petra?",
+   "Qual rio passa por Paris?",
+   "Qual é o maior planeta rochoso do Sistema Solar?",
+   "Quanto tempo a Terra leva pra girar em si mesma?",
+   "Qual planeta tem a lua Titã?",
+   "Qual é o símbolo químico do ferro?",
+   "Qual é o símbolo químico do sódio?",
+   "Qual órgão filtra o sangue e produz a urina?",
+   "Qual tipo de sangue é o doador universal?",
+   "Qual é o maior primata do mundo?",
+   "Qual animal muda de cor pra se comunicar?",
+   "Como se chama o filhote da ovelha?",
+   "Qual ave é símbolo da paz?",
+   "Quem pintou o teto da Capela Sistina?",
+   "Quem escreveu Romeu e Julieta?",
+   "Quem escreveu Os Lusíadas?",
+   "Quem compôs Aquarela do Brasil?",
+   "Quem é conhecido como o Rei do Baião?",
+   "Em que país surgiram os Jogos Olímpicos?",
+   "Quantos jogadores um time de handebol põe em quadra?",
+   "Quantos sets vencem uma partida de vôlei?",
+   "Em que esporte o saque perfeito se chama ace?",
+   "Quanto dura cada quarto de jogo na NBA?",
+   "Quem foi o primeiro homem a pisar na Lua?",
+   "Qual invenção é atribuída a Gutenberg?",
+   "Quem descobriu a penicilina?",
+   "Que país deu a Estátua da Liberdade aos EUA?",
+   "Em que país fica Chichén Itzá?",
+   "Qual é o maior estado da região Sul?",
+   "Qual é a capital do Rio Grande do Norte?",
+   "O açaí vem de que tipo de planta?",
+   "Qual é a cidade mais populosa da Amazônia?",
+   "Qual é a montanha mais alta da América do Sul?",
+   "Qual é o planeta mais perto da Terra em média?",
+   "Quantas vezes Bad Bunny liderou o Spotify mundial?",
+   "Em que cidade fica a famosa Opera House?"
+  ],
+  "horarios": {
+   "yt": "18:43"
+  },
+  "buffer_ids": {
+   "yt": "6b192fddd1bbd1ce43145870"
+  },
+  "copia": "live_005.mp4"
+ },
+ {
+  "arquivo": "hist_007.mp4",
+  "data": "2026-12-09",
+  "tema": "Por que a cebola faz a gente chorar?",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "enxofre",
+   "corte",
+   "gas",
+   "olho",
+   "faca",
+   "mito",
+   "final"
+  ],
+  "horarios": {
+   "ig": "20:52",
+   "yt": "20:59",
+   "tt": "21:07"
+  },
+  "buffer_ids": {
+   "ig": "6b192fded0d70e13138ccb51",
+   "yt": "6b192fded1bbd1ce431458b6",
+   "tt": "6b192fdfd1bbd1ce431458f0"
+  }
  }
 ]
