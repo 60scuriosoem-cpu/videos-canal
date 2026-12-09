@@ -1,0 +1,37 @@
+{
+ "gancho": "Só quem é curioso acerta as 3",
+ "fala_gancho": "Curiosidades! Só quem é curioso de verdade acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Qual animal tem o focinho com desenho único?",
+   "opcoes": [
+    "Peixe",
+    "Galinha",
+    "Vaca"
+   ],
+   "correta": 2,
+   "fato": "O focinho da vaca funciona como uma digital."
+  },
+  {
+   "pergunta": "Qual é o único planeta sem nome de deus?",
+   "opcoes": [
+    "Vênus",
+    "Marte",
+    "Terra"
+   ],
+   "correta": 2,
+   "fato": "Os outros têm nomes de deuses gregos e romanos."
+  },
+  {
+   "pergunta": "Como as abelhas mostram onde há flores?",
+   "opcoes": [
+    "Zumbindo alto",
+    "Dançando",
+    "Mudando de cor"
+   ],
+   "correta": 1,
+   "fato": "A dança do requebrado aponta a direção."
+  }
+ ],
+ "fala_final": "Acertou as três? Tem muito mais no YouTube. Se inscreve no Curioso em 60s!"
+}

@@ -1,0 +1,67 @@
+{
+ "gancho": "Só quem curte música acerta as 6",
+ "fala_gancho": "Retrospectiva do Spotify e games! Só quem tá por dentro acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Artista mais ouvido do Brasil no Spotify em 2026?",
+   "opcoes": [
+    "MC Ryan SP",
+    "Panda",
+    "Henrique & Juliano"
+   ],
+   "correta": 0,
+   "fato": "Henrique & Juliano e Panda vêm logo atrás."
+  },
+  {
+   "pergunta": "Música mais ouvida do mundo no Spotify em 2026?",
+   "opcoes": [
+    "End of Beginning",
+    "Die With A Smile",
+    "APT."
+   ],
+   "correta": 0,
+   "fato": "É do Djo, projeto do ator Joe Keery."
+  },
+  {
+   "pergunta": "Quantas vezes Bad Bunny liderou o Spotify mundial?",
+   "opcoes": [
+    "3 vezes",
+    "7 vezes",
+    "5 vezes"
+   ],
+   "correta": 2,
+   "fato": "Em 2026 ele foi o mais ouvido pela quinta vez."
+  },
+  {
+   "pergunta": "Qual jogo lidera as indicações do The Game Awards?",
+   "opcoes": [
+    "GTA 6",
+    "Resident Evil",
+    "Zelda"
+   ],
+   "correta": 0,
+   "fato": "A festa dos games é em 10 de dezembro."
+  },
+  {
+   "pergunta": "Podcast mais ouvido do Brasil no Spotify em 2026?",
+   "opcoes": [
+    "Podpah",
+    "Jota Jota Podcast",
+    "Flow"
+   ],
+   "correta": 1,
+   "fato": "O Jota Jota é apresentado por Joel Jota."
+  },
+  {
+   "pergunta": "Qual álbum foi o mais ouvido do mundo em 2026?",
+   "opcoes": [
+    "SOS",
+    "Short n' Sweet",
+    "DeBÍ TiRAR MáS FOToS"
+   ],
+   "correta": 2,
+   "fato": "O disco de Bad Bunny liderou de novo."
+  }
+ ],
+ "fala_final": "Quer mais quiz assim? O quiz completo tá no YouTube. Se inscreve no Curioso em 60s!"
+}

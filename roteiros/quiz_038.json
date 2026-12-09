@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem manja de obra acerta as 3",
+ "fala_gancho": "Engenharia! Só quem manja de construção acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Qual metal reforça o concreto armado?",
+   "opcoes": [
+    "Alumínio",
+    "Cobre",
+    "Aço"
+   ],
+   "correta": 2,
+   "fato": "O aço aguenta a tração; o concreto, a compressão."
+  },
+  {
+   "pergunta": "Qual monumento tem a maior cúpula sem armadura?",
+   "opcoes": [
+    "Coliseu",
+    "Panteão",
+    "Partenon"
+   ],
+   "correta": 1,
+   "fato": "A cúpula do Panteão, em Roma, tem 43 m."
+  },
+  {
+   "pergunta": "Em que cidade fica a famosa Opera House?",
+   "opcoes": [
+    "Londres",
+    "Nova York",
+    "Sydney"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta da terceira tá no quiz completo do canal. Se inscreve!"
+}

@@ -1,0 +1,67 @@
+{
+ "gancho": "Só quem manja de obra acerta as 6",
+ "fala_gancho": "Engenharia! Só quem manja de construção acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Qual metal reforça o concreto armado?",
+   "opcoes": [
+    "Alumínio",
+    "Cobre",
+    "Aço"
+   ],
+   "correta": 2,
+   "fato": "O aço aguenta a tração; o concreto, a compressão."
+  },
+  {
+   "pergunta": "Qual monumento tem a maior cúpula sem armadura?",
+   "opcoes": [
+    "Coliseu",
+    "Panteão",
+    "Partenon"
+   ],
+   "correta": 1,
+   "fato": "A cúpula do Panteão, em Roma, tem 43 m."
+  },
+  {
+   "pergunta": "Em que cidade fica a famosa Opera House?",
+   "opcoes": [
+    "Londres",
+    "Sydney",
+    "Nova York"
+   ],
+   "correta": 1,
+   "fato": "O teto parece velas de barco abertas."
+  },
+  {
+   "pergunta": "Para que serve o para-raios?",
+   "opcoes": [
+    "Afastar raios",
+    "Levar o raio ao chão",
+    "Atrair chuva"
+   ],
+   "correta": 1,
+   "fato": "Ele dá um caminho seguro até a terra."
+  },
+  {
+   "pergunta": "Como se chama a pedra do topo de um arco?",
+   "opcoes": [
+    "Pedra-base",
+    "Pedra-pilar",
+    "Pedra-chave"
+   ],
+   "correta": 2,
+   "fato": "Ela trava todas as outras pedras do arco."
+  },
+  {
+   "pergunta": "Em que cidade fica o Burj Khalifa?",
+   "opcoes": [
+    "Dubai",
+    "Doha",
+    "Abu Dhabi"
+   ],
+   "correta": 0,
+   "fato": "Fica nos Emirados Árabes Unidos."
+  }
+ ],
+ "fala_final": "Mais quiz de engenharia no YouTube. Se inscreve no Curioso em 60s!"
+}

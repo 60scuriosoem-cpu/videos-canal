@@ -1,0 +1,67 @@
+{
+ "gancho": "Só quem é curioso acerta as 6",
+ "fala_gancho": "Curiosidades! Só quem é curioso de verdade acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Qual animal tem o focinho com desenho único?",
+   "opcoes": [
+    "Peixe",
+    "Galinha",
+    "Vaca"
+   ],
+   "correta": 2,
+   "fato": "O focinho da vaca funciona como uma digital."
+  },
+  {
+   "pergunta": "Qual é o único planeta sem nome de deus?",
+   "opcoes": [
+    "Vênus",
+    "Marte",
+    "Terra"
+   ],
+   "correta": 2,
+   "fato": "Os outros têm nomes de deuses gregos e romanos."
+  },
+  {
+   "pergunta": "Como as abelhas mostram onde há flores?",
+   "opcoes": [
+    "Zumbindo alto",
+    "Dançando",
+    "Mudando de cor"
+   ],
+   "correta": 1,
+   "fato": "A dança do requebrado aponta a direção."
+  },
+  {
+   "pergunta": "Qual é o nome do osso do joelho?",
+   "opcoes": [
+    "Patela",
+    "Úmero",
+    "Fêmur"
+   ],
+   "correta": 0,
+   "fato": "A patela protege a articulação do joelho."
+  },
+  {
+   "pergunta": "De que cor fica o pôr do sol em Marte?",
+   "opcoes": [
+    "Azulado",
+    "Roxo",
+    "Verde"
+   ],
+   "correta": 0,
+   "fato": "A poeira fina de lá espalha a luz azul."
+  },
+  {
+   "pergunta": "Quantas patas tem um caranguejo?",
+   "opcoes": [
+    "10",
+    "6",
+    "8"
+   ],
+   "correta": 0,
+   "fato": "Duas delas são as pinças."
+  }
+ ],
+ "fala_final": "Tem quiz completo toda quarta e domingo no YouTube. Se inscreve no canal!"
+}

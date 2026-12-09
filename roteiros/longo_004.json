@@ -1,0 +1,408 @@
+{
+ "gancho": "40 perguntas: quantas você acerta?",
+ "contagem": 5,
+ "fala_gancho": "Quarenta perguntas novas de conhecimentos gerais! E no fim, as respostas dos Shorts de hoje que ficaram em aberto. Conta quantas você acerta. Valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Qual é a capital do Chile?",
+   "opcoes": [
+    "Lima",
+    "Bogotá",
+    "Santiago"
+   ],
+   "correta": 2,
+   "fato": "Fica aos pés da Cordilheira dos Andes."
+  },
+  {
+   "pergunta": "Qual é a capital da Noruega?",
+   "opcoes": [
+    "Estocolmo",
+    "Oslo",
+    "Helsinque"
+   ],
+   "correta": 1,
+   "fato": "É em Oslo que se entrega o Nobel da Paz."
+  },
+  {
+   "pergunta": "Qual é a capital de Santa Catarina?",
+   "opcoes": [
+    "Florianópolis",
+    "Joinville",
+    "Blumenau"
+   ],
+   "correta": 0,
+   "fato": "Boa parte da cidade fica numa ilha."
+  },
+  {
+   "pergunta": "Qual é a capital de Mato Grosso?",
+   "opcoes": [
+    "Campo Grande",
+    "Cuiabá",
+    "Goiânia"
+   ],
+   "correta": 1,
+   "fato": "Campo Grande é a capital de Mato Grosso do Sul."
+  },
+  {
+   "pergunta": "Em que país fica a cidade antiga de Petra?",
+   "opcoes": [
+    "Turquia",
+    "Jordânia",
+    "Egito"
+   ],
+   "correta": 1,
+   "fato": "Ela foi esculpida direto na rocha."
+  },
+  {
+   "pergunta": "Qual rio passa por Paris?",
+   "opcoes": [
+    "Sena",
+    "Danúbio",
+    "Tâmisa"
+   ],
+   "correta": 0,
+   "fato": "O Tâmisa é o rio de Londres."
+  },
+  {
+   "pergunta": "Qual é o maior planeta rochoso do Sistema Solar?",
+   "opcoes": [
+    "Marte",
+    "Terra",
+    "Vênus"
+   ],
+   "correta": 1,
+   "fato": "Os gigantes gasosos são bem maiores."
+  },
+  {
+   "pergunta": "Quanto tempo a Terra leva pra girar em si mesma?",
+   "opcoes": [
+    "Cerca de 12 h",
+    "Cerca de 24 h",
+    "365 dias"
+   ],
+   "correta": 1,
+   "fato": "Os 365 dias são a volta ao redor do Sol."
+  },
+  {
+   "pergunta": "Qual planeta tem a lua Titã?",
+   "opcoes": [
+    "Saturno",
+    "Júpiter",
+    "Netuno"
+   ],
+   "correta": 0,
+   "fato": "Titã tem lagos de metano líquido."
+  },
+  {
+   "pergunta": "Qual é o símbolo químico do ferro?",
+   "opcoes": [
+    "Ir",
+    "Fe",
+    "Fr"
+   ],
+   "correta": 1,
+   "fato": "Vem do latim ferrum."
+  },
+  {
+   "pergunta": "Qual é o símbolo químico do sódio?",
+   "opcoes": [
+    "So",
+    "Na",
+    "Sd"
+   ],
+   "correta": 1,
+   "fato": "Vem do latim natrium."
+  },
+  {
+   "pergunta": "Qual órgão filtra o sangue e produz a urina?",
+   "opcoes": [
+    "Rim",
+    "Pulmão",
+    "Fígado"
+   ],
+   "correta": 0,
+   "fato": "A gente tem dois rins."
+  },
+  {
+   "pergunta": "Qual tipo de sangue é o doador universal?",
+   "opcoes": [
+    "AB positivo",
+    "A positivo",
+    "O negativo"
+   ],
+   "correta": 2,
+   "fato": "Ele pode ser doado a quase todos os tipos."
+  },
+  {
+   "pergunta": "Qual é o maior primata do mundo?",
+   "opcoes": [
+    "Orangotango",
+    "Chimpanzé",
+    "Gorila"
+   ],
+   "correta": 2,
+   "fato": "Um gorila macho passa fácil de 150 kg."
+  },
+  {
+   "pergunta": "Qual animal muda de cor pra se comunicar?",
+   "opcoes": [
+    "Camaleão",
+    "Iguana",
+    "Sapo"
+   ],
+   "correta": 0,
+   "fato": "A cor muda com o humor e a temperatura."
+  },
+  {
+   "pergunta": "Como se chama o filhote da ovelha?",
+   "opcoes": [
+    "Cordeiro",
+    "Potro",
+    "Bezerro"
+   ],
+   "correta": 0,
+   "fato": "Potro é o filhote do cavalo."
+  },
+  {
+   "pergunta": "Qual ave é símbolo da paz?",
+   "opcoes": [
+    "Coruja",
+    "Águia",
+    "Pomba branca"
+   ],
+   "correta": 2,
+   "fato": "A pomba com ramo de oliveira é bem antiga."
+  },
+  {
+   "pergunta": "Quem pintou o teto da Capela Sistina?",
+   "opcoes": [
+    "Da Vinci",
+    "Michelangelo",
+    "Rafael"
+   ],
+   "correta": 1,
+   "fato": "Ele levou cerca de quatro anos."
+  },
+  {
+   "pergunta": "Quem escreveu Romeu e Julieta?",
+   "opcoes": [
+    "Shakespeare",
+    "Camões",
+    "Cervantes"
+   ],
+   "correta": 0,
+   "fato": "A peça é do fim do século 16."
+  },
+  {
+   "pergunta": "Quem escreveu Os Lusíadas?",
+   "opcoes": [
+    "Camões",
+    "Fernando Pessoa",
+    "Machado de Assis"
+   ],
+   "correta": 0,
+   "fato": "O poema foi publicado em 1572."
+  },
+  {
+   "pergunta": "Quem compôs Aquarela do Brasil?",
+   "opcoes": [
+    "Noel Rosa",
+    "Ary Barroso",
+    "Tom Jobim"
+   ],
+   "correta": 1,
+   "fato": "A música é de 1939."
+  },
+  {
+   "pergunta": "Quem é conhecido como o Rei do Baião?",
+   "opcoes": [
+    "Gilberto Gil",
+    "Luiz Gonzaga",
+    "Dominguinhos"
+   ],
+   "correta": 1,
+   "fato": "Asa Branca é dele com Humberto Teixeira."
+  },
+  {
+   "pergunta": "Em que país surgiram os Jogos Olímpicos?",
+   "opcoes": [
+    "Egito",
+    "Grécia",
+    "Itália"
+   ],
+   "correta": 1,
+   "fato": "Começaram em Olímpia, na Antiguidade."
+  },
+  {
+   "pergunta": "Quantos jogadores um time de handebol põe em quadra?",
+   "opcoes": [
+    "6",
+    "7",
+    "5"
+   ],
+   "correta": 1,
+   "fato": "São seis na linha e um goleiro."
+  },
+  {
+   "pergunta": "Quantos sets vencem uma partida de vôlei?",
+   "opcoes": [
+    "2",
+    "4",
+    "3"
+   ],
+   "correta": 2,
+   "fato": "Ganha quem fizer três de até cinco sets."
+  },
+  {
+   "pergunta": "Em que esporte o saque perfeito se chama ace?",
+   "opcoes": [
+    "Natação",
+    "Futebol",
+    "Tênis"
+   ],
+   "correta": 2,
+   "fato": "É o saque que o rival nem consegue tocar."
+  },
+  {
+   "pergunta": "Quanto dura cada quarto de jogo na NBA?",
+   "opcoes": [
+    "10 minutos",
+    "15 minutos",
+    "12 minutos"
+   ],
+   "correta": 2,
+   "fato": "Nas regras da FIBA são 10 minutos."
+  },
+  {
+   "pergunta": "Quem foi o primeiro homem a pisar na Lua?",
+   "opcoes": [
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Yuri Gagarin"
+   ],
+   "correta": 0,
+   "fato": "Gagarin foi o primeiro no espaço."
+  },
+  {
+   "pergunta": "Qual invenção é atribuída a Gutenberg?",
+   "opcoes": [
+    "Lâmpada",
+    "Telefone",
+    "Prensa móvel"
+   ],
+   "correta": 2,
+   "fato": "Foi por volta de 1450, na Alemanha."
+  },
+  {
+   "pergunta": "Quem descobriu a penicilina?",
+   "opcoes": [
+    "Marie Curie",
+    "Alexander Fleming",
+    "Louis Pasteur"
+   ],
+   "correta": 1,
+   "fato": "A descoberta foi em 1928."
+  },
+  {
+   "pergunta": "Que país deu a Estátua da Liberdade aos EUA?",
+   "opcoes": [
+    "Espanha",
+    "Inglaterra",
+    "França"
+   ],
+   "correta": 2,
+   "fato": "Ela foi inaugurada em 1886."
+  },
+  {
+   "pergunta": "Em que país fica Chichén Itzá?",
+   "opcoes": [
+    "Guatemala",
+    "Peru",
+    "México"
+   ],
+   "correta": 2,
+   "fato": "Foi uma grande cidade maia."
+  },
+  {
+   "pergunta": "Qual é o maior estado da região Sul?",
+   "opcoes": [
+    "Rio Grande do Sul",
+    "Paraná",
+    "Santa Catarina"
+   ],
+   "correta": 0,
+   "fato": "Santa Catarina é o menor dos três."
+  },
+  {
+   "pergunta": "Qual é a capital do Rio Grande do Norte?",
+   "opcoes": [
+    "João Pessoa",
+    "Mossoró",
+    "Natal"
+   ],
+   "correta": 2,
+   "fato": "Natal é chamada de Cidade do Sol."
+  },
+  {
+   "pergunta": "O açaí vem de que tipo de planta?",
+   "opcoes": [
+    "Palmeira",
+    "Arbusto",
+    "Cipó"
+   ],
+   "correta": 0,
+   "fato": "O açaizeiro é nativo da Amazônia."
+  },
+  {
+   "pergunta": "Qual é a cidade mais populosa da Amazônia?",
+   "opcoes": [
+    "Manaus",
+    "Porto Velho",
+    "Belém"
+   ],
+   "correta": 0,
+   "fato": "Manaus passa de 2 milhões de habitantes."
+  },
+  {
+   "pergunta": "Qual é a montanha mais alta da América do Sul?",
+   "opcoes": [
+    "Huascarán",
+    "Aconcágua",
+    "Pico da Neblina"
+   ],
+   "correta": 1,
+   "fato": "Fica na Argentina, com quase 7 mil metros."
+  },
+  {
+   "pergunta": "Qual é o planeta mais perto da Terra em média?",
+   "opcoes": [
+    "Marte",
+    "Vênus",
+    "Mercúrio"
+   ],
+   "correta": 2,
+   "fato": "Na média do tempo, Mercúrio fica mais perto."
+  },
+  {
+   "pergunta": "Quantas vezes Bad Bunny liderou o Spotify mundial?",
+   "opcoes": [
+    "7 vezes",
+    "3 vezes",
+    "5 vezes"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short de hoje: cinco vezes!"
+  },
+  {
+   "pergunta": "Em que cidade fica a famosa Opera House?",
+   "opcoes": [
+    "Nova York",
+    "Londres",
+    "Sydney"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short de hoje: Sydney, Austrália!"
+  }
+ ],
+ "fala_final": "Fim do quiz! Quantas você acertou? Se chegou até aqui, se inscreve no canal Curioso em 60s. Toda quarta e domingo tem quiz completo novo!"
+}

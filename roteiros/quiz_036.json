@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem curte música acerta as 3",
+ "fala_gancho": "Retrospectiva do Spotify! Só quem curte música acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Artista mais ouvido do Brasil no Spotify em 2026?",
+   "opcoes": [
+    "MC Ryan SP",
+    "Panda",
+    "Henrique & Juliano"
+   ],
+   "correta": 0,
+   "fato": "Henrique & Juliano e Panda vêm logo atrás."
+  },
+  {
+   "pergunta": "Música mais ouvida do mundo no Spotify em 2026?",
+   "opcoes": [
+    "End of Beginning",
+    "Die With A Smile",
+    "APT."
+   ],
+   "correta": 0,
+   "fato": "É do Djo, projeto do ator Joe Keery."
+  },
+  {
+   "pergunta": "Quantas vezes Bad Bunny liderou o Spotify mundial?",
+   "opcoes": [
+    "3 vezes",
+    "5 vezes",
+    "7 vezes"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta da terceira tá no quiz completo de hoje no canal. Se inscreve no YouTube!"
+}
