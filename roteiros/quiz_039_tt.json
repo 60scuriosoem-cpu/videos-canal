@@ -1,0 +1,67 @@
+{
+ "gancho": "Só quem tá por dentro acerta as 6",
+ "fala_gancho": "Retrospectiva 2026! Só quem tá por dentro acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Quem foi anunciado como o novo James Bond?",
+   "opcoes": [
+    "Robert Pattinson",
+    "Tom Holland",
+    "Henry Cavill"
+   ],
+   "correta": 0,
+   "fato": "A Amazon MGM confirmou em novembro de 2026."
+  },
+  {
+   "pergunta": "Qual seleção eliminou o Brasil na Copa de 2026?",
+   "opcoes": [
+    "França",
+    "Noruega",
+    "Argentina"
+   ],
+   "correta": 1,
+   "fato": "Haaland fez dois gols nas oitavas de final."
+  },
+  {
+   "pergunta": "Quem levou o Oscar 2026 de melhor ator?",
+   "opcoes": [
+    "Wagner Moura",
+    "Michael B. Jordan",
+    "T. Chalamet"
+   ],
+   "correta": 1,
+   "fato": "Ele venceu por Pecadores."
+  },
+  {
+   "pergunta": "Xuxa faz o Último Voo da Nave em qual estádio?",
+   "opcoes": [
+    "Maracanã",
+    "Mineirão",
+    "Morumbi"
+   ],
+   "correta": 0,
+   "fato": "É no dia 20 de dezembro, no Rio."
+  },
+  {
+   "pergunta": "Quem foram as atrações principais do Primavera SP?",
+   "opcoes": [
+    "Strokes/Gorillaz",
+    "Coldplay/Muse",
+    "Oasis/Blur"
+   ],
+   "correta": 0,
+   "fato": "O festival foi em Interlagos, dias 5 e 6/12."
+  },
+  {
+   "pergunta": "Qual cantor de Hello faz show em SP no dia 19/12?",
+   "opcoes": [
+    "Stevie Wonder",
+    "Lionel Richie",
+    "Elton John"
+   ],
+   "correta": 1,
+   "fato": "O show é no Nubank Parque, em São Paulo."
+  }
+ ],
+ "fala_final": "Quer mais? Tem quiz completo no YouTube. Procura Curioso em 60s e se inscreve!"
+}

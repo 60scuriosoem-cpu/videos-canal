@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem é curioso acerta as 3",
+ "fala_gancho": "Ciência maluca! Só quem é curioso de verdade acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Qual animal tem digital quase igual à humana?",
+   "opcoes": [
+    "Coala",
+    "Macaco-prego",
+    "Panda"
+   ],
+   "correta": 0,
+   "fato": "Até no microscópio é difícil diferenciar."
+  },
+  {
+   "pergunta": "O camaleão muda de cor usando o quê?",
+   "opcoes": [
+    "Tinta no sangue",
+    "Cristais na pele",
+    "Pelos coloridos"
+   ],
+   "correta": 1,
+   "fato": "Ele afasta ou aproxima cristais que refletem luz."
+  },
+  {
+   "pergunta": "Em qual planeta o dia dura mais que o ano?",
+   "opcoes": [
+    "Marte",
+    "Vênus",
+    "Júpiter"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta da terceira tá no quiz completo do canal, domingo. Se inscreve pra não perder!"
+}

@@ -1,0 +1,37 @@
+{
+ "gancho": "Só quem tá por dentro acerta as 3",
+ "fala_gancho": "Retrospectiva 2026! Só quem tá por dentro acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Quem foi anunciado como o novo James Bond?",
+   "opcoes": [
+    "Robert Pattinson",
+    "Tom Holland",
+    "Henry Cavill"
+   ],
+   "correta": 0,
+   "fato": "A Amazon MGM confirmou em novembro de 2026."
+  },
+  {
+   "pergunta": "Qual seleção eliminou o Brasil na Copa de 2026?",
+   "opcoes": [
+    "França",
+    "Noruega",
+    "Argentina"
+   ],
+   "correta": 1,
+   "fato": "Haaland fez dois gols nas oitavas de final."
+  },
+  {
+   "pergunta": "Quem levou o Oscar 2026 de melhor ator?",
+   "opcoes": [
+    "Wagner Moura",
+    "Michael B. Jordan",
+    "T. Chalamet"
+   ],
+   "correta": 1,
+   "fato": "Ele venceu por Pecadores."
+  }
+ ],
+ "fala_final": "Mandou bem? Toda quarta e domingo tem quiz completo no YouTube. Se inscreve no Curioso em 60s!"
+}

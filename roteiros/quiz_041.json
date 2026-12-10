@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem conhece o Brasil acerta as 3",
+ "fala_gancho": "Brasil! Só quem conhece o país de verdade acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Qual rio é chamado de Velho Chico?",
+   "opcoes": [
+    "Tocantins",
+    "São Francisco",
+    "Paraíba"
+   ],
+   "correta": 1,
+   "fato": "Nasce em Minas e chega ao mar entre AL e SE."
+  },
+  {
+   "pergunta": "Em que estado fica a Serra da Capivara?",
+   "opcoes": [
+    "Bahia",
+    "Piauí",
+    "Ceará"
+   ],
+   "correta": 1,
+   "fato": "Tem pinturas nas rochas de milhares de anos."
+  },
+  {
+   "pergunta": "Qual fruta tem a castanha do lado de fora?",
+   "opcoes": [
+    "Manga",
+    "Caju",
+    "Coco"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve!"
+}
