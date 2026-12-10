@@ -254,25 +254,56 @@
     }
    ],
    "resultado": {
-    "data": "2026-12-09",
-    "parcial": true,
-    "obs": "Só 06/12 rodou (sem execuções em 07 e 08/12). IG Reels (Buffer 09/12): MANHÃ quiz_034 155 views/9,9 s médios (melhor retenção); TARDE quiz_033 831 views/1,5 s (maior alcance, retenção baixa); NOITE quiz_035 129/1,7 s e hist_006 35/3,2 s. YT: hist_006 703 views; longo_003 0 views. Inconclusivo com 1 dia: ciclo estendido com 09/12 (manhã/tarde/noite de novo); decidir em 10/12."
+    "data": "2026-12-10",
+    "obs": "IG Reels de quiz (Buffer, 10/12 07h): MANHÃ quiz_034 157 views (9,9 s, melhor retenção), quiz_037 6; TARDE quiz_033 831 (maior alcance), quiz_036 6; NOITE quiz_035 129, quiz_038 1. Os Reels de 09/12 ainda estavam quase zerados com 10–20 h (possível atraso de métrica). YT à noite segue forte para historinha (hist_006 704, hist_007 279 em 7 h).",
+    "decisao": "Quiz no IG fica de manhã e no almoço (manhã = retenção, tarde = alcance); a noite fica para a historinha (vai bem no YT) e para o quiz da 2ª vaga do YT. Reavaliar se os Reels de 09/12 seguirem zerados."
    }
+  },
+  {
+   "inicio": "2026-12-10",
+   "fim_previsto": "2026-12-12",
+   "variavel": "2ª vaga do YouTube: quiz Short vs. 2ª historinha (qual traz mais views/inscritos no YT)",
+   "versoes": {
+    "quiz": [
+     "quiz_041 Brasil aberto (YT 22:12) 10/12"
+    ],
+    "historinha": [
+     "11/12 e 12/12: fazer 2 historinhas no dia (uma na 1ª vaga ~19-20h, outra na 2ª vaga ≥2h depois)"
+    ]
+   },
+   "metrica": "views do Short no YT em 24 h + inscritos ganhos no dia (Metricool YTEV05)",
+   "pendente_revelar": [
+    {
+     "de": "quiz_040",
+     "resposta": "B) Vênus (gira em 243 dias, ano de 225)",
+     "revelar_em": "longo_005 (domingo 13/12)"
+    },
+    {
+     "de": "quiz_041",
+     "resposta": "B) Caju",
+     "revelar_em": "longo_005 (domingo 13/12)"
+    }
+   ]
   }
  ],
  "fila": [
-  "com/sem Story chamando pro YouTube",
-  "2 historinhas/dia vs 1 (historinha segue com melhor retenção)"
+  "com/sem Story chamando pro YouTube"
  ],
  "obs_limite_youtube": "Buffer recusa 3º post no YouTube em janela móvel de 24h (29/11 16:38 falhou com 28/11 17:47 e 19:03 na janela). Conferir as últimas 24h antes de agendar.",
  "obs_limite_youtube_0212": "YT em 01/12: Traço 19:26 + quiz_020 20:54. Em 02/12 o longo_002 deve sair entre 20:55 e 21:20 (janela móvel de 24h), e conferir se a Traço tem post no YT no dia.",
  "obs_limite_youtube_0312": "YT em 02/12: longo_002 19:37 + hist_002 21:39. Em 03/12 o 1º post no YT só depois de 19:40 e o 2º depois de 21:41 (janela móvel de 24h).",
  "obs_limite_youtube_0412": "YT em 03/12: hist_003 20:02 + quiz_025 22:11. Em 04/12 o 1º post no YT só depois de 20:04 e o 2º depois de 22:13 (janela móvel de 24h).",
  "obs_limite_youtube_0512": "YT em 04/12: hist_004 20:14 + quiz_029 22:19. Em 05/12 o 1º post no YT só depois de 20:16 e o 2º depois de 22:21 (janela móvel de 24h) — 22:21 passa da faixa 22:20, então no máx. 1 YT em 05/12 à noite, ou usar 1 vaga cedo só se a janela permitir.",
- "obs_story_youtube": "stories/story_youtube_v2.jpg segue 404 em 09/12 — Story do YouTube não postado.",
+ "obs_story_youtube": "stories/story_youtube_v2.jpg segue 404 em 10/12 — Story do YouTube não postado.",
  "obs_limite_youtube_0612": "YT em 05/12: só hist_005 20:27 (janela móvel impedia 2º post antes de 22:21). Em 06/12 (domingo, longo_003) qualquer horário a partir de 15:10 está livre; 2º post do dia ≥2h depois.",
  "obs_limite_youtube_0712": "YT em 06/12: longo_003 16:47 + hist_006 19:52. Em 07/12 o 1º post no YT só depois de 16:49 e o 2º depois de 19:54 (janela móvel de 24h).",
  "obs_limite_youtube_1012": "YT em 09/12: longo_004 18:43 + hist_007 20:59. Em 10/12 o 1º post no YT só depois de 18:45 e o 2º depois de 21:01 (janela móvel de 24h).",
  "obs_buffer_upload": "09/12: upload_asset do Buffer pede permissão extra (conector), mas create_post aceita assets [{video:{url:RAW}}] direto — usar assim.",
- "obs_tiktok": "TikTok com 0 views em todos os posts medidos (>2 ciclos). Provável publicação privada/limitada via API ou conta sem distribuição; pedir ao Raul para conferir no app."
+ "obs_tiktok": "TikTok com 0 views em todos os posts medidos (>2 ciclos). Provável publicação privada/limitada via API ou conta sem distribuição; pedir ao Raul para conferir no app.",
+ "obs_limite_youtube_1112": "YT em 10/12: hist_008 19:51 + quiz_041 22:12. Em 11/12 o 1º post no YT só depois de 19:53 e o 2º depois de 22:14 (janela móvel de 24h) — 22:14 está dentro da faixa até 22:20.",
+ "numeros_1012": {
+  "yt_inscritos": 4,
+  "ig_seguidores": 1193,
+  "fonte": "Metricool 08-09/12"
+ }
 }

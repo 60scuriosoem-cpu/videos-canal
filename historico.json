@@ -1939,5 +1939,156 @@
    "yt": "6b192fded1bbd1ce431458b6",
    "tt": "6b192fdfd1bbd1ce431458f0"
   }
+ },
+ {
+  "arquivo": "quiz_040.mp4",
+  "data": "2026-12-10",
+  "tema": "curiosidades gerais (ciência/animais/espaço)",
+  "formato": "reel_aberto (manhã)",
+  "perguntas": [
+   "Qual animal tem digital quase igual à humana?",
+   "O camaleão muda de cor usando o quê?",
+   "Em qual planeta o dia dura mais que o ano?"
+  ],
+  "horarios": {
+   "ig": "08:41"
+  },
+  "buffer_ids": {
+   "ig": "6b1a7ed976a667c5365f6817"
+  }
+ },
+ {
+  "arquivo": "quiz_040_tt.mp4",
+  "data": "2026-12-10",
+  "tema": "curiosidades gerais",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual animal tem digital quase igual à humana?",
+   "O camaleão muda de cor usando o quê?",
+   "Em qual planeta o dia dura mais que o ano?",
+   "Qual planeta gira deitado, quase de lado?",
+   "Qual metal é líquido na temperatura ambiente?",
+   "Qual destes animais consegue dormir em pé?"
+  ],
+  "horarios": {
+   "tt": "08:49"
+  },
+  "buffer_ids": {
+   "tt": "6b1a7efeb22625cef2b24c00"
+  }
+ },
+ {
+  "arquivo": "hist_007.mp4",
+  "data": "2026-12-10",
+  "tema": "reuso story (Reel de 09/12 com mais views até 07h: 7)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "10:27"
+  },
+  "buffer_ids": {
+   "ig": "6b1a7efe19d3d7db34a49a1d"
+  }
+ },
+ {
+  "arquivo": "quiz_039.mp4",
+  "data": "2026-12-10",
+  "tema": "cultura pop (Retrospectiva 2026: 007, Copa, Oscar)",
+  "formato": "reel_completo (tarde)",
+  "perguntas": [
+   "Quem foi anunciado como o novo James Bond?",
+   "Qual seleção eliminou o Brasil na Copa de 2026?",
+   "Quem levou o Oscar 2026 de melhor ator?"
+  ],
+  "horarios": {
+   "ig": "12:53"
+  },
+  "buffer_ids": {
+   "ig": "6b1a7eff76a667c5365f6ed7"
+  }
+ },
+ {
+  "arquivo": "quiz_039_tt.mp4",
+  "data": "2026-12-10",
+  "tema": "cultura pop (Retrospectiva 2026 + shows de dezembro)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Quem foi anunciado como o novo James Bond?",
+   "Qual seleção eliminou o Brasil na Copa de 2026?",
+   "Quem levou o Oscar 2026 de melhor ator?",
+   "Xuxa faz o Último Voo da Nave em qual estádio?",
+   "Quem foram as atrações principais do Primavera SP?",
+   "Qual cantor de Hello faz show em SP no dia 19/12?"
+  ],
+  "horarios": {
+   "tt": "12:46"
+  },
+  "buffer_ids": {
+   "tt": "6b1a7eff971a0e44b3deccc6"
+  }
+ },
+ {
+  "arquivo": "hist_008.mp4",
+  "data": "2026-12-10",
+  "tema": "Por que o avião deixa um rastro branco no céu?",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "nome",
+   "vapor",
+   "frio",
+   "gelo",
+   "umidade",
+   "cirros",
+   "final"
+  ],
+  "horarios": {
+   "ig": "19:44",
+   "yt": "19:51",
+   "tt": "19:58"
+  },
+  "buffer_ids": {
+   "ig": "6b1a7f0019d3d7db34a49a35",
+   "yt": "6b1a7f0103a432177a97164f",
+   "tt": "6b1a7f0119d3d7db34a49a3f"
+  }
+ },
+ {
+  "arquivo": "quiz_041.mp4",
+  "data": "2026-12-10",
+  "tema": "curiosidades do Brasil",
+  "formato": "reel_aberto (noite) + YT 2ª vaga",
+  "perguntas": [
+   "Qual rio é chamado de Velho Chico?",
+   "Em que estado fica a Serra da Capivara?",
+   "Qual fruta tem a castanha do lado de fora?"
+  ],
+  "horarios": {
+   "ig": "21:52",
+   "yt": "22:12"
+  },
+  "buffer_ids": {
+   "ig": "6b1a7f02971a0e44b3decceb",
+   "yt": "6b1a7f0376a667c5365f6eda"
+  }
+ },
+ {
+  "arquivo": "quiz_041_tt.mp4",
+  "data": "2026-12-10",
+  "tema": "curiosidades do Brasil",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual rio é chamado de Velho Chico?",
+   "Em que estado fica a Serra da Capivara?",
+   "Qual fruta tem a castanha do lado de fora?",
+   "Garantido e Caprichoso são bois de qual cidade?",
+   "Em que estado fica a Ilha de Marajó?",
+   "Em que estado fica Bonito, dos rios cristalinos?"
+  ],
+  "horarios": {
+   "tt": "22:01"
+  },
+  "buffer_ids": {
+   "tt": "6b1a7f0376a667c5365f6ed9"
+  }
  }
 ]
