@@ -2090,5 +2090,180 @@
   "buffer_ids": {
    "tt": "6b1a7f0376a667c5365f6ed9"
   }
+ },
+ {
+  "arquivo": "quiz_044.mp4",
+  "data": "2026-12-11",
+  "tema": "curiosidades gerais (bichos)",
+  "formato": "reel_aberto (manhã)",
+  "perguntas": [
+   "Qual é o único mamífero que voa de verdade?",
+   "Que alimento já foi achado em tumbas do Egito?",
+   "Qual destes animais consegue dormir em pé?"
+  ],
+  "horarios": {
+   "ig": "08:42"
+  },
+  "buffer_ids": {
+   "ig": "6b1bd2069ec8fcea655fb2db"
+  }
+ },
+ {
+  "arquivo": "quiz_044_tt.mp4",
+  "data": "2026-12-11",
+  "tema": "curiosidades gerais (bichos)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual é o único mamífero que voa de verdade?",
+   "Que alimento já foi achado em tumbas do Egito?",
+   "Qual destes animais consegue dormir em pé?",
+   "Qual é o maior animal que já existiu?",
+   "Qual é a maior ave do mundo?",
+   "Quanto a coruja consegue girar a cabeça?"
+  ],
+  "horarios": {
+   "tt": "08:33"
+  },
+  "buffer_ids": {
+   "tt": "6b1bd2069ec8fcea655fb298"
+  }
+ },
+ {
+  "arquivo": "quiz_043.mp4",
+  "data": "2026-12-11",
+  "tema": "engenharia e construções (MASP, Três Gargantas, Panteão)",
+  "formato": "reel_aberto (almoço)",
+  "perguntas": [
+   "O vão livre do MASP tem cerca de quantos metros?",
+   "A usina das Três Gargantas fica em qual país?",
+   "Qual povo antigo fez a cúpula do Panteão?"
+  ],
+  "horarios": {
+   "ig": "11:41"
+  },
+  "buffer_ids": {
+   "ig": "6b1bd218c7ae215a6756e176"
+  }
+ },
+ {
+  "arquivo": "quiz_043_tt.mp4",
+  "data": "2026-12-11",
+  "tema": "engenharia e construções",
+  "formato": "tiktok",
+  "perguntas": [
+   "O vão livre do MASP tem cerca de quantos metros?",
+   "A usina das Três Gargantas fica em qual país?",
+   "Qual povo antigo fez a cúpula do Panteão?",
+   "A Tower Bridge, de Londres, abriu em que ano?",
+   "Por que a Tower Bridge se abre?",
+   "O buraco no teto do Panteão se chama..."
+  ],
+  "horarios": {
+   "tt": "11:47"
+  },
+  "buffer_ids": {
+   "tt": "6b1bd219e8ba298c78b6fb7a"
+  }
+ },
+ {
+  "arquivo": "quiz_042.mp4",
+  "data": "2026-12-11",
+  "tema": "cultura pop (Netflix dez/2026: Ilhados com a Sogra, Galinha Pintadinha; Chitãozinho e Xororó)",
+  "formato": "reel_completo (tarde)",
+  "perguntas": [
+   "Quem apresenta o Ilhados com a Sogra?",
+   "O filme da Galinha Pintadinha celebra quantos anos?",
+   "Chitãozinho e Xororó anunciaram o quê?"
+  ],
+  "horarios": {
+   "ig": "13:44"
+  },
+  "buffer_ids": {
+   "ig": "6b1bd219e8ba298c78b6fb7b"
+  }
+ },
+ {
+  "arquivo": "quiz_042_tt.mp4",
+  "data": "2026-12-11",
+  "tema": "cultura pop",
+  "formato": "tiktok",
+  "perguntas": [
+   "Quem apresenta o Ilhados com a Sogra?",
+   "O filme da Galinha Pintadinha celebra quantos anos?",
+   "Chitãozinho e Xororó anunciaram o quê?",
+   "Minha Melhor Amiga tem Ingrid Guimarães e...?",
+   "Em Tipo Irmãs, a Cinderela é contada por quem?",
+   "Quem estrela Os 12 Signos de Valentina?"
+  ],
+  "horarios": {
+   "tt": "13:49"
+  },
+  "buffer_ids": {
+   "tt": "6b1bd21adbdd42ce3adc9d85"
+  }
+ },
+ {
+  "arquivo": "quiz_039.mp4",
+  "data": "2026-12-11",
+  "tema": "reuso story (melhor Reel de 10/12: 6 views)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "15:23"
+  },
+  "buffer_ids": {
+   "ig": "6b1bd21ae8ba298c78b6fb84"
+  }
+ },
+ {
+  "arquivo": "hist_009.mp4",
+  "data": "2026-12-11",
+  "tema": "Por que o pão cresce?",
+  "formato": "historinha (1ª vaga YT)",
+  "cenas": [
+   "gancho",
+   "fermento",
+   "come",
+   "gluten",
+   "bolhas",
+   "forno",
+   "miolo",
+   "final"
+  ],
+  "horarios": {
+   "tt": "19:54",
+   "ig": "20:01",
+   "yt": "20:07"
+  },
+  "buffer_ids": {
+   "tt": "6b1bd232e8ba298c78b700ed",
+   "ig": "6b1bd232dbdd42ce3adc9f48",
+   "yt": "6b1bd2333075f3a7d028af59"
+  }
+ },
+ {
+  "arquivo": "hist_010.mp4",
+  "data": "2026-12-11",
+  "tema": "Como o elevador ficou seguro? (Elisha Otis)",
+  "formato": "historinha (2ª vaga YT — teste)",
+  "cenas": [
+   "gancho",
+   "otis",
+   "mola",
+   "dentes",
+   "demo",
+   "para",
+   "predio",
+   "final"
+  ],
+  "horarios": {
+   "ig": "22:06",
+   "tt": "22:11",
+   "yt": "22:16"
+  },
+  "buffer_ids": {
+   "ig": "6b1bd2349ec8fcea655fc4ed",
+   "tt": "6b1bd234e8ba298c78b701ab",
+   "yt": "6b1bd2359ec8fcea655fc4fc"
+  }
  }
 ]
