@@ -1,0 +1,38 @@
+{
+ "gancho": "Só engenheiro acerta as 3",
+ "fala_gancho": "Engenharia! Só quem manja de construção acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "O vão livre do MASP tem cerca de quantos metros?",
+   "opcoes": [
+    "34 metros",
+    "74 metros",
+    "140 metros"
+   ],
+   "correta": 1,
+   "fato": "Projeto de Lina Bo Bardi, inaugurado em 1968."
+  },
+  {
+   "pergunta": "A usina das Três Gargantas fica em qual país?",
+   "opcoes": [
+    "Japão",
+    "China",
+    "Índia"
+   ],
+   "correta": 1,
+   "fato": "É a maior hidrelétrica do mundo, no rio Yangtzé."
+  },
+  {
+   "pergunta": "Qual povo antigo fez a cúpula do Panteão?",
+   "opcoes": [
+    "Romanos",
+    "Gregos",
+    "Egípcios"
+   ],
+   "correta": 0,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve!"
+}

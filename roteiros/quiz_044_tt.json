@@ -1,0 +1,67 @@
+{
+ "gancho": "Só curioso de verdade acerta as 6",
+ "fala_gancho": "Bichos e curiosidades! Só curioso de verdade acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Qual é o único mamífero que voa de verdade?",
+   "opcoes": [
+    "Esquilo-voador",
+    "Morcego",
+    "Beija-flor"
+   ],
+   "correta": 1,
+   "fato": "O esquilo-voador só plana de árvore em árvore."
+  },
+  {
+   "pergunta": "Que alimento já foi achado em tumbas do Egito?",
+   "opcoes": [
+    "Mel",
+    "Sorvete",
+    "Chocolate"
+   ],
+   "correta": 0,
+   "fato": "O mel tem pouca água e quase não estraga."
+  },
+  {
+   "pergunta": "Qual destes animais consegue dormir em pé?",
+   "opcoes": [
+    "Cachorro",
+    "Cavalo",
+    "Coelho"
+   ],
+   "correta": 1,
+   "fato": "Uma trava nas pernas segura o corpo sem esforço."
+  },
+  {
+   "pergunta": "Qual é o maior animal que já existiu?",
+   "opcoes": [
+    "Baleia-azul",
+    "T-rex",
+    "Mamute"
+   ],
+   "correta": 0,
+   "fato": "Passa de 30 metros, maior que qualquer dinossauro."
+  },
+  {
+   "pergunta": "Qual é a maior ave do mundo?",
+   "opcoes": [
+    "Ema",
+    "Avestruz",
+    "Pinguim"
+   ],
+   "correta": 1,
+   "fato": "Não voa, mas corre muito e bota o maior ovo."
+  },
+  {
+   "pergunta": "Quanto a coruja consegue girar a cabeça?",
+   "opcoes": [
+    "90 graus",
+    "180 graus",
+    "270 graus"
+   ],
+   "correta": 2,
+   "fato": "Os olhos não se mexem, então ela gira o pescoço."
+  }
+ ],
+ "fala_final": "Quiz completo toda semana no YouTube. Se inscreve no Curioso em 60s!"
+}

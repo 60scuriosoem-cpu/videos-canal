@@ -1,0 +1,67 @@
+{
+ "gancho": "Quem tá por dentro acerta as 6",
+ "fala_gancho": "Quiz do que tá bombando! Só quem tá por dentro acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Quem apresenta o Ilhados com a Sogra?",
+   "opcoes": [
+    "Tatá Werneck",
+    "Fernanda Souza",
+    "Sabrina Sato"
+   ],
+   "correta": 1,
+   "fato": "A 4ª temporada, com famosos, estreou em novembro."
+  },
+  {
+   "pergunta": "O filme da Galinha Pintadinha celebra quantos anos?",
+   "opcoes": [
+    "10 anos",
+    "20 anos",
+    "30 anos"
+   ],
+   "correta": 1,
+   "fato": "Estreou direto no Top 10 da Netflix no Brasil."
+  },
+  {
+   "pergunta": "Chitãozinho e Xororó anunciaram o quê?",
+   "opcoes": [
+    "Fim dos shows",
+    "Um filme",
+    "Turnê na Europa"
+   ],
+   "correta": 0,
+   "fato": "Anúncio no Fantástico, após 56 anos de carreira."
+  },
+  {
+   "pergunta": "Minha Melhor Amiga tem Ingrid Guimarães e...?",
+   "opcoes": [
+    "Mônica Martelli",
+    "Tatá Werneck",
+    "Fernanda Torres"
+   ],
+   "correta": 0,
+   "fato": "Mais de 6 milhões de pessoas viram no cinema."
+  },
+  {
+   "pergunta": "Em Tipo Irmãs, a Cinderela é contada por quem?",
+   "opcoes": [
+    "As irmãs postiças",
+    "A fada madrinha",
+    "O príncipe"
+   ],
+   "correta": 0,
+   "fato": "Ficou duas semanas em 1º lugar na Netflix."
+  },
+  {
+   "pergunta": "Quem estrela Os 12 Signos de Valentina?",
+   "opcoes": [
+    "Giovanna Grigio",
+    "Larissa Manoela",
+    "Bruna Marquezine"
+   ],
+   "correta": 0,
+   "fato": "A série é baseada no livro de Ray Tavares."
+  }
+ ],
+ "fala_final": "Tem quiz completo toda semana no YouTube. Se inscreve no Curioso em 60s!"
+}

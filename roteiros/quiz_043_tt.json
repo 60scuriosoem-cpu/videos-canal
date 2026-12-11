@@ -1,0 +1,67 @@
+{
+ "gancho": "Só engenheiro acerta as 6",
+ "fala_gancho": "Engenharia! Só quem manja de construção acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "O vão livre do MASP tem cerca de quantos metros?",
+   "opcoes": [
+    "34 metros",
+    "74 metros",
+    "140 metros"
+   ],
+   "correta": 1,
+   "fato": "Projeto de Lina Bo Bardi, inaugurado em 1968."
+  },
+  {
+   "pergunta": "A usina das Três Gargantas fica em qual país?",
+   "opcoes": [
+    "Japão",
+    "China",
+    "Índia"
+   ],
+   "correta": 1,
+   "fato": "É a maior hidrelétrica do mundo, no rio Yangtzé."
+  },
+  {
+   "pergunta": "Qual povo antigo fez a cúpula do Panteão?",
+   "opcoes": [
+    "Romanos",
+    "Gregos",
+    "Egípcios"
+   ],
+   "correta": 0,
+   "fato": "Cúpula de concreto, pronta por volta de 125 d.C."
+  },
+  {
+   "pergunta": "A Tower Bridge, de Londres, abriu em que ano?",
+   "opcoes": [
+    "1794",
+    "1894",
+    "1954"
+   ],
+   "correta": 1,
+   "fato": "A obra levou oito anos para ficar pronta."
+  },
+  {
+   "pergunta": "Por que a Tower Bridge se abre?",
+   "opcoes": [
+    "Passar navios",
+    "Trocar trilhos",
+    "Limpar o rio"
+   ],
+   "correta": 0,
+   "fato": "As pistas giram como duas gangorras gigantes."
+  },
+  {
+   "pergunta": "O buraco no teto do Panteão se chama...",
+   "opcoes": [
+    "Óculo",
+    "Chaminé",
+    "Janela"
+   ],
+   "correta": 0,
+   "fato": "Tem 8,8 metros de diâmetro e fica aberto pro céu."
+  }
+ ],
+ "fala_final": "Mais quiz de engenharia no YouTube. Se inscreve no Curioso em 60s!"
+}
