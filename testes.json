@@ -322,5 +322,5 @@
   "fonte": "Metricool 08-09/12"
  },
  "obs_limite_youtube_1212": "YT em 11/12: hist_009 20:07 + hist_010 22:16. Em 12/12 o 1º post no YT só depois de 20:09 e o 2º depois de 22:18 (janela móvel de 24h).",
- "obs_instagram_1112": "Reels do IG despencaram desde 09/12 (1–6 views vs. 129–831 em 06/12). Seguidores IG 1.204 (05/12) → 1.183 (09/12, Metricool). Vigiar; se seguir, testar Reels sem selo isAiGenerated? (não — regra pede true) ou menos Reels/dia."
+ "obs_instagram_1112": "Reels do IG despencaram desde 09/12 (1–6 views vs. 129–831 em 06/12). Seguidores IG 1.204 (05/12) → 1.183 (09/12, Metricool). Vigiar nos próximos 2 dias; se seguir zerado, reduzir para 3 Reels/dia e testar ganchos novos."
 }
