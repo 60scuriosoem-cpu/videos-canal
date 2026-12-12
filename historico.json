@@ -2265,5 +2265,180 @@
    "tt": "6b1bd234e8ba298c78b701ab",
    "yt": "6b1bd2359ec8fcea655fc4fc"
   }
+ },
+ {
+  "arquivo": "quiz_047.mp4",
+  "data": "2026-12-12",
+  "tema": "curiosidades gerais (ciência)",
+  "formato": "reel_aberto (manhã)",
+  "perguntas": [
+   "Pra botânica, qual destes é uma fruta?",
+   "Qual gás deixa a voz fininha?",
+   "Qual elemento é o mais comum no Universo?"
+  ],
+  "horarios": {
+   "ig": "08:13"
+  },
+  "buffer_ids": {
+   "ig": "6b1d218e6424bceeb20e6d81"
+  }
+ },
+ {
+  "arquivo": "quiz_047_tt.mp4",
+  "data": "2026-12-12",
+  "tema": "curiosidades gerais (ciência)",
+  "formato": "tiktok",
+  "perguntas": [
+   "Pra botânica, qual destes é uma fruta?",
+   "Qual gás deixa a voz fininha?",
+   "Qual elemento é o mais comum no Universo?",
+   "O que deixa as folhas das plantas verdes?",
+   "Qual é o mamífero mais lento do mundo?",
+   "Qual é o planeta mais perto da Terra, em média?"
+  ],
+  "horarios": {
+   "tt": "08:21"
+  },
+  "buffer_ids": {
+   "tt": "6b1d218f6424bceeb20e6da5"
+  }
+ },
+ {
+  "arquivo": "quiz_045.mp4",
+  "data": "2026-12-12",
+  "tema": "cultura pop (Spotify Wrapped 2026 + Buscas do Google 2026)",
+  "formato": "reel_completo (almoço)",
+  "perguntas": [
+   "Artista mais ouvido do Spotify Brasil em 2026?",
+   "Música mais ouvida do Spotify Brasil em 2026?",
+   "Qual 'o que é' mais cresceu no Google em 2026?"
+  ],
+  "horarios": {
+   "ig": "12:04"
+  },
+  "buffer_ids": {
+   "ig": "6b1d2190f30f22d706bd14f7"
+  }
+ },
+ {
+  "arquivo": "quiz_045_tt.mp4",
+  "data": "2026-12-12",
+  "tema": "cultura pop",
+  "formato": "tiktok",
+  "perguntas": [
+   "Artista mais ouvido do Spotify Brasil em 2026?",
+   "Música mais ouvida do Spotify Brasil em 2026?",
+   "Qual 'o que é' mais cresceu no Google em 2026?",
+   "Artista mulher mais ouvida no Spotify BR?",
+   "Série mais buscada no Google Brasil em 2026?",
+   "Artista mais ouvido do Spotify no mundo?"
+  ],
+  "horarios": {
+   "tt": "11:56"
+  },
+  "buffer_ids": {
+   "tt": "6b1d218ff30f22d706bd14f6"
+  }
+ },
+ {
+  "arquivo": "quiz_044.mp4",
+  "data": "2026-12-12",
+  "tema": "reuso story (melhor Reel de 11/12: 9 views)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "13:37"
+  },
+  "buffer_ids": {
+   "ig": "6b1d2191f30f22d706bd14f9"
+  }
+ },
+ {
+  "arquivo": "quiz_046.mp4",
+  "data": "2026-12-12",
+  "tema": "curiosidades do Brasil",
+  "formato": "reel_aberto (fim de tarde)",
+  "perguntas": [
+   "Qual bioma só existe no Brasil?",
+   "O Teatro Amazonas fica em qual cidade?",
+   "Qual país NÃO faz fronteira com o Brasil?"
+  ],
+  "horarios": {
+   "ig": "17:52"
+  },
+  "buffer_ids": {
+   "ig": "6b1d21ace4127730e1553549"
+  }
+ },
+ {
+  "arquivo": "quiz_046_tt.mp4",
+  "data": "2026-12-12",
+  "tema": "curiosidades do Brasil",
+  "formato": "tiktok",
+  "perguntas": [
+   "Qual bioma só existe no Brasil?",
+   "O Teatro Amazonas fica em qual cidade?",
+   "Qual país NÃO faz fronteira com o Brasil?",
+   "Qual é a ave símbolo oficial do Brasil?",
+   "Que árvore deu nome ao Brasil?",
+   "Qual cidade é a 'Cidade Maravilhosa'?"
+  ],
+  "horarios": {
+   "tt": "17:58"
+  },
+  "buffer_ids": {
+   "tt": "6b1d21acf30f22d706bd1629"
+  }
+ },
+ {
+  "arquivo": "hist_011.mp4",
+  "data": "2026-12-12",
+  "tema": "Por que o micro-ondas esquenta a comida? (Percy Spencer)",
+  "formato": "historinha (1ª vaga YT)",
+  "cenas": [
+   "gancho",
+   "radar",
+   "choco",
+   "pipoca",
+   "ovo",
+   "agua",
+   "radarange",
+   "final"
+  ],
+  "horarios": {
+   "tt": "19:59",
+   "ig": "20:06",
+   "yt": "20:14"
+  },
+  "buffer_ids": {
+   "tt": "6b1d21ad669944ad5fc946e7",
+   "ig": "6b1d21adf30f22d706bd179e",
+   "yt": "6b1d21aeeb81417f370198c8"
+  }
+ },
+ {
+  "arquivo": "hist_012.mp4",
+  "data": "2026-12-12",
+  "tema": "Como a Ponte Rio-Niterói atravessa o mar?",
+  "formato": "historinha (2ª vaga YT — teste)",
+  "cenas": [
+   "gancho",
+   "ponte",
+   "pilares",
+   "navio",
+   "vao",
+   "aco",
+   "hoje",
+   "final"
+  ],
+  "horarios": {
+   "ig": "22:07",
+   "tt": "22:12",
+   "yt": "22:19"
+  },
+  "buffer_ids": {
+   "ig": "6b1d21ae6424bceeb20e72b0",
+   "tt": "6b1d21af6424bceeb20e72b1",
+   "yt": "6b1d21afbc9ba00e325d3b3f"
+  }
  }
 ]
