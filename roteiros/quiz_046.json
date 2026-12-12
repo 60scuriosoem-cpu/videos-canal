@@ -1,0 +1,38 @@
+{
+ "gancho": "Só brasileiro raiz acerta as 3",
+ "fala_gancho": "Brasil raiz! Só quem conhece o país acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Qual bioma só existe no Brasil?",
+   "opcoes": [
+    "Cerrado",
+    "Caatinga",
+    "Pampa"
+   ],
+   "correta": 1,
+   "fato": "O Pampa chega ao Uruguai e à Argentina."
+  },
+  {
+   "pergunta": "O Teatro Amazonas fica em qual cidade?",
+   "opcoes": [
+    "Manaus",
+    "Belém",
+    "Porto Velho"
+   ],
+   "correta": 0,
+   "fato": "Foi erguido no auge do ciclo da borracha."
+  },
+  {
+   "pergunta": "Qual país NÃO faz fronteira com o Brasil?",
+   "opcoes": [
+    "Peru",
+    "Bolívia",
+    "Chile"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve!"
+}

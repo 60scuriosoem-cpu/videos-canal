@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem foi bem na escola acerta as 3",
+ "fala_gancho": "Ciência rápida! Só quem foi bem na escola acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Pra botânica, qual destes é uma fruta?",
+   "opcoes": [
+    "Cenoura",
+    "Batata",
+    "Tomate"
+   ],
+   "correta": 2,
+   "fato": "O tomate nasce da flor e guarda sementes."
+  },
+  {
+   "pergunta": "Qual gás deixa a voz fininha?",
+   "opcoes": [
+    "Hélio",
+    "Oxigênio",
+    "Gás carbônico"
+   ],
+   "correta": 0,
+   "fato": "No hélio o som viaja bem mais rápido."
+  },
+  {
+   "pergunta": "Qual elemento é o mais comum no Universo?",
+   "opcoes": [
+    "Ferro",
+    "Hidrogênio",
+    "Oxigênio"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, no YouTube. Se inscreve!"
+}

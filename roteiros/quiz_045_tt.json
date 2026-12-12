@@ -1,0 +1,67 @@
+{
+ "gancho": "Só quem viveu 2026 acerta as 6",
+ "fala_gancho": "Retrospectiva 2026! Só quem viveu esse ano acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Artista mais ouvido do Spotify Brasil em 2026?",
+   "opcoes": [
+    "Anitta",
+    "MC Ryan SP",
+    "Jorge & Mateus"
+   ],
+   "correta": 1,
+   "fato": "Henrique & Juliano ficaram em 2º lugar."
+  },
+  {
+   "pergunta": "Música mais ouvida do Spotify Brasil em 2026?",
+   "opcoes": [
+    "Auê",
+    "Imperfeito",
+    "Eu Te Seguro"
+   ],
+   "correta": 2,
+   "fato": "É do Panda, numa gravação ao vivo."
+  },
+  {
+   "pergunta": "Qual 'o que é' mais cresceu no Google em 2026?",
+   "opcoes": [
+    "Misantropia",
+    "Farmar aura",
+    "Hantavírus"
+   ],
+   "correta": 0,
+   "fato": "'Farmar aura' veio logo em 2º lugar."
+  },
+  {
+   "pergunta": "Artista mulher mais ouvida no Spotify BR?",
+   "opcoes": [
+    "Ana Castela",
+    "Marília Mendonça",
+    "Anitta"
+   ],
+   "correta": 2,
+   "fato": "Marília Mendonça veio em 2º lugar."
+  },
+  {
+   "pergunta": "Série mais buscada no Google Brasil em 2026?",
+   "opcoes": [
+    "Stranger Things",
+    "Bridgerton",
+    "The Boys"
+   ],
+   "correta": 0,
+   "fato": "Bridgerton e The Boys também entraram no top 5."
+  },
+  {
+   "pergunta": "Artista mais ouvido do Spotify no mundo?",
+   "opcoes": [
+    "Taylor Swift",
+    "The Weeknd",
+    "Bad Bunny"
+   ],
+   "correta": 2,
+   "fato": "Foi a 5ª vez dele no topo do mundo."
+  }
+ ],
+ "fala_final": "Tem quiz completo toda semana no YouTube. Se inscreve no Curioso em 60s!"
+}

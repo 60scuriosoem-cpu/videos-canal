@@ -1,0 +1,67 @@
+{
+ "gancho": "Só brasileiro raiz acerta as 6",
+ "fala_gancho": "Brasil raiz! Só quem conhece o país acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Qual bioma só existe no Brasil?",
+   "opcoes": [
+    "Cerrado",
+    "Caatinga",
+    "Pampa"
+   ],
+   "correta": 1,
+   "fato": "O Pampa chega ao Uruguai e à Argentina."
+  },
+  {
+   "pergunta": "O Teatro Amazonas fica em qual cidade?",
+   "opcoes": [
+    "Manaus",
+    "Belém",
+    "Porto Velho"
+   ],
+   "correta": 0,
+   "fato": "Foi erguido no auge do ciclo da borracha."
+  },
+  {
+   "pergunta": "Qual país NÃO faz fronteira com o Brasil?",
+   "opcoes": [
+    "Peru",
+    "Bolívia",
+    "Chile"
+   ],
+   "correta": 2,
+   "fato": "Chile e Equador não fazem fronteira com a gente."
+  },
+  {
+   "pergunta": "Qual é a ave símbolo oficial do Brasil?",
+   "opcoes": [
+    "Arara-azul",
+    "Sabiá-laranjeira",
+    "Tucano"
+   ],
+   "correta": 1,
+   "fato": "Virou ave símbolo por decreto em 2002."
+  },
+  {
+   "pergunta": "Que árvore deu nome ao Brasil?",
+   "opcoes": [
+    "Pau-brasil",
+    "Ipê",
+    "Jatobá"
+   ],
+   "correta": 0,
+   "fato": "Da madeira dela saía uma tinta vermelha."
+  },
+  {
+   "pergunta": "Qual cidade é a 'Cidade Maravilhosa'?",
+   "opcoes": [
+    "Salvador",
+    "Rio de Janeiro",
+    "Florianópolis"
+   ],
+   "correta": 1,
+   "fato": "'Cidade Maravilhosa' é o hino oficial do Rio."
+  }
+ ],
+ "fala_final": "Mais quizzes do Brasil no YouTube. Se inscreve no Curioso em 60s!"
+}
