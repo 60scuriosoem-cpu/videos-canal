@@ -1,0 +1,38 @@
+{
+ "gancho": "Só engenheiro de verdade acerta as 3",
+ "fala_gancho": "Engenharia raiz! Só engenheiro de verdade acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Que obra romana levava água às cidades?",
+   "opcoes": [
+    "Aqueduto",
+    "Viaduto",
+    "Anfiteatro"
+   ],
+   "correta": 0,
+   "fato": "Muitos usavam só a gravidade e uma leve descida."
+  },
+  {
+   "pergunta": "Que forma têm os favos das abelhas?",
+   "opcoes": [
+    "Quadrado",
+    "Hexágono",
+    "Círculo"
+   ],
+   "correta": 1,
+   "fato": "Gasta menos cera e guarda mais mel."
+  },
+  {
+   "pergunta": "O que cobria o Coliseu nos dias de sol?",
+   "opcoes": [
+    "Toldos de pano",
+    "Vidro",
+    "Telhas de barro"
+   ],
+   "correta": 0,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve no YouTube pra ver!"
+}

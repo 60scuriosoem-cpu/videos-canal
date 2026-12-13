@@ -1,0 +1,67 @@
+{
+ "gancho": "Só gamer raiz acerta as 6",
+ "fala_gancho": "The Game Awards 2026! Só gamer raiz acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Qual jogo levou o Jogo do Ano no TGA 2026?",
+   "opcoes": [
+    "GTA 6",
+    "The Witcher 4",
+    "Pokémon Pokopia"
+   ],
+   "correta": 0,
+   "fato": "E venceu 8 das 9 categorias em que concorreu."
+  },
+  {
+   "pergunta": "Qual jogo venceu como o mais aguardado?",
+   "opcoes": [
+    "Zelda",
+    "The Witcher 4",
+    "Hollow Knight"
+   ],
+   "correta": 1,
+   "fato": "A festa foi em Los Angeles, no dia 10/12."
+  },
+  {
+   "pergunta": "Qual jogo venceu Melhor Jogo para Família?",
+   "opcoes": [
+    "Big Walk",
+    "Pokémon Pokopia",
+    "Mina The Hollower"
+   ],
+   "correta": 1,
+   "fato": "Pokémon Pokopia levou o prêmio de família!"
+  },
+  {
+   "pergunta": "Qual Zelda levou Melhor Direção de Arte?",
+   "opcoes": [
+    "Ocarina of Time",
+    "Breath of the Wild",
+    "Majora's Mask"
+   ],
+   "correta": 0,
+   "fato": "É o remake do clássico de 1998."
+  },
+  {
+   "pergunta": "Qual streamer brasileiro concorreu no TGA?",
+   "opcoes": [
+    "Cellbit",
+    "Casimiro",
+    "Gaules"
+   ],
+   "correta": 0,
+   "fato": "O prêmio de criador ficou com o IShowSpeed."
+  },
+  {
+   "pergunta": "Qual jogo levou Melhor Jogo Indie?",
+   "opcoes": [
+    "Mina The Hollower",
+    "Big Walk",
+    "Hades II"
+   ],
+   "correta": 0,
+   "fato": "Mina The Hollower venceu entre os indies."
+  }
+ ],
+ "fala_final": "Quiz completo toda quarta e domingo no YouTube. Se inscreve no Curioso em 60s!"
+}

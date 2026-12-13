@@ -1,0 +1,37 @@
+{
+ "gancho": "Só quem manja de bicho acerta as 3",
+ "fala_gancho": "Mundo animal! Só quem manja de bicho acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "O que o camelo guarda na corcova?",
+   "opcoes": [
+    "Água",
+    "Gordura",
+    "Ar"
+   ],
+   "correta": 1,
+   "fato": "É reserva de energia pra dias sem comida."
+  },
+  {
+   "pergunta": "Quantas vértebras tem o pescoço da girafa?",
+   "opcoes": [
+    "7",
+    "14",
+    "25"
+   ],
+   "correta": 0,
+   "fato": "O mesmo número que o nosso, só que enormes!"
+  },
+  {
+   "pergunta": "Por que o morcego dorme de ponta-cabeça?",
+   "opcoes": [
+    "Pra ver melhor",
+    "Pra decolar fácil",
+    "Pra se esquentar"
+   ],
+   "correta": 1,
+   "fato": "É só soltar os pés e já sai voando."
+  }
+ ],
+ "fala_final": "Tem quiz completo novo hoje no YouTube. Se inscreve no Curioso em 60s!"
+}

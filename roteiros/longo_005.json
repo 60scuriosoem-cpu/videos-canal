@@ -1,0 +1,428 @@
+{
+ "gancho": "42 perguntas: quantas você acerta?",
+ "contagem": 5,
+ "fala_gancho": "Quarenta e duas perguntas! E no fim, as respostas dos Shorts que ficaram em aberto. Valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Qual é a capital da Colômbia?",
+   "opcoes": [
+    "Medellín",
+    "Bogotá",
+    "Cali"
+   ],
+   "correta": 1,
+   "fato": "Fica a mais de 2.500 metros de altitude."
+  },
+  {
+   "pergunta": "Qual é a capital do Marrocos?",
+   "opcoes": [
+    "Casablanca",
+    "Rabat",
+    "Marrakech"
+   ],
+   "correta": 1,
+   "fato": "Casablanca é maior, mas não é a capital."
+  },
+  {
+   "pergunta": "Qual é a capital da Suíça?",
+   "opcoes": [
+    "Zurique",
+    "Genebra",
+    "Berna"
+   ],
+   "correta": 2,
+   "fato": "Oficialmente, Berna é a 'cidade federal'."
+  },
+  {
+   "pergunta": "Qual é a capital da Nova Zelândia?",
+   "opcoes": [
+    "Auckland",
+    "Wellington",
+    "Sydney"
+   ],
+   "correta": 1,
+   "fato": "Auckland é a maior cidade do país."
+  },
+  {
+   "pergunta": "Qual é a capital da Coreia do Sul?",
+   "opcoes": [
+    "Seul",
+    "Busan",
+    "Tóquio"
+   ],
+   "correta": 0,
+   "fato": "Busan é a segunda maior cidade do país."
+  },
+  {
+   "pergunta": "Qual é a capital do Peru?",
+   "opcoes": [
+    "Cusco",
+    "Lima",
+    "La Paz"
+   ],
+   "correta": 1,
+   "fato": "Machu Picchu fica na região de Cusco."
+  },
+  {
+   "pergunta": "Qual é a capital da Grécia?",
+   "opcoes": [
+    "Esparta",
+    "Olímpia",
+    "Atenas"
+   ],
+   "correta": 2,
+   "fato": "O Partenon fica no alto da Acrópole."
+  },
+  {
+   "pergunta": "Qual é a capital da Irlanda?",
+   "opcoes": [
+    "Belfast",
+    "Dublin",
+    "Cork"
+   ],
+   "correta": 1,
+   "fato": "Belfast fica na Irlanda do Norte, no Reino Unido."
+  },
+  {
+   "pergunta": "Qual é a capital da Hungria?",
+   "opcoes": [
+    "Praga",
+    "Budapeste",
+    "Viena"
+   ],
+   "correta": 1,
+   "fato": "A cidade é cortada pelo rio Danúbio."
+  },
+  {
+   "pergunta": "Qual é a capital da Tailândia?",
+   "opcoes": [
+    "Bangkok",
+    "Hanói",
+    "Manila"
+   ],
+   "correta": 0,
+   "fato": "Hanói é do Vietnã e Manila, das Filipinas."
+  },
+  {
+   "pergunta": "O que mede um barômetro?",
+   "opcoes": [
+    "Temperatura",
+    "Pressão do ar",
+    "Umidade"
+   ],
+   "correta": 1,
+   "fato": "Pressão caindo pode indicar chuva."
+  },
+  {
+   "pergunta": "O volt mede o quê?",
+   "opcoes": [
+    "Tensão elétrica",
+    "Peso",
+    "Velocidade"
+   ],
+   "correta": 0,
+   "fato": "O nome homenageia o italiano Alessandro Volta."
+  },
+  {
+   "pergunta": "A seda dos tecidos vem de qual bicho?",
+   "opcoes": [
+    "Abelha",
+    "Bicho-da-seda",
+    "Ovelha"
+   ],
+   "correta": 1,
+   "fato": "Ela sai do casulo de uma lagarta."
+  },
+  {
+   "pergunta": "Por que o pulmão esquerdo é menor?",
+   "opcoes": [
+    "Pelo coração",
+    "Pelo fígado",
+    "Pelo estômago"
+   ],
+   "correta": 0,
+   "fato": "Ele divide espaço com o coração."
+  },
+  {
+   "pergunta": "Quantas casas tem um tabuleiro de xadrez?",
+   "opcoes": [
+    "64",
+    "81",
+    "100"
+   ],
+   "correta": 0,
+   "fato": "São 8 fileiras de 8 casas."
+  },
+  {
+   "pergunta": "Qual peça do xadrez só anda na diagonal?",
+   "opcoes": [
+    "Torre",
+    "Bispo",
+    "Cavalo"
+   ],
+   "correta": 1,
+   "fato": "Por isso ele fica sempre na mesma cor."
+  },
+  {
+   "pergunta": "Quem compôs a Nona Sinfonia?",
+   "opcoes": [
+    "Mozart",
+    "Beethoven",
+    "Bach"
+   ],
+   "correta": 1,
+   "fato": "Ele compôs a Nona já surdo."
+  },
+  {
+   "pergunta": "Quanto é 15% de 200?",
+   "opcoes": [
+    "20",
+    "30",
+    "40"
+   ],
+   "correta": 1,
+   "fato": "10% é 20, e 5% é mais 10."
+  },
+  {
+   "pergunta": "Quanto vale a letra L em números romanos?",
+   "opcoes": [
+    "50",
+    "100",
+    "500"
+   ],
+   "correta": 0,
+   "fato": "C vale 100 e D vale 500."
+  },
+  {
+   "pergunta": "Quanto é 7 vezes 8?",
+   "opcoes": [
+    "54",
+    "56",
+    "64"
+   ],
+   "correta": 1,
+   "fato": "Uma das contas que mais confunde na tabuada."
+  },
+  {
+   "pergunta": "Qual destes é um número primo?",
+   "opcoes": [
+    "9",
+    "15",
+    "13"
+   ],
+   "correta": 2,
+   "fato": "Primo só se divide por 1 e por ele mesmo."
+  },
+  {
+   "pergunta": "Qual língua tem mais falantes nativos?",
+   "opcoes": [
+    "Inglês",
+    "Mandarim",
+    "Espanhol"
+   ],
+   "correta": 1,
+   "fato": "Contando só os nativos, o mandarim lidera."
+  },
+  {
+   "pergunta": "Qual cidade é a Big Apple?",
+   "opcoes": [
+    "Nova York",
+    "Chicago",
+    "Londres"
+   ],
+   "correta": 0,
+   "fato": "O apelido ganhou fama numa campanha dos anos 70."
+  },
+  {
+   "pergunta": "Qual é o continente mais populoso?",
+   "opcoes": [
+    "África",
+    "Ásia",
+    "Europa"
+   ],
+   "correta": 1,
+   "fato": "Mais da metade da humanidade vive na Ásia."
+  },
+  {
+   "pergunta": "Qual é o maior animal terrestre?",
+   "opcoes": [
+    "Rinoceronte",
+    "Hipopótamo",
+    "Elefante-africano"
+   ],
+   "correta": 2,
+   "fato": "Ele pode passar de 6 toneladas."
+  },
+  {
+   "pergunta": "Qual país tem mais fusos horários?",
+   "opcoes": [
+    "França",
+    "Rússia",
+    "EUA"
+   ],
+   "correta": 0,
+   "fato": "Por causa dos territórios espalhados pelo mundo."
+  },
+  {
+   "pergunta": "Quantos milímetros tem um centímetro?",
+   "opcoes": [
+    "10",
+    "100",
+    "1.000"
+   ],
+   "correta": 0,
+   "fato": "E mil milímetros formam um metro."
+  },
+  {
+   "pergunta": "Qual é o plural de cidadão?",
+   "opcoes": [
+    "Cidadões",
+    "Cidadãos",
+    "Cidadães"
+   ],
+   "correta": 1,
+   "fato": "Diferente de pão, que vira pães."
+  },
+  {
+   "pergunta": "Quantas sílabas tem paralelepípedo?",
+   "opcoes": [
+    "6",
+    "7",
+    "8"
+   ],
+   "correta": 1,
+   "fato": "Pa-ra-le-le-pí-pe-do: sete sílabas."
+  },
+  {
+   "pergunta": "Qual é o contrário de efêmero?",
+   "opcoes": [
+    "Passageiro",
+    "Duradouro",
+    "Rápido"
+   ],
+   "correta": 1,
+   "fato": "Efêmero é o que dura pouco."
+  },
+  {
+   "pergunta": "Qual é a capital da Finlândia?",
+   "opcoes": [
+    "Helsinque",
+    "Oslo",
+    "Estocolmo"
+   ],
+   "correta": 0,
+   "fato": "Oslo é da Noruega e Estocolmo, da Suécia."
+  },
+  {
+   "pergunta": "Qual é a capital da Polônia?",
+   "opcoes": [
+    "Cracóvia",
+    "Varsóvia",
+    "Gdansk"
+   ],
+   "correta": 1,
+   "fato": "Cracóvia foi a capital por séculos."
+  },
+  {
+   "pergunta": "Quantos zeros tem um milhão?",
+   "opcoes": [
+    "5",
+    "6",
+    "7"
+   ],
+   "correta": 1,
+   "fato": "E um bilhão tem nove zeros."
+  },
+  {
+   "pergunta": "Em que país fica Veneza?",
+   "opcoes": [
+    "França",
+    "Espanha",
+    "Itália"
+   ],
+   "correta": 2,
+   "fato": "A cidade fica sobre mais de cem ilhas."
+  },
+  {
+   "pergunta": "Em qual planeta o dia dura mais que o ano?",
+   "opcoes": [
+    "Marte",
+    "Vênus",
+    "Júpiter"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short de 10/12: Vênus!"
+  },
+  {
+   "pergunta": "Qual fruta tem a castanha do lado de fora?",
+   "opcoes": [
+    "Manga",
+    "Caju",
+    "Coco"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short de 10/12: o caju!"
+  },
+  {
+   "pergunta": "Qual povo antigo fez a cúpula do Panteão?",
+   "opcoes": [
+    "Romanos",
+    "Gregos",
+    "Egípcios"
+   ],
+   "correta": 0,
+   "fato": "Resposta do Short de 11/12: os romanos!"
+  },
+  {
+   "pergunta": "Qual destes animais consegue dormir em pé?",
+   "opcoes": [
+    "Cachorro",
+    "Cavalo",
+    "Coelho"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short de 11/12: o cavalo, que trava as pernas!"
+  },
+  {
+   "pergunta": "Qual país NÃO faz fronteira com o Brasil?",
+   "opcoes": [
+    "Peru",
+    "Bolívia",
+    "Chile"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short de 12/12: o Chile!"
+  },
+  {
+   "pergunta": "Qual elemento é o mais comum no Universo?",
+   "opcoes": [
+    "Ferro",
+    "Hidrogênio",
+    "Oxigênio"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short de 12/12: o hidrogênio!"
+  },
+  {
+   "pergunta": "Qual jogo venceu Melhor Jogo para Família?",
+   "opcoes": [
+    "Big Walk",
+    "Pokémon Pokopia",
+    "Mina The Hollower"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short de hoje: Pokémon Pokopia!"
+  },
+  {
+   "pergunta": "O que cobria o Coliseu nos dias de sol?",
+   "opcoes": [
+    "Toldos de pano",
+    "Vidro",
+    "Telhas de barro"
+   ],
+   "correta": 0,
+   "fato": "Resposta do Short de hoje: toldos de pano, o velário!"
+  }
+ ],
+ "fala_final": "Fim do quiz! Se chegou até aqui, se inscreve no canal Curioso em 60s. Toda quarta e domingo tem quiz completo novo!"
+}

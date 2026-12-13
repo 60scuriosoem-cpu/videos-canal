@@ -1,0 +1,67 @@
+{
+ "gancho": "Só quem ama bicho acerta as 6",
+ "fala_gancho": "Mundo animal! Só quem ama bicho acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "O que o camelo guarda na corcova?",
+   "opcoes": [
+    "Água",
+    "Gordura",
+    "Ar"
+   ],
+   "correta": 1,
+   "fato": "É reserva de energia pra dias sem comida."
+  },
+  {
+   "pergunta": "Quantas vértebras tem o pescoço da girafa?",
+   "opcoes": [
+    "7",
+    "14",
+    "25"
+   ],
+   "correta": 0,
+   "fato": "O mesmo número que o nosso, só que enormes!"
+  },
+  {
+   "pergunta": "Por que o morcego dorme de ponta-cabeça?",
+   "opcoes": [
+    "Pra ver melhor",
+    "Pra decolar fácil",
+    "Pra se esquentar"
+   ],
+   "correta": 1,
+   "fato": "É só soltar os pés e já sai voando."
+  },
+  {
+   "pergunta": "Por onde o golfinho respira?",
+   "opcoes": [
+    "Guelras",
+    "Buraco na cabeça",
+    "Pela pele"
+   ],
+   "correta": 1,
+   "fato": "Ele é mamífero e sobe pra pegar ar."
+  },
+  {
+   "pergunta": "Qual bicho tem digitais parecidas com as nossas?",
+   "opcoes": [
+    "Coala",
+    "Cachorro",
+    "Gato"
+   ],
+   "correta": 0,
+   "fato": "São tão parecidas que podem confundir peritos."
+  },
+  {
+   "pergunta": "Qual bicho tem o maior olho do mundo?",
+   "opcoes": [
+    "Lula-colossal",
+    "Baleia-azul",
+    "Avestruz"
+   ],
+   "correta": 0,
+   "fato": "O olho dela é do tamanho de uma bola!"
+  }
+ ],
+ "fala_final": "Mais quizzes de bichos no YouTube. Se inscreve no Curioso em 60s!"
+}

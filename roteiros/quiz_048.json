@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem é gamer acerta as 3",
+ "fala_gancho": "The Game Awards 2026! Só quem é gamer de verdade acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Qual jogo levou o Jogo do Ano no TGA 2026?",
+   "opcoes": [
+    "GTA 6",
+    "The Witcher 4",
+    "Pokémon Pokopia"
+   ],
+   "correta": 0,
+   "fato": "E venceu 8 das 9 categorias em que concorreu."
+  },
+  {
+   "pergunta": "Qual jogo venceu como o mais aguardado?",
+   "opcoes": [
+    "Zelda",
+    "The Witcher 4",
+    "Hollow Knight"
+   ],
+   "correta": 1,
+   "fato": "A festa foi em Los Angeles, no dia 10/12."
+  },
+  {
+   "pergunta": "Qual jogo venceu Melhor Jogo para Família?",
+   "opcoes": [
+    "Big Walk",
+    "Pokémon Pokopia",
+    "Mina The Hollower"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, que sai hoje no YouTube. Se inscreve!"
+}

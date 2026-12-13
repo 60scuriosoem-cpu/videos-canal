@@ -1,0 +1,67 @@
+{
+ "gancho": "Só engenheiro raiz acerta as 6",
+ "fala_gancho": "Engenharia! Só engenheiro raiz acerta as seis.",
+ "perguntas": [
+  {
+   "pergunta": "Que obra romana levava água às cidades?",
+   "opcoes": [
+    "Aqueduto",
+    "Viaduto",
+    "Anfiteatro"
+   ],
+   "correta": 0,
+   "fato": "Muitos usavam só a gravidade e uma leve descida."
+  },
+  {
+   "pergunta": "Que forma têm os favos das abelhas?",
+   "opcoes": [
+    "Quadrado",
+    "Hexágono",
+    "Círculo"
+   ],
+   "correta": 1,
+   "fato": "Gasta menos cera e guarda mais mel."
+  },
+  {
+   "pergunta": "O que cobria o Coliseu nos dias de sol?",
+   "opcoes": [
+    "Toldos de pano",
+    "Vidro",
+    "Telhas de barro"
+   ],
+   "correta": 0,
+   "fato": "Toldos de pano, o velário, presos em mastros!"
+  },
+  {
+   "pergunta": "Por que janelas de avião são redondas?",
+   "opcoes": [
+    "Por estilo",
+    "Aguentam a pressão",
+    "Dão mais visão"
+   ],
+   "correta": 1,
+   "fato": "Cantos retos acumulam tensão e podem rachar."
+  },
+  {
+   "pergunta": "Qual destes é um tipo de ponte?",
+   "opcoes": [
+    "Estaiada",
+    "Inclinada",
+    "Torcida"
+   ],
+   "correta": 0,
+   "fato": "Os cabos de aço saem direto das torres."
+  },
+  {
+   "pergunta": "Que formato aguenta mais peso em pedra?",
+   "opcoes": [
+    "Arco",
+    "Quadrado",
+    "Losango"
+   ],
+   "correta": 0,
+   "fato": "O arco joga a carga para os lados."
+  }
+ ],
+ "fala_final": "Mais engenharia no YouTube. Se inscreve no Curioso em 60s!"
+}
