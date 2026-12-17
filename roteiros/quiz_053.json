@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem pensa como engenheiro acerta as 3",
+ "fala_gancho": "Só quem pensa como engenheiro acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Por que a tampa de bueiro é redonda?",
+   "opcoes": [
+    "É mais bonita",
+    "Não cai no buraco",
+    "Gasta menos tinta"
+   ],
+   "correta": 1,
+   "fato": "De qualquer lado, ela é mais larga que o vão."
+  },
+  {
+   "pergunta": "Veneza foi erguida sobre estacas de quê?",
+   "opcoes": [
+    "Madeira",
+    "Ferro",
+    "Mármore"
+   ],
+   "correta": 0,
+   "fato": "Debaixo d'água falta oxigênio, e ela quase não apodrece."
+  },
+  {
+   "pergunta": "Qual ponte de Londres balançou e fechou em 2000?",
+   "opcoes": [
+    "Tower Bridge",
+    "London Bridge",
+    "Millennium Bridge"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, domingo. Se inscreve no YouTube!"
+}

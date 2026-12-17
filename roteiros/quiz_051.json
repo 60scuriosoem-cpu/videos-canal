@@ -1,0 +1,38 @@
+{
+ "gancho": "Só quem ama cinema acerta as 3",
+ "fala_gancho": "Semana de estreia gigante! Só quem ama cinema acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "O apelido Dunesday junta Duna com qual filme?",
+   "opcoes": [
+    "Toy Story 5",
+    "Vingadores",
+    "Jumanji"
+   ],
+   "correta": 1,
+   "fato": "Os dois chegaram aos cinemas na mesma semana!"
+  },
+  {
+   "pergunta": "Qual filme lidera o Globo de Ouro 2027?",
+   "opcoes": [
+    "A Odisseia",
+    "Toy Story 5",
+    "Behemoth!"
+   ],
+   "correta": 0,
+   "fato": "O filme de Christopher Nolan tem 9 indicações."
+  },
+  {
+   "pergunta": "Quem apresenta o Globo de Ouro 2027?",
+   "opcoes": [
+    "Tina Fey",
+    "Conan O'Brien",
+    "Nikki Glaser"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, domingo. Se inscreve pra não perder!"
+}

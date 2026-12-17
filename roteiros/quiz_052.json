@@ -1,0 +1,37 @@
+{
+ "gancho": "Só quem manja de natureza acerta as 3",
+ "fala_gancho": "Bichos muito estranhos! Só quem manja de natureza acerta as três.",
+ "perguntas": [
+  {
+   "pergunta": "Que animal faz cocô em forma de cubo?",
+   "opcoes": [
+    "Vombate",
+    "Coala",
+    "Canguru"
+   ],
+   "correta": 0,
+   "fato": "Ele solta até 100 cubinhos numa noite só!"
+  },
+  {
+   "pergunta": "Onde a preguiça é 3x mais rápida que no chão?",
+   "opcoes": [
+    "Na areia",
+    "Na água",
+    "Na lama"
+   ],
+   "correta": 1,
+   "fato": "Ela nada bem e ainda prende muito a respiração."
+  },
+  {
+   "pergunta": "Com que parte do corpo a borboleta sente gosto?",
+   "opcoes": [
+    "Asas",
+    "Antenas",
+    "Patas"
+   ],
+   "correta": 2,
+   "fato": "Ela pousa na folha e já sabe o sabor!"
+  }
+ ],
+ "fala_final": "Todo dia tem curiosidade nova no YouTube. Se inscreve no Curioso em 60s!"
+}
