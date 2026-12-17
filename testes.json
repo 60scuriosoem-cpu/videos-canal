@@ -304,6 +304,38 @@
     ]
    },
    "metrica": "views/alcance do Reel no IG em 24 h + seguidores",
+   "resultado": {
+    "data": "2026-12-17",
+    "obs": "IG Reels (Buffer, 16/12): CURTA quiz_048 22 views, quiz_050 450 (360 alcance, 6,5 s); LONGA quiz_049 12, hist_013 26. Médias 236 vs 19, mas puxadas por 1 Reel só (animais, completo, 22:06): tema, formato e horário variaram junto. Só 1 dia de posts: nada foi publicado de 14 a 16/12 (sem registro de execução).",
+    "decisao": "Legenda curta vira padrão (evidência fraca). O sinal a investigar é o quiz COMPLETO (450) vs. os em aberto do mesmo dia (22 e 12)."
+   }
+  },
+  {
+   "inicio": "2026-12-17",
+   "fim_previsto": "2026-12-19",
+   "variavel": "rodada 2: quiz completo vs. resposta em aberto (legenda curta em todos)",
+   "versoes": {
+    "aberto": [
+     "quiz_053 engenharia (IG 08:43)",
+     "quiz_051 pop (IG 12:38)"
+    ],
+    "completo": [
+     "quiz_052 animais (IG 21:41)"
+    ]
+   },
+   "metrica": "views e tempo médio no IG; RODIZIAR horário e tema entre as versões em 18 e 19/12 para não confundir",
+   "pendente_revelar": [
+    {
+     "de": "quiz_051",
+     "resposta": "C) Nikki Glaser",
+     "revelar_em": "longo_006 (domingo 20/12)"
+    },
+    {
+     "de": "quiz_053",
+     "resposta": "C) Millennium Bridge",
+     "revelar_em": "longo_006 (domingo 20/12)"
+    }
+   ],
    "resultado": null
   }
  ],
@@ -315,7 +347,7 @@
  "obs_limite_youtube_0312": "YT em 02/12: longo_002 19:37 + hist_002 21:39. Em 03/12 o 1º post no YT só depois de 19:40 e o 2º depois de 21:41 (janela móvel de 24h).",
  "obs_limite_youtube_0412": "YT em 03/12: hist_003 20:02 + quiz_025 22:11. Em 04/12 o 1º post no YT só depois de 20:04 e o 2º depois de 22:13 (janela móvel de 24h).",
  "obs_limite_youtube_0512": "YT em 04/12: hist_004 20:14 + quiz_029 22:19. Em 05/12 o 1º post no YT só depois de 20:16 e o 2º depois de 22:21 (janela móvel de 24h) — 22:21 passa da faixa 22:20, então no máx. 1 YT em 05/12 à noite, ou usar 1 vaga cedo só se a janela permitir.",
- "obs_story_youtube": "stories/story_youtube_v2.jpg segue 404 em 13/12 — Story do YouTube não postado.",
+ "obs_story_youtube": "stories/story_youtube_v2.jpg segue 404 em 17/12 — Story do YouTube não postado.",
  "obs_limite_youtube_0612": "YT em 05/12: só hist_005 20:27 (janela móvel impedia 2º post antes de 22:21). Em 06/12 (domingo, longo_003) qualquer horário a partir de 15:10 está livre; 2º post do dia ≥2h depois.",
  "obs_limite_youtube_0712": "YT em 06/12: longo_003 16:47 + hist_006 19:52. Em 07/12 o 1º post no YT só depois de 16:49 e o 2º depois de 19:54 (janela móvel de 24h).",
  "obs_limite_youtube_1012": "YT em 09/12: longo_004 18:43 + hist_007 20:59. Em 10/12 o 1º post no YT só depois de 18:45 e o 2º depois de 21:01 (janela móvel de 24h).",
@@ -330,5 +362,21 @@
  "obs_limite_youtube_1212": "YT em 11/12: hist_009 20:07 + hist_010 22:16. Em 12/12 o 1º post no YT só depois de 20:09 e o 2º depois de 22:18 (janela móvel de 24h).",
  "obs_instagram_1112": "Reels do IG despencaram desde 09/12 (1–6 views vs. 129–831 em 06/12). Seguidores IG 1.204 (05/12) → 1.183 (09/12, Metricool). Vigiar nos próximos 2 dias; se seguir zerado, reduzir para 3 Reels/dia e testar ganchos novos.",
  "obs_limite_youtube_1312": "YT em 12/12: hist_011 20:14 + hist_012 22:19. Em 13/12 (domingo, longo_005) o 1º post no YT só depois de 20:16 e o 2º depois de 22:21 — longo_005 deve sair entre 20:17 e ~22:20 e a historinha fica só IG/TT (ou 1 post YT no dia).",
- "obs_limite_youtube_1412": "YT em 13/12: só longo_005 20:38 (janela móvel impediu 2º post). Em 14/12 o 1º post no YT só depois de 20:40; o 2º pode sair ≥2h depois só se ainda estiver dentro do dia."
+ "obs_limite_youtube_1412": "YT em 13/12: só longo_005 20:38 (janela móvel impediu 2º post). Em 14/12 o 1º post no YT só depois de 20:40; o 2º pode sair ≥2h depois só se ainda estiver dentro do dia.",
+ "obs_limite_youtube_1712": "Em 17/12 o Buffer recusou o 2º post do dia no YouTube: 'maximum number of posts YouTube allows in a day (1)' (antes eram 2). Fila vazia e nenhum post desde 13/12. Planejar 1 YT/dia: historinha; qua/dom só o longo (historinha vai só para o IG). Tentar a 2ª vaga de vez em quando.",
+ "obs_sem_posts_1412_1612": "Nenhum post no YT nem no IG entre 14 e 16/12; longo_006 de quarta 16/12 não saiu. Próximo longo: domingo 20/12 = longo_006.",
+ "numeros_1712": {
+  "yt_inscritos": 5,
+  "ig_seguidores": 1172,
+  "yt_hist_views": {
+   "hist_007": 532,
+   "hist_008": 37,
+   "hist_009": 0,
+   "hist_010": 76,
+   "hist_011": 250,
+   "hist_012": 328
+  },
+  "longo_005_views": 0,
+  "fonte": "Metricool 15-16/12, Buffer 16/12"
+ }
 }

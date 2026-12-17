@@ -2646,5 +2646,93 @@
   "buffer_ids": {
    "tt": "6b1e7538bee0e9daaed40f9b"
   }
+ },
+ {
+  "arquivo": "quiz_053.mp4",
+  "data": "2026-12-17",
+  "tema": "engenharia e construções",
+  "formato": "reel_aberto (manhã)",
+  "perguntas": [
+   "Por que a tampa de bueiro é redonda?",
+   "Veneza foi erguida sobre estacas de quê?",
+   "Qual ponte de Londres balançou e fechou em 2000?"
+  ],
+  "horarios": {
+   "ig": "08:43"
+  },
+  "buffer_ids": {
+   "ig": "6b23b729e686150189d5a61a"
+  }
+ },
+ {
+  "arquivo": "quiz_051.mp4",
+  "data": "2026-12-17",
+  "tema": "cultura pop (cinema, Globo de Ouro 2027)",
+  "formato": "reel_aberto (almoço)",
+  "perguntas": [
+   "O apelido Dunesday junta Duna com qual filme?",
+   "Qual filme lidera o Globo de Ouro 2027?",
+   "Quem apresenta o Globo de Ouro 2027?"
+  ],
+  "horarios": {
+   "ig": "12:38"
+  },
+  "buffer_ids": {
+   "ig": "6b23b73b8bfaf74cf5a79c8d"
+  }
+ },
+ {
+  "arquivo": "quiz_050.mp4",
+  "data": "2026-12-17",
+  "tema": "reuso story (melhor Reel recente: 450 views)",
+  "formato": "ig_story_reuso",
+  "perguntas": [],
+  "horarios": {
+   "ig": "13:47"
+  },
+  "buffer_ids": {
+   "ig_story": "6b23b73c8bfaf74cf5a79c8e"
+  }
+ },
+ {
+  "arquivo": "hist_014.mp4",
+  "data": "2026-12-17",
+  "tema": "Por que o pneu é preto?",
+  "formato": "historinha (única vaga YT)",
+  "cenas": [
+   "gancho",
+   "latex",
+   "gasta",
+   "po",
+   "forte",
+   "sol",
+   "faixa",
+   "final"
+  ],
+  "horarios": {
+   "yt": "19:22",
+   "ig": "19:29"
+  },
+  "buffer_ids": {
+   "yt": "6b23b73c0c1785dcd178f1b5",
+   "ig": "6b23b73c85b585f30fe7988c"
+  }
+ },
+ {
+  "arquivo": "quiz_052.mp4",
+  "data": "2026-12-17",
+  "tema": "curiosidades (animais)",
+  "formato": "reel_completo (noite; só IG, YT recusado pelo limite de 1/dia)",
+  "perguntas": [
+   "Que animal faz cocô em forma de cubo?",
+   "Onde a preguiça é 3x mais rápida que no chão?",
+   "Com que parte do corpo a borboleta sente gosto?"
+  ],
+  "horarios": {
+   "ig": "21:41"
+  },
+  "buffer_ids": {
+   "ig": "6b23b73de686150189d5a778"
+  }
  }
 ]
