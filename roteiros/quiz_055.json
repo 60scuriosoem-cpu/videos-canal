@@ -1,0 +1,10 @@
+{
+ "gancho": "Quem tá por dentro acerta as 3",
+ "fala_gancho": "Cultura pop de dezembro! Quem tá por dentro acerta as três.",
+ "perguntas": [
+  {"pergunta": "Álbum mais ouvido do Brasil no Spotify em 2026 é de...?", "opcoes": ["Henrique & Juliano", "Jorge & Mateus", "Matheus & Kauan"], "correta": 0, "fato": "Manifesto Musical 2 liderou a Retrospectiva 2026."},
+  {"pergunta": "A animação Malu Tatu se passa em qual bioma?", "opcoes": ["Pantanal", "Cerrado", "Caatinga"], "correta": 1, "fato": "Malu é uma tatu-mulita do Cerrado goiano."},
+  {"pergunta": "Em Duna: Parte Três, quem vive a princesa Irulan?", "opcoes": ["Zendaya", "Rebecca Ferguson", "Florence Pugh"], "correta": 2, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "A resposta sai no quiz completo de domingo no YouTube. Se inscreve pra não perder!"
+}

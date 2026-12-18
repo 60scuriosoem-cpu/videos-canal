@@ -1,0 +1,10 @@
+{
+ "gancho": "Bichos com superpoderes: acerta as 3?",
+ "fala_gancho": "Bichos com superpoderes! Vamos ver se você acerta as três.",
+ "perguntas": [
+  {"pergunta": "O que o tamanduá-bandeira NÃO tem?", "opcoes": ["Dentes", "Garras", "Língua"], "correta": 0, "fato": "Ele caça com a língua, que passa de meio metro!"},
+  {"pergunta": "Qual inseto vive dias mesmo sem a cabeça?", "opcoes": ["Formiga", "Barata", "Mosca"], "correta": 1, "fato": "Ela respira por furinhos espalhados no corpo."},
+  {"pergunta": "Qual destas aves consegue voar de ré?", "opcoes": ["Andorinha", "Pica-pau", "Beija-flor"], "correta": 2, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, domingo. Se inscreve no Curioso em 60s!"
+}

@@ -1,0 +1,10 @@
+{
+ "gancho": "Só brasileiro raiz acerta as 3",
+ "fala_gancho": "Bom dia! Três perguntas sobre o Brasil. Só brasileiro raiz acerta todas.",
+ "perguntas": [
+  {"pergunta": "Qual é a menor capital do Brasil em área?", "opcoes": ["Vitória", "Recife", "Aracaju"], "correta": 0, "fato": "A capital do Espírito Santo fica quase toda numa ilha!"},
+  {"pergunta": "Qual estado produz mais vinho no Brasil?", "opcoes": ["Santa Catarina", "Rio Grande do Sul", "Paraná"], "correta": 1, "fato": "A Serra Gaúcha é a maior região de vinho do país."},
+  {"pergunta": "Em que estado nasceu o pão de queijo?", "opcoes": ["Goiás", "São Paulo", "Minas Gerais"], "correta": 2, "fato": "A receita veio das fazendas mineiras, com polvilho."}
+ ],
+ "fala_final": "Quer mais Brasil raiz? Tem quiz novo todo dia no YouTube. Se inscreve no Curioso em 60s!"
+}
