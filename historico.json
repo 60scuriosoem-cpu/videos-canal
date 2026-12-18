@@ -2734,5 +2734,92 @@
   "buffer_ids": {
    "ig": "6b23b73de686150189d5a778"
   }
+ },
+ {
+  "arquivo": "quiz_054.mp4",
+  "data": "2026-12-18",
+  "tema": "curiosidades Brasil",
+  "formato": "reel_completo (manhã)",
+  "perguntas": [
+   "Qual é a menor capital do Brasil em área?",
+   "Qual estado produz mais vinho no Brasil?",
+   "Em que estado nasceu o pão de queijo?"
+  ],
+  "horarios": {
+   "ig": "08:17"
+  },
+  "buffer_ids": {
+   "ig": "6b25089047b7af4606785741"
+  }
+ },
+ {
+  "arquivo": "quiz_055.mp4",
+  "data": "2026-12-18",
+  "tema": "cultura pop (Spotify 2026, Malu Tatu, Duna 3)",
+  "formato": "reel_aberto (almoço)",
+  "perguntas": [
+   "Álbum mais ouvido do Brasil no Spotify em 2026 é de...?",
+   "A animação Malu Tatu se passa em qual bioma?",
+   "Em Duna: Parte Três, quem vive a princesa Irulan?"
+  ],
+  "horarios": {
+   "ig": "12:53"
+  },
+  "buffer_ids": {
+   "ig": "6b250891d38ef6b53931dcaf"
+  }
+ },
+ {
+  "arquivo": "quiz_051.mp4",
+  "data": "2026-12-18",
+  "tema": "reuso story (melhor Reel medido de 17/12: 10 views; hist_014/quiz_052 ainda sem métrica)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:26"
+  },
+  "buffer_ids": {
+   "ig": "6b25089147b7af460678574a"
+  }
+ },
+ {
+  "arquivo": "quiz_056.mp4",
+  "data": "2026-12-18",
+  "tema": "curiosidades (animais)",
+  "formato": "reel_aberto (fim de tarde)",
+  "perguntas": [
+   "O que o tamanduá-bandeira NÃO tem?",
+   "Qual inseto vive dias mesmo sem a cabeça?",
+   "Qual destas aves consegue voar de ré?"
+  ],
+  "horarios": {
+   "ig": "17:58"
+  },
+  "buffer_ids": {
+   "ig": "6b250892d38ef6b53931dcb8"
+  }
+ },
+ {
+  "arquivo": "hist_015.mp4",
+  "data": "2026-12-18",
+  "tema": "A bola de 660 t que segura o Taipei 101 (amortecedor de massa)",
+  "formato": "historinha (única vaga YT)",
+  "cenas": [
+   "gancho",
+   "alto 508 m",
+   "vento",
+   "bola 660 t andares 87-92",
+   "cabos/pêndulo",
+   "truque",
+   "tufão Soudelor 1 m",
+   "final"
+  ],
+  "horarios": {
+   "ig": "20:39",
+   "yt": "20:47"
+  },
+  "buffer_ids": {
+   "ig": "6b250892528dc8e7684612c4",
+   "yt": "6b25089347b7af46067857ac"
+  }
  }
 ]
