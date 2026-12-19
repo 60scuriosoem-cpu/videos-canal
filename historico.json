@@ -2821,5 +2821,92 @@
    "ig": "6b250892528dc8e7684612c4",
    "yt": "6b25089347b7af46067857ac"
   }
+ },
+ {
+  "arquivo": "quiz_058.mp4",
+  "data": "2026-12-19",
+  "tema": "curiosidades (espaço)",
+  "formato": "reel_aberto (almoço)",
+  "perguntas": [
+   "Em qual planeta o dia é mais longo que o ano?",
+   "Quanto dura, mais ou menos, um dia em Marte?",
+   "Quantas Terras caberiam dentro do Sol?"
+  ],
+  "horarios": {
+   "ig": "11:47"
+  },
+  "buffer_ids": {
+   "ig": "6b265a30a35e6e409db83440"
+  }
+ },
+ {
+  "arquivo": "quiz_057.mp4",
+  "data": "2026-12-19",
+  "tema": "cultura pop (estreias de dezembro no streaming)",
+  "formato": "reel_aberto (almoço)",
+  "perguntas": [
+   "Quem narra o doc Marcha das Onças, da Netflix?",
+   "Onde estreou o doc Fernanda, sobre a Montenegro?",
+   "Quem está no elenco da série brasileira Rauls?"
+  ],
+  "horarios": {
+   "ig": "13:49"
+  },
+  "buffer_ids": {
+   "ig": "6b265a31a35e6e409db83476"
+  }
+ },
+ {
+  "arquivo": "quiz_054.mp4",
+  "data": "2026-12-19",
+  "tema": "reuso story (melhor Reel medido de 18/12: 5 views; quiz_056/hist_015 sem métrica)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "15:23"
+  },
+  "buffer_ids": {
+   "ig_story": "6b265a31a35e6e409db834b9"
+  }
+ },
+ {
+  "arquivo": "quiz_059.mp4",
+  "data": "2026-12-19",
+  "tema": "engenharia e construções (Golden Gate, Muralha, Coliseu)",
+  "formato": "reel_aberto (fim de tarde; YT recusado pelo limite 1/dia)",
+  "perguntas": [
+   "Qual é a cor oficial da ponte Golden Gate?",
+   "Dá pra ver a Muralha da China da Lua a olho nu?",
+   "Quanto tempo levou pra construir o Coliseu?"
+  ],
+  "horarios": {
+   "ig": "17:53"
+  },
+  "buffer_ids": {
+   "ig": "6b265a324d1fecd24aa1cc90"
+  }
+ },
+ {
+  "arquivo": "hist_016.mp4",
+  "data": "2026-12-19",
+  "tema": "Como o velcro nasceu de um passeio com cachorro (George de Mestral)",
+  "formato": "historinha (única vaga YT)",
+  "cenas": [
+   "gancho",
+   "passeio 1941",
+   "microscópio",
+   "gancho+laço",
+   "algodão x náilon, ~8 anos",
+   "velours+crochet",
+   "Apollo",
+   "final"
+  ],
+  "horarios": {
+   "yt": "20:58",
+   "ig": "21:06"
+  },
+  "buffer_ids": {
+   "yt": "6b265a324d1fecd24aa1cc91",
+   "ig": "6b265a3387352906be176fe5"
+  }
  }
 ]

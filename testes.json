@@ -347,10 +347,47 @@
      "de": "quiz_056",
      "resposta": "C) Beija-flor",
      "revelar_em": "longo_006 (domingo 20/12)"
+    },
+    {
+     "de": "quiz_057",
+     "resposta": "C) Bruno Gagliasso",
+     "revelar_em": "longo_006 (domingo 20/12)"
+    },
+    {
+     "de": "quiz_058",
+     "resposta": "C) 1,3 milhão",
+     "revelar_em": "longo_006 (domingo 20/12)"
+    },
+    {
+     "de": "quiz_059",
+     "resposta": "C) Menos de 10 anos (≈70–80 d.C.)",
+     "revelar_em": "longo_006 (domingo 20/12)"
     }
    ],
-   "resultado": null,
+   "resultado": {
+    "data": "2026-12-19",
+    "obs": "IG (Buffer 19/12 07h): ABERTO quiz_053 136 views/1,25 s, quiz_051 122/1,71 s, quiz_055 2/0 s (quiz_056 sem métrica) → média 87 views, 1,0 s. COMPLETO quiz_052 28/4,66 s, quiz_054 5/3,16 s → média 16,5 views, 3,9 s. Aberto alcança mais; completo segura mais tempo. Nº de posts pequeno e horários diferentes.",
+    "decisao": "Aberto vence em views (métrica principal p/ alcance) → vira padrão nos Reels; completo fica para o vídeo longo. Próximo teste: temas."
+   },
    "parcial_2026-12-18": "IG 17/12 (Buffer, poucas horas): quiz_051 aberto 10 views/3,3 s; quiz_053 aberto 4 views/2,2 s; quiz_052 completo e hist_014 ainda sem métrica. YT hist_014 0 views (atualizado 23h). Metricool: IG 1.170 seguidores (16/12, caindo ~2/dia), YTEV05=0."
+  },
+  {
+   "inicio": "2026-12-19",
+   "fim_previsto": "2026-12-21",
+   "variavel": "tema do quiz: cultura pop vs. curiosidades vs. engenharia (todos 'aberto', legenda curta)",
+   "versoes": {
+    "cultura_pop": [
+     "quiz_057 estreias streaming (IG 13:49)"
+    ],
+    "curiosidades": [
+     "quiz_058 espaço (IG 11:47)"
+    ],
+    "engenharia": [
+     "quiz_059 construções (IG 17:53)"
+    ]
+   },
+   "metrica": "views e tempo médio no IG em 24 h; rodiziar horários dos temas em 20 e 21/12",
+   "pendente_revelar": []
   }
  ],
  "fila": [
@@ -361,7 +398,7 @@
  "obs_limite_youtube_0312": "YT em 02/12: longo_002 19:37 + hist_002 21:39. Em 03/12 o 1º post no YT só depois de 19:40 e o 2º depois de 21:41 (janela móvel de 24h).",
  "obs_limite_youtube_0412": "YT em 03/12: hist_003 20:02 + quiz_025 22:11. Em 04/12 o 1º post no YT só depois de 20:04 e o 2º depois de 22:13 (janela móvel de 24h).",
  "obs_limite_youtube_0512": "YT em 04/12: hist_004 20:14 + quiz_029 22:19. Em 05/12 o 1º post no YT só depois de 20:16 e o 2º depois de 22:21 (janela móvel de 24h) — 22:21 passa da faixa 22:20, então no máx. 1 YT em 05/12 à noite, ou usar 1 vaga cedo só se a janela permitir.",
- "obs_story_youtube": "stories/story_youtube_v2.jpg segue 404 em 18/12 — Story do YouTube não postado.",
+ "obs_story_youtube": "stories/story_youtube_v2.jpg segue 404 em 19/12 — Story do YouTube não postado.",
  "obs_limite_youtube_0612": "YT em 05/12: só hist_005 20:27 (janela móvel impedia 2º post antes de 22:21). Em 06/12 (domingo, longo_003) qualquer horário a partir de 15:10 está livre; 2º post do dia ≥2h depois.",
  "obs_limite_youtube_0712": "YT em 06/12: longo_003 16:47 + hist_006 19:52. Em 07/12 o 1º post no YT só depois de 16:49 e o 2º depois de 19:54 (janela móvel de 24h).",
  "obs_limite_youtube_1012": "YT em 09/12: longo_004 18:43 + hist_007 20:59. Em 10/12 o 1º post no YT só depois de 18:45 e o 2º depois de 21:01 (janela móvel de 24h).",
@@ -397,5 +434,15 @@
   "ig_seguidores": 1170,
   "yt_inscritos": "~5 (sem atualização)",
   "fonte": "Metricool até 16/12; Buffer 17-18/12"
+ },
+ "obs_limite_youtube_1912": "19/12: Buffer recusou de novo o 2º post do YT (limite 1/dia). hist_016 YT 20:58. Domingo 20/12: só longo_006 no YT (≥20:59 pela janela de 24h? limite parece por dia de calendário); historinha só IG.",
+ "numeros_1912": {
+  "ig_seguidores": 1167,
+  "yt_inscritos": "~5 (YTEV05 = 0 em 14–15/12)",
+  "yt_hist_views": {
+   "hist_014": 696,
+   "hist_015": 20
+  },
+  "fonte": "Metricool até 17/12; Buffer 19/12 07h"
  }
 }
