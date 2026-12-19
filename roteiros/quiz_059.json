@@ -1,0 +1,10 @@
+{
+ "gancho": "Engenharia: acerta as 3?",
+ "fala_gancho": "Três perguntas sobre construções famosas. Valendo!",
+ "perguntas": [
+  {"pergunta": "Qual é a cor oficial da ponte Golden Gate?", "opcoes": ["Laranja", "Dourado", "Vermelho"], "correta": 0, "fato": "O nome é laranja internacional!"},
+  {"pergunta": "Dá pra ver a Muralha da China da Lua a olho nu?", "opcoes": ["Sim", "Não", "Só à noite"], "correta": 1, "fato": "É mito! Ela é estreita demais pra isso."},
+  {"pergunta": "Quanto tempo levou pra construir o Coliseu?", "opcoes": ["Uns 200 anos", "Uns 50 anos", "Menos de 10 anos"], "correta": 2, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "Essa resposta tá no quiz completo de domingo. Se inscreve no Curioso em 60s e confere!"
+}

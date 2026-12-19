@@ -1,0 +1,10 @@
+{
+ "gancho": "Quiz do espaço: acerta as 3?",
+ "fala_gancho": "Bora pro espaço! Três perguntas, vamos ver quantas você acerta.",
+ "perguntas": [
+  {"pergunta": "Em qual planeta o dia é mais longo que o ano?", "opcoes": ["Vênus", "Marte", "Júpiter"], "correta": 0, "fato": "Um dia em Vênus dura 243 dias da Terra!"},
+  {"pergunta": "Quanto dura, mais ou menos, um dia em Marte?", "opcoes": ["12 horas", "24 h e 40 min", "48 horas"], "correta": 1, "fato": "O dia marciano tem 24 horas e 39 minutos."},
+  {"pergunta": "Quantas Terras caberiam dentro do Sol?", "opcoes": ["Mil", "1 bilhão", "1,3 milhão"], "correta": 2, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "A última resposta tá no quiz completo de domingo. Se inscreve no canal do YouTube!"
+}

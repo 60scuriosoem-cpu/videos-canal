@@ -1,0 +1,10 @@
+{
+ "gancho": "Estreias de dezembro: acerta as 3?",
+ "fala_gancho": "Estreias de dezembro no streaming! Será que você acerta as três?",
+ "perguntas": [
+  {"pergunta": "Quem narra o doc Marcha das Onças, da Netflix?", "opcoes": ["Fernanda Torres", "Glória Pires", "Regina Casé"], "correta": 0, "fato": "Estreia dia 22 e mostra onças no Pantanal."},
+  {"pergunta": "Onde estreou o doc Fernanda, sobre a Montenegro?", "opcoes": ["Globoplay", "Universal+", "Netflix"], "correta": 1, "fato": "Estreou em 12 de dezembro, no Universal+."},
+  {"pergunta": "Quem está no elenco da série brasileira Rauls?", "opcoes": ["Rodrigo Santoro", "Cauã Reymond", "Bruno Gagliasso"], "correta": 2, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "A resposta sai no quiz completo de domingo, lá no canal. Se inscreve no Curioso em 60s pra não perder!"
+}
