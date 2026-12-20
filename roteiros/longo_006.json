@@ -1,7 +1,7 @@
 {
- "gancho": "40 perguntas: quantas você acerta?",
+ "gancho": "44 perguntas: quantas você acerta?",
  "contagem": 5,
- "fala_gancho": "Quarenta perguntas! E no fim, as respostas dos Shorts que ficaram em aberto. Valendo!",
+ "fala_gancho": "Quarenta e quatro perguntas! E no fim, as respostas dos Shorts que ficaram em aberto. Valendo!",
  "perguntas": [
   {
    "pergunta": "Qual é a capital da Bélgica?",
@@ -332,6 +332,46 @@
    ],
    "correta": 2,
    "fato": "Bronze é cobre misturado com estanho."
+  },
+  {
+   "pergunta": "Qual é a capital da Jamaica?",
+   "opcoes": [
+    "Montego Bay",
+    "Kingston",
+    "Negril"
+   ],
+   "correta": 1,
+   "fato": "A Jamaica fica no mar do Caribe."
+  },
+  {
+   "pergunta": "Quantos jogadores um time de rúgbi põe em campo?",
+   "opcoes": [
+    "11",
+    "13",
+    "15"
+   ],
+   "correta": 2,
+   "fato": "No rúgbi de sete, são só sete."
+  },
+  {
+   "pergunta": "Qual instrumento de concerto tem 47 cordas?",
+   "opcoes": [
+    "Harpa",
+    "Piano",
+    "Cravo"
+   ],
+   "correta": 0,
+   "fato": "E ainda tem sete pedais!"
+  },
+  {
+   "pergunta": "Como se chama o filhote da vaca?",
+   "opcoes": [
+    "Potro",
+    "Bezerro",
+    "Cabrito"
+   ],
+   "correta": 1,
+   "fato": "Também pode ser chamado de vitelo."
   },
   {
    "pergunta": "Quem apresenta o Globo de Ouro 2027?",
