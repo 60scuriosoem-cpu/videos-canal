@@ -2908,5 +2908,148 @@
    "yt": "6b265a324d1fecd24aa1cc91",
    "ig": "6b265a3387352906be176fe5"
   }
+ },
+ {
+  "arquivo": "quiz_060.mp4",
+  "data": "2026-12-20",
+  "tema": "cultura pop (Vingadores: Doutor Destino, BTS no cinema)",
+  "formato": "reel_aberto (manhã)",
+  "perguntas": [
+   "Quem dirige Vingadores: Doutor Destino?",
+   "Doutor Destino chega quantos anos após Ultimato?",
+   "Show do BTS no cinema em 29/12 vem de qual cidade?"
+  ],
+  "horarios": {
+   "ig": "08:47"
+  },
+  "buffer_ids": {
+   "ig": "6b27aced8853afb10b241c0a"
+  }
+ },
+ {
+  "arquivo": "quiz_062.mp4",
+  "data": "2026-12-20",
+  "tema": "curiosidades Brasil",
+  "formato": "reel_completo (almoço)",
+  "perguntas": [
+   "Qual é a capital do Acre?",
+   "O rio São Francisco nasce em qual serra?",
+   "Qual bebida é símbolo do Rio Grande do Sul?"
+  ],
+  "horarios": {
+   "ig": "12:13"
+  },
+  "buffer_ids": {
+   "ig": "6b27acfac7a6e541bd299453"
+  }
+ },
+ {
+  "arquivo": "hist_016.mp4",
+  "data": "2026-12-20",
+  "tema": "reuso story (Reels de 19/12 sem métrica às 07h; hist_016 foi o melhor do dia no YT: 73 views)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:26"
+  },
+  "buffer_ids": {
+   "ig_story": "6b27acfa544619e160fd6e92"
+  }
+ },
+ {
+  "arquivo": "quiz_061.mp4",
+  "data": "2026-12-20",
+  "tema": "curiosidades (natureza)",
+  "formato": "reel_aberto (fim de tarde)",
+  "perguntas": [
+   "Qual planta pode crescer quase 1 metro por dia?",
+   "No cavalo-marinho, quem fica grávido?",
+   "Que bicho tem língua de até 2x o tamanho do corpo?"
+  ],
+  "horarios": {
+   "ig": "17:52"
+  },
+  "buffer_ids": {
+   "ig": "6b27acfb425e7504c4995ac0"
+  }
+ },
+ {
+  "arquivo": "hist_017.mp4",
+  "data": "2026-12-20",
+  "tema": "Como o Post-it nasceu de uma cola que deu errado (Spencer Silver e Art Fry)",
+  "formato": "historinha (só IG: vaga do YT é do longo)",
+  "cenas": [
+   "gancho",
+   "cola 1968",
+   "microesferas",
+   "5 anos sem uso",
+   "coral/marcador",
+   "ideia",
+   "1977 Press 'n Peel / 1980 lojas",
+   "final YouTube"
+  ],
+  "horarios": {
+   "ig": "19:58"
+  },
+  "buffer_ids": {
+   "ig": "6b27acfbcdca2b4c2a783f18"
+  }
+ },
+ {
+  "arquivo": "longo_006.mp4",
+  "data": "2026-12-20",
+  "tema": "conhecimentos gerais (44 perguntas; no fim revela quiz_051/053/055/056/057/058/059)",
+  "formato": "youtube_longo (8,6 min)",
+  "perguntas": [
+   "Qual é a capital da Bélgica?",
+   "Qual é a capital do Uruguai?",
+   "Qual é a capital do Paraguai?",
+   "Qual é a capital da Índia?",
+   "Qual é a capital do Quênia?",
+   "Qual é a capital do Vietnã?",
+   "Qual é a capital de Sergipe?",
+   "Qual é a capital de Mato Grosso do Sul?",
+   "Qual é a capital da Paraíba?",
+   "Quantas cordas tem um violino?",
+   "Quantos jogadores um time de futsal põe em quadra?",
+   "Em que esporte existe o strike?",
+   "Quantos lados tem um decágono?",
+   "Quanto é 25% de 80?",
+   "Quantos dias tem fevereiro num ano comum?",
+   "Qual é o símbolo químico da prata?",
+   "Qual é o símbolo químico do potássio?",
+   "Qual planeta tem uma lua chamada Europa?",
+   "Quantas luas tem Marte?",
+   "Qual é a maior lua do Sistema Solar?",
+   "Qual é o maior marsupial do mundo?",
+   "Qual é o maior anfíbio do mundo?",
+   "Qual é o menor oceano do mundo?",
+   "Qual é o rio mais longo da Europa?",
+   "Qual é o 2º maior país da América do Sul?",
+   "Em que país fica a Torre de Belém?",
+   "Em que cidade fica a Sagrada Família?",
+   "Quem pintou Os Girassóis?",
+   "Quem escreveu O Cortiço?",
+   "Qual país inventou a pólvora?",
+   "Quanto dá a soma dos ângulos de um triângulo?",
+   "O peixe-boi é peixe ou mamífero?",
+   "Qual metal é a base do bronze?",
+   "Qual é a capital da Jamaica?",
+   "Quantos jogadores um time de rúgbi põe em campo?",
+   "Qual instrumento de concerto tem 47 cordas?",
+   "Como se chama o filhote da vaca?",
+   "Quem apresenta o Globo de Ouro 2027?",
+   "Qual ponte de Londres balançou e fechou em 2000?",
+   "Em Duna: Parte Três, quem vive a princesa Irulan?",
+   "Qual destas aves consegue voar de ré?",
+   "Quem está no elenco da série brasileira Rauls?",
+   "Quantas Terras caberiam dentro do Sol?",
+   "Quanto tempo levou pra construir o Coliseu?"
+  ],
+  "horarios": {
+   "yt": "21:07"
+  },
+  "buffer_ids": {
+   "yt": "6b27af54c7a6e541bd2a4d1d"
+  }
  }
 ]
