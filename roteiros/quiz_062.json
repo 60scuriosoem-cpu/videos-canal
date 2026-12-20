@@ -1,0 +1,37 @@
+{
+ "gancho": "Brasil raiz: acerta as 3?",
+ "fala_gancho": "Quanto você conhece do Brasil? Três perguntas, valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Qual é a capital do Acre?",
+   "opcoes": [
+    "Rio Branco",
+    "Porto Velho",
+    "Macapá"
+   ],
+   "correta": 0,
+   "fato": "Ela fica às margens do rio Acre."
+  },
+  {
+   "pergunta": "O rio São Francisco nasce em qual serra?",
+   "opcoes": [
+    "Serra do Mar",
+    "Serra da Canastra",
+    "Serra Gaúcha"
+   ],
+   "correta": 1,
+   "fato": "Fica em Minas Gerais, num parque nacional."
+  },
+  {
+   "pergunta": "Qual bebida é símbolo do Rio Grande do Sul?",
+   "opcoes": [
+    "Chimarrão",
+    "Tacacá",
+    "Caipirinha"
+   ],
+   "correta": 0,
+   "fato": "É feito com erva-mate e água quente."
+  }
+ ],
+ "fala_final": "Quer mais quiz do Brasil? Se inscreve no canal Curioso em 60s no YouTube!"
+}

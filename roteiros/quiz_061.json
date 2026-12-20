@@ -1,0 +1,38 @@
+{
+ "gancho": "Natureza maluca: acerta as 3?",
+ "fala_gancho": "A natureza é cheia de surpresas. Três perguntas, bora!",
+ "perguntas": [
+  {
+   "pergunta": "Qual planta pode crescer quase 1 metro por dia?",
+   "opcoes": [
+    "Bambu",
+    "Cacto",
+    "Girassol"
+   ],
+   "correta": 0,
+   "fato": "Algumas espécies crescem até 91 cm num dia!"
+  },
+  {
+   "pergunta": "No cavalo-marinho, quem fica grávido?",
+   "opcoes": [
+    "A fêmea",
+    "O macho",
+    "Os dois"
+   ],
+   "correta": 1,
+   "fato": "O macho carrega os ovos numa bolsa!"
+  },
+  {
+   "pergunta": "Que bicho tem língua de até 2x o tamanho do corpo?",
+   "opcoes": [
+    "Camaleão",
+    "Girafa",
+    "Tamanduá"
+   ],
+   "correta": 0,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Corre lá e se inscreve no YouTube!"
+}

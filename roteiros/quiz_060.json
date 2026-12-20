@@ -1,0 +1,38 @@
+{
+ "gancho": "Cinema de dezembro: acerta as 3?",
+ "fala_gancho": "Quiz das estreias de dezembro! Três perguntas, valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Quem dirige Vingadores: Doutor Destino?",
+   "opcoes": [
+    "Irmãos Russo",
+    "James Gunn",
+    "Christopher Nolan"
+   ],
+   "correta": 0,
+   "fato": "Anthony e Joe Russo, os mesmos de Ultimato!"
+  },
+  {
+   "pergunta": "Doutor Destino chega quantos anos após Ultimato?",
+   "opcoes": [
+    "3 anos",
+    "7 anos",
+    "10 anos"
+   ],
+   "correta": 1,
+   "fato": "Ultimato estreou em 2019!"
+  },
+  {
+   "pergunta": "Show do BTS no cinema em 29/12 vem de qual cidade?",
+   "opcoes": [
+    "Seul",
+    "Tóquio",
+    "Jacarta"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve no Curioso em 60s!"
+}

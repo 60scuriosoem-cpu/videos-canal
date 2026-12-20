@@ -1,0 +1,408 @@
+{
+ "gancho": "40 perguntas: quantas você acerta?",
+ "contagem": 5,
+ "fala_gancho": "Quarenta perguntas! E no fim, as respostas dos Shorts que ficaram em aberto. Valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Qual é a capital da Bélgica?",
+   "opcoes": [
+    "Antuérpia",
+    "Bruxelas",
+    "Bruges"
+   ],
+   "correta": 1,
+   "fato": "Bruxelas também sedia a União Europeia."
+  },
+  {
+   "pergunta": "Qual é a capital do Uruguai?",
+   "opcoes": [
+    "Punta del Este",
+    "Montevidéu",
+    "Colônia"
+   ],
+   "correta": 1,
+   "fato": "Fica às margens do Rio da Prata."
+  },
+  {
+   "pergunta": "Qual é a capital do Paraguai?",
+   "opcoes": [
+    "Assunção",
+    "Encarnación",
+    "Ciudad del Este"
+   ],
+   "correta": 0,
+   "fato": "Ciudad del Este faz divisa com Foz do Iguaçu."
+  },
+  {
+   "pergunta": "Qual é a capital da Índia?",
+   "opcoes": [
+    "Nova Délhi",
+    "Mumbai",
+    "Calcutá"
+   ],
+   "correta": 0,
+   "fato": "Mumbai é a maior cidade, mas não a capital."
+  },
+  {
+   "pergunta": "Qual é a capital do Quênia?",
+   "opcoes": [
+    "Kampala",
+    "Mombaça",
+    "Nairóbi"
+   ],
+   "correta": 2,
+   "fato": "Kampala é a capital de Uganda."
+  },
+  {
+   "pergunta": "Qual é a capital do Vietnã?",
+   "opcoes": [
+    "Ho Chi Minh",
+    "Hanói",
+    "Da Nang"
+   ],
+   "correta": 1,
+   "fato": "Ho Chi Minh já se chamou Saigon."
+  },
+  {
+   "pergunta": "Qual é a capital de Sergipe?",
+   "opcoes": [
+    "Maceió",
+    "Aracaju",
+    "João Pessoa"
+   ],
+   "correta": 1,
+   "fato": "Foi planejada em 1855, como um tabuleiro."
+  },
+  {
+   "pergunta": "Qual é a capital de Mato Grosso do Sul?",
+   "opcoes": [
+    "Dourados",
+    "Campo Grande",
+    "Corumbá"
+   ],
+   "correta": 1,
+   "fato": "O estado foi criado em 1977."
+  },
+  {
+   "pergunta": "Qual é a capital da Paraíba?",
+   "opcoes": [
+    "João Pessoa",
+    "Campina Grande",
+    "Patos"
+   ],
+   "correta": 0,
+   "fato": "Campina Grande é famosa pelo São João."
+  },
+  {
+   "pergunta": "Quantas cordas tem um violino?",
+   "opcoes": [
+    "5",
+    "6",
+    "4"
+   ],
+   "correta": 2,
+   "fato": "O violoncelo também tem quatro."
+  },
+  {
+   "pergunta": "Quantos jogadores um time de futsal põe em quadra?",
+   "opcoes": [
+    "5",
+    "6",
+    "7"
+   ],
+   "correta": 0,
+   "fato": "Contando o goleiro."
+  },
+  {
+   "pergunta": "Em que esporte existe o strike?",
+   "opcoes": [
+    "Boliche",
+    "Tênis",
+    "Golfe"
+   ],
+   "correta": 0,
+   "fato": "É derrubar os dez pinos de uma vez."
+  },
+  {
+   "pergunta": "Quantos lados tem um decágono?",
+   "opcoes": [
+    "12",
+    "8",
+    "10"
+   ],
+   "correta": 2,
+   "fato": "Deca vem do grego e quer dizer dez."
+  },
+  {
+   "pergunta": "Quanto é 25% de 80?",
+   "opcoes": [
+    "16",
+    "20",
+    "25"
+   ],
+   "correta": 1,
+   "fato": "25% é o mesmo que um quarto."
+  },
+  {
+   "pergunta": "Quantos dias tem fevereiro num ano comum?",
+   "opcoes": [
+    "29",
+    "30",
+    "28"
+   ],
+   "correta": 2,
+   "fato": "No ano bissexto, ganha o dia 29."
+  },
+  {
+   "pergunta": "Qual é o símbolo químico da prata?",
+   "opcoes": [
+    "Pt",
+    "Ag",
+    "Pr"
+   ],
+   "correta": 1,
+   "fato": "Vem do latim argentum."
+  },
+  {
+   "pergunta": "Qual é o símbolo químico do potássio?",
+   "opcoes": [
+    "P",
+    "Po",
+    "K"
+   ],
+   "correta": 2,
+   "fato": "Vem do latim kalium."
+  },
+  {
+   "pergunta": "Qual planeta tem uma lua chamada Europa?",
+   "opcoes": [
+    "Saturno",
+    "Marte",
+    "Júpiter"
+   ],
+   "correta": 2,
+   "fato": "Sob o gelo dela pode haver um oceano."
+  },
+  {
+   "pergunta": "Quantas luas tem Marte?",
+   "opcoes": [
+    "2",
+    "1",
+    "0"
+   ],
+   "correta": 0,
+   "fato": "Elas se chamam Fobos e Deimos."
+  },
+  {
+   "pergunta": "Qual é a maior lua do Sistema Solar?",
+   "opcoes": [
+    "Titã",
+    "A nossa Lua",
+    "Ganimedes"
+   ],
+   "correta": 2,
+   "fato": "Ela é maior até que Mercúrio!"
+  },
+  {
+   "pergunta": "Qual é o maior marsupial do mundo?",
+   "opcoes": [
+    "Coala",
+    "Gambá",
+    "Canguru-vermelho"
+   ],
+   "correta": 2,
+   "fato": "O filhote cresce na bolsa da mãe."
+  },
+  {
+   "pergunta": "Qual é o maior anfíbio do mundo?",
+   "opcoes": [
+    "Rã-golias",
+    "Salamandra-gigante",
+    "Sapo-cururu"
+   ],
+   "correta": 1,
+   "fato": "Ela vive nos rios da China."
+  },
+  {
+   "pergunta": "Qual é o menor oceano do mundo?",
+   "opcoes": [
+    "Ártico",
+    "Atlântico",
+    "Índico"
+   ],
+   "correta": 0,
+   "fato": "Ele fica em volta do Polo Norte."
+  },
+  {
+   "pergunta": "Qual é o rio mais longo da Europa?",
+   "opcoes": [
+    "Reno",
+    "Danúbio",
+    "Volga"
+   ],
+   "correta": 2,
+   "fato": "Ele corre inteiro dentro da Rússia."
+  },
+  {
+   "pergunta": "Qual é o 2º maior país da América do Sul?",
+   "opcoes": [
+    "Colômbia",
+    "Peru",
+    "Argentina"
+   ],
+   "correta": 2,
+   "fato": "Em área, só perde para o Brasil."
+  },
+  {
+   "pergunta": "Em que país fica a Torre de Belém?",
+   "opcoes": [
+    "Brasil",
+    "Espanha",
+    "Portugal"
+   ],
+   "correta": 2,
+   "fato": "Fica em Lisboa, na beira do rio Tejo."
+  },
+  {
+   "pergunta": "Em que cidade fica a Sagrada Família?",
+   "opcoes": [
+    "Madri",
+    "Barcelona",
+    "Sevilha"
+   ],
+   "correta": 1,
+   "fato": "O projeto é de Antoni Gaudí."
+  },
+  {
+   "pergunta": "Quem pintou Os Girassóis?",
+   "opcoes": [
+    "Picasso",
+    "Van Gogh",
+    "Monet"
+   ],
+   "correta": 1,
+   "fato": "Ele pintou vários quadros de girassóis."
+  },
+  {
+   "pergunta": "Quem escreveu O Cortiço?",
+   "opcoes": [
+    "José de Alencar",
+    "Machado de Assis",
+    "Aluísio Azevedo"
+   ],
+   "correta": 2,
+   "fato": "O livro saiu em 1890."
+  },
+  {
+   "pergunta": "Qual país inventou a pólvora?",
+   "opcoes": [
+    "Índia",
+    "Pérsia",
+    "China"
+   ],
+   "correta": 2,
+   "fato": "Foi criada por alquimistas chineses."
+  },
+  {
+   "pergunta": "Quanto dá a soma dos ângulos de um triângulo?",
+   "opcoes": [
+    "180 graus",
+    "90 graus",
+    "360 graus"
+   ],
+   "correta": 0,
+   "fato": "Vale pra qualquer triângulo no plano."
+  },
+  {
+   "pergunta": "O peixe-boi é peixe ou mamífero?",
+   "opcoes": [
+    "Mamífero",
+    "Réptil",
+    "Peixe"
+   ],
+   "correta": 0,
+   "fato": "Ele respira ar e amamenta os filhotes."
+  },
+  {
+   "pergunta": "Qual metal é a base do bronze?",
+   "opcoes": [
+    "Ferro",
+    "Prata",
+    "Cobre"
+   ],
+   "correta": 2,
+   "fato": "Bronze é cobre misturado com estanho."
+  },
+  {
+   "pergunta": "Quem apresenta o Globo de Ouro 2027?",
+   "opcoes": [
+    "Tina Fey",
+    "Conan O'Brien",
+    "Nikki Glaser"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: Nikki Glaser!"
+  },
+  {
+   "pergunta": "Qual ponte de Londres balançou e fechou em 2000?",
+   "opcoes": [
+    "Tower Bridge",
+    "London Bridge",
+    "Millennium Bridge"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: a Millennium Bridge!"
+  },
+  {
+   "pergunta": "Em Duna: Parte Três, quem vive a princesa Irulan?",
+   "opcoes": [
+    "Zendaya",
+    "Rebecca Ferguson",
+    "Florence Pugh"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: Florence Pugh!"
+  },
+  {
+   "pergunta": "Qual destas aves consegue voar de ré?",
+   "opcoes": [
+    "Andorinha",
+    "Pica-pau",
+    "Beija-flor"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: o beija-flor!"
+  },
+  {
+   "pergunta": "Quem está no elenco da série brasileira Rauls?",
+   "opcoes": [
+    "Rodrigo Santoro",
+    "Cauã Reymond",
+    "Bruno Gagliasso"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: Bruno Gagliasso!"
+  },
+  {
+   "pergunta": "Quantas Terras caberiam dentro do Sol?",
+   "opcoes": [
+    "Mil",
+    "1 bilhão",
+    "1,3 milhão"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: 1,3 milhão!"
+  },
+  {
+   "pergunta": "Quanto tempo levou pra construir o Coliseu?",
+   "opcoes": [
+    "Uns 200 anos",
+    "Uns 50 anos",
+    "Menos de 10 anos"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: menos de 10 anos!"
+  }
+ ],
+ "fala_final": "Fim do quiz! Se chegou até aqui, se inscreve no canal Curioso em 60s. Toda quarta e domingo tem quiz completo novo!"
+}
