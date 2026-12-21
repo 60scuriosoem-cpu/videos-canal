@@ -1,0 +1,38 @@
+{
+ "gancho": "Só engenheiro acerta as 3?",
+ "fala_gancho": "Três perguntas de engenharia, valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Que ponte é mais alta que a Torre Eiffel?",
+   "opcoes": [
+    "Golden Gate",
+    "Millau, na França",
+    "Ponte do Brooklyn"
+   ],
+   "correta": 1,
+   "fato": "São 343 metros, do vale ao topo do mastro!"
+  },
+  {
+   "pergunta": "Qual era a cor original da Estátua da Liberdade?",
+   "opcoes": [
+    "Verde",
+    "Branca",
+    "Cor de cobre"
+   ],
+   "correta": 2,
+   "fato": "Ela é de cobre e ficou verde com o tempo!"
+  },
+  {
+   "pergunta": "Por que o trilho do trem fica em cima de pedras?",
+   "opcoes": [
+    "É mais barato",
+    "Pra não sair do lugar",
+    "Só por enfeite"
+   ],
+   "correta": 1,
+   "fato": "Resposta hoje à noite no canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta sai hoje à noite no canal do YouTube. Se inscreve pra não perder!"
+}

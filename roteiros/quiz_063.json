@@ -1,0 +1,38 @@
+{
+ "gancho": "Hoje começa o verão: acerta as 3?",
+ "fala_gancho": "Hoje começa o verão! Três perguntas, valendo!",
+ "perguntas": [
+  {
+   "pergunta": "O que faz existir verão e inverno?",
+   "opcoes": [
+    "Distância do Sol",
+    "Terra inclinada",
+    "Fases da Lua"
+   ],
+   "correta": 1,
+   "fato": "O eixo da Terra é inclinado uns 23 graus!"
+  },
+  {
+   "pergunta": "Em que mês a Terra fica mais perto do Sol?",
+   "opcoes": [
+    "Janeiro",
+    "Julho",
+    "Outubro"
+   ],
+   "correta": 0,
+   "fato": "Logo no começo do mês, em pleno verão daqui!"
+  },
+  {
+   "pergunta": "Hoje, o Sol fica a pino em qual linha?",
+   "opcoes": [
+    "Equador",
+    "Trópico de Câncer",
+    "Capricórnio"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, na quarta. Se inscreve no Curioso em 60s!"
+}

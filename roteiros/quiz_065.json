@@ -1,0 +1,38 @@
+{
+ "gancho": "Doutor Destino e Natal na TV: acerta?",
+ "fala_gancho": "Cinema e Natal na TV! Três perguntas, bora!",
+ "perguntas": [
+  {
+   "pergunta": "Quanto Doutor Destino faturou no 1º dia no Brasil?",
+   "opcoes": [
+    "R$ 5 milhões",
+    "R$ 15 milhões",
+    "R$ 40 milhões"
+   ],
+   "correta": 2,
+   "fato": "Mais de 40 milhões de reais: recorde no país!"
+  },
+  {
+   "pergunta": "Qual filme ainda tem a maior estreia do mundo?",
+   "opcoes": [
+    "Vingadores: Ultimato",
+    "Avatar",
+    "Barbie"
+   ],
+   "correta": 0,
+   "fato": "Doutor Destino ficou em segundo lugar!"
+  },
+  {
+   "pergunta": "Quem canta com Fábio Jr. no Natal da Globo?",
+   "opcoes": [
+    "Raça Negra",
+    "Roupa Nova",
+    "Skank"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, na quarta. Corre lá e se inscreve no YouTube!"
+}
