@@ -3051,5 +3051,92 @@
   "buffer_ids": {
    "yt": "6b27af54c7a6e541bd2a4d1d"
   }
+ },
+ {
+  "arquivo": "quiz_063.mp4",
+  "data": "2026-12-21",
+  "tema": "curiosidades (verão/astronomia)",
+  "formato": "reel_aberto (manhã)",
+  "perguntas": [
+   "O que faz existir verão e inverno?",
+   "Em que mês a Terra fica mais perto do Sol?",
+   "Hoje, o Sol fica a pino em qual linha?"
+  ],
+  "horarios": {
+   "ig": "08:26"
+  },
+  "buffer_ids": {
+   "ig": "6b28fe8cd1bdf9ff23b764c4"
+  }
+ },
+ {
+  "arquivo": "quiz_064.mp4",
+  "data": "2026-12-21",
+  "tema": "engenharia e construções (Millau, Estátua da Liberdade, trilhos)",
+  "formato": "reel_aberto (almoço)",
+  "perguntas": [
+   "Que ponte é mais alta que a Torre Eiffel?",
+   "Qual era a cor original da Estátua da Liberdade?",
+   "Por que o trilho do trem fica em cima de pedras?"
+  ],
+  "horarios": {
+   "ig": "12:41"
+  },
+  "buffer_ids": {
+   "ig": "6b28fe8ddc1c6b86f05ce873"
+  }
+ },
+ {
+  "arquivo": "quiz_060.mp4",
+  "data": "2026-12-21",
+  "tema": "reuso story (único Reel de 20/12 com métrica: 11 views, 7,9 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:47"
+  },
+  "buffer_ids": {
+   "ig_story": "6b28fe8eadb0cbcf98e96f12"
+  }
+ },
+ {
+  "arquivo": "quiz_065.mp4",
+  "data": "2026-12-21",
+  "tema": "cultura pop (bilheteria Doutor Destino, especial de Natal da Globo)",
+  "formato": "reel_aberto (fim de tarde)",
+  "perguntas": [
+   "Quanto Doutor Destino faturou no 1º dia no Brasil?",
+   "Qual filme ainda tem a maior estreia do mundo?",
+   "Quem canta com Fábio Jr. no Natal da Globo?"
+  ],
+  "horarios": {
+   "ig": "18:23"
+  },
+  "buffer_ids": {
+   "ig": "6b28fe8e85f7f806491da5aa"
+  }
+ },
+ {
+  "arquivo": "hist_018.mp4",
+  "data": "2026-12-21",
+  "tema": "Por que o trilho do trem fica em cima de pedras? (lastro)",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "peso",
+   "pedras com pontas",
+   "calor",
+   "chuva",
+   "mato",
+   "máquina socadora",
+   "final YouTube"
+  ],
+  "horarios": {
+   "ig": "21:08",
+   "yt": "21:14"
+  },
+  "buffer_ids": {
+   "ig": "6b28fe8f5c1101d8b875a68f",
+   "yt": "6b28fe8f5c1101d8b875a699"
+  }
  }
 ]
