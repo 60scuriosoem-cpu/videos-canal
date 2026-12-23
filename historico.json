@@ -3138,5 +3138,146 @@
    "ig": "6b28fe8f5c1101d8b875a68f",
    "yt": "6b28fe8f5c1101d8b875a699"
   }
+ },
+ {
+  "arquivo": "quiz_066.mp4",
+  "data": "2026-12-23",
+  "tema": "cultura pop (especiais de Natal: Roberto Carlos, Raça Negra, Gramado)",
+  "formato": "reel_aberto, gancho DIRETO (sem tela de gancho)",
+  "perguntas": [
+   "Quem tem especial na Globo hoje, 23 de dezembro?",
+   "Que banda faz show com orquestra hoje no SBT?",
+   "Onde foi gravado o Natal de Fábio Jr. e Roupa Nova?"
+  ],
+  "horarios": {
+   "ig": "11:43"
+  },
+  "buffer_ids": {
+   "ig": "6b2ba4d0d2c51bc3825b5144"
+  }
+ },
+ {
+  "arquivo": "quiz_068.mp4",
+  "data": "2026-12-23",
+  "tema": "curiosidades (ciência: tabela periódica, mel, açafrão)",
+  "formato": "reel completo, gancho DIRETO",
+  "perguntas": [
+   "Qual letra não aparece na tabela periódica?",
+   "Qual alimento pode durar milhares de anos?",
+   "Qual é a especiaria mais cara do mundo?"
+  ],
+  "horarios": {
+   "ig": "13:47"
+  },
+  "buffer_ids": {
+   "ig": "6b2ba4e0b205fc5c2e38db1e"
+  }
+ },
+ {
+  "arquivo": "quiz_067.mp4",
+  "data": "2026-12-23",
+  "tema": "curiosidades (Natal pelo mundo: panetone, Austrália, árvore de Londres)",
+  "formato": "reel_aberto, com tela de gancho",
+  "perguntas": [
+   "Em que país nasceu o panetone?",
+   "Em qual destes países o Natal cai no verão?",
+   "Que país dá a árvore de Natal de Londres todo ano?"
+  ],
+  "horarios": {
+   "ig": "17:52"
+  },
+  "buffer_ids": {
+   "ig": "6b2ba4e197ccd0c07eebb734"
+  }
+ },
+ {
+  "arquivo": "longo_007.mp4",
+  "data": "2026-12-23",
+  "tema": "conhecimentos gerais (42 perguntas; no fim revela quiz_060/061/063/065)",
+  "formato": "youtube_longo (8,5 min)",
+  "perguntas": [
+   "De que é feito, principalmente, o vidro?",
+   "Qual metal é o mais usado em fios elétricos?",
+   "Qual é a velocidade do som no ar, mais ou menos?",
+   "Quantos litros de sangue tem um adulto?",
+   "Qual é a capital do Amapá?",
+   "Qual é a capital de Rondônia?",
+   "Qual é a capital de Alagoas?",
+   "Qual é a capital do Espírito Santo?",
+   "Qual ave que não voa é a mais rápida correndo?",
+   "Qual praia tem o Réveillon mais famoso do Rio?",
+   "Qual país vê o Ano-Novo chegar primeiro?",
+   "Qual é a maior cidade do Brasil?",
+   "Desde que ano o Real é a moeda do Brasil?",
+   "De quantos em quantos anos tem Copa do Mundo?",
+   "Qual é o único osso do crânio que se mexe?",
+   "Qual é o país mais populoso da América do Sul?",
+   "Qual fruta tem as sementes do lado de fora?",
+   "A batata veio originalmente de qual região?",
+   "Qual fruta é famosa por ter muito potássio?",
+   "Como se chama um grupo de lobos?",
+   "Qual é o feminino de cavalo?",
+   "Em que país fica o templo de Angkor Wat?",
+   "Qual rio atravessa Paris?",
+   "Qual rio passa por Londres?",
+   "Qual língua tem mais falantes nativos no mundo?",
+   "Qual é a maior serpente do Brasil?",
+   "Quantos sentidos básicos o corpo tem?",
+   "O kiwi, a ave, é símbolo de qual país?",
+   "Como se chama o medo de altura?",
+   "Como se diz abacaxi em inglês?",
+   "Quantos quilômetros tem uma maratona?",
+   "Quanto pesa, mais ou menos, o cérebro adulto?",
+   "Como se chama o filhote do cavalo?",
+   "Quanto tempo a Terra leva pra dar a volta no Sol?",
+   "Em que país fica Machu Picchu?",
+   "Como se chama um grupo de abelhas?",
+   "O tomate é, pela botânica, o quê?",
+   "A mandioca é qual parte da planta?",
+   "Show do BTS no cinema em 29/12 vem de qual cidade?",
+   "Que bicho tem língua de até 2x o tamanho do corpo?",
+   "No início do verão, o Sol fica a pino em qual linha?",
+   "Quem canta com Fábio Jr. no Natal da Globo?"
+  ],
+  "horarios": {
+   "yt": "18:46"
+  },
+  "buffer_ids": {
+   "yt": "6b2ba4e117fd51e0afd199e7"
+  }
+ },
+ {
+  "arquivo": "hist_018.mp4",
+  "data": "2026-12-23",
+  "tema": "reuso story (melhor retenção recente: Reel de 21/12 com 28 s de tempo médio)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "19:13"
+  },
+  "buffer_ids": {
+   "ig": "6b2ba4e2f246ed45ed117f4c"
+  }
+ },
+ {
+  "arquivo": "hist_019.mp4",
+  "data": "2026-12-23",
+  "tema": "Por que a gente vê o raio antes de ouvir o trovão?",
+  "formato": "historinha (só IG: Buffer recusou 2º post no YT — limite 1/dia)",
+  "cenas": [
+   "gancho",
+   "calor 30 mil °C",
+   "luz 300 mil km/s",
+   "som 343 m/s",
+   "conte os segundos ÷3",
+   "9 s = 3 km",
+   "Brasil nº1 em raios (INPE)",
+   "final"
+  ],
+  "horarios": {
+   "ig": "20:49"
+  },
+  "buffer_ids": {
+   "ig": "6b2ba4e397ccd0c07eebb74e"
+  }
  }
 ]
