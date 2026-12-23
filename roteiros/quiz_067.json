@@ -1,0 +1,38 @@
+{
+ "gancho": "Natal pelo mundo: você sabe?",
+ "fala_gancho": "Natal pelo mundo! Três perguntas, valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Em que país nasceu o panetone?",
+   "opcoes": [
+    "França",
+    "Itália",
+    "Portugal"
+   ],
+   "correta": 1,
+   "fato": "Ele nasceu em Milão, no norte da Itália!"
+  },
+  {
+   "pergunta": "Em qual destes países o Natal cai no verão?",
+   "opcoes": [
+    "Austrália",
+    "Canadá",
+    "Rússia"
+   ],
+   "correta": 0,
+   "fato": "Lá, como aqui, dezembro é verão!"
+  },
+  {
+   "pergunta": "Que país dá a árvore de Natal de Londres todo ano?",
+   "opcoes": [
+    "Suécia",
+    "Alemanha",
+    "Noruega"
+   ],
+   "correta": 2,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "Essa resposta sai no quiz completo do canal. Corre lá e se inscreve no Curioso em 60s!"
+}

@@ -1,0 +1,428 @@
+{
+ "gancho": "42 perguntas: quantas você acerta?",
+ "contagem": 5,
+ "fala_gancho": "Quarenta e duas perguntas! E no fim, as respostas dos Shorts que ficaram em aberto. Valendo!",
+ "perguntas": [
+  {
+   "pergunta": "De que é feito, principalmente, o vidro?",
+   "opcoes": [
+    "Areia",
+    "Argila",
+    "Calcário"
+   ],
+   "correta": 0,
+   "fato": "A areia tem sílica, que derrete e vira vidro."
+  },
+  {
+   "pergunta": "Qual metal é o mais usado em fios elétricos?",
+   "opcoes": [
+    "Cobre",
+    "Ferro",
+    "Prata"
+   ],
+   "correta": 0,
+   "fato": "Conduz bem e é mais barato que a prata."
+  },
+  {
+   "pergunta": "Qual é a velocidade do som no ar, mais ou menos?",
+   "opcoes": [
+    "34 m/s",
+    "343 m/s",
+    "3.430 m/s"
+   ],
+   "correta": 1,
+   "fato": "Uns 1.235 km por hora!"
+  },
+  {
+   "pergunta": "Quantos litros de sangue tem um adulto?",
+   "opcoes": [
+    "Uns 2",
+    "Uns 5",
+    "Uns 10"
+   ],
+   "correta": 1,
+   "fato": "Cerca de 5 litros, conforme o tamanho."
+  },
+  {
+   "pergunta": "Qual é a capital do Amapá?",
+   "opcoes": [
+    "Macapá",
+    "Santana",
+    "Oiapoque"
+   ],
+   "correta": 0,
+   "fato": "A linha do Equador passa por lá!"
+  },
+  {
+   "pergunta": "Qual é a capital de Rondônia?",
+   "opcoes": [
+    "Ji-Paraná",
+    "Porto Velho",
+    "Ariquemes"
+   ],
+   "correta": 1,
+   "fato": "Fica às margens do rio Madeira."
+  },
+  {
+   "pergunta": "Qual é a capital de Alagoas?",
+   "opcoes": [
+    "Maceió",
+    "Arapiraca",
+    "Penedo"
+   ],
+   "correta": 0,
+   "fato": "Famosa pelas piscinas naturais."
+  },
+  {
+   "pergunta": "Qual é a capital do Espírito Santo?",
+   "opcoes": [
+    "Vila Velha",
+    "Vitória",
+    "Serra"
+   ],
+   "correta": 1,
+   "fato": "Vitória fica numa ilha!"
+  },
+  {
+   "pergunta": "Qual ave que não voa é a mais rápida correndo?",
+   "opcoes": [
+    "Emu",
+    "Avestruz",
+    "Pinguim"
+   ],
+   "correta": 1,
+   "fato": "Chega a uns 70 km por hora!"
+  },
+  {
+   "pergunta": "Qual praia tem o Réveillon mais famoso do Rio?",
+   "opcoes": [
+    "Ipanema",
+    "Copacabana",
+    "Leblon"
+   ],
+   "correta": 1,
+   "fato": "Milhões de pessoas na areia!"
+  },
+  {
+   "pergunta": "Qual país vê o Ano-Novo chegar primeiro?",
+   "opcoes": [
+    "Japão",
+    "Kiribati",
+    "Austrália"
+   ],
+   "correta": 1,
+   "fato": "As ilhas de Kiribati viram o ano antes de todo mundo."
+  },
+  {
+   "pergunta": "Qual é a maior cidade do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Brasília"
+   ],
+   "correta": 1,
+   "fato": "Mais de 11 milhões de moradores."
+  },
+  {
+   "pergunta": "Desde que ano o Real é a moeda do Brasil?",
+   "opcoes": [
+    "1986",
+    "1994",
+    "2000"
+   ],
+   "correta": 1,
+   "fato": "Lançado em 1º de julho de 1994."
+  },
+  {
+   "pergunta": "De quantos em quantos anos tem Copa do Mundo?",
+   "opcoes": [
+    "2",
+    "4",
+    "5"
+   ],
+   "correta": 1,
+   "fato": "A de 2026 foi nos EUA, Canadá e México."
+  },
+  {
+   "pergunta": "Qual é o único osso do crânio que se mexe?",
+   "opcoes": [
+    "Mandíbula",
+    "Nariz",
+    "Testa"
+   ],
+   "correta": 0,
+   "fato": "É ela que mexe quando a gente mastiga."
+  },
+  {
+   "pergunta": "Qual é o país mais populoso da América do Sul?",
+   "opcoes": [
+    "Argentina",
+    "Colômbia",
+    "Brasil"
+   ],
+   "correta": 2,
+   "fato": "Passa de 200 milhões de pessoas."
+  },
+  {
+   "pergunta": "Qual fruta tem as sementes do lado de fora?",
+   "opcoes": [
+    "Morango",
+    "Kiwi",
+    "Uva"
+   ],
+   "correta": 0,
+   "fato": "Aqueles pontinhos são os frutinhos de verdade!"
+  },
+  {
+   "pergunta": "A batata veio originalmente de qual região?",
+   "opcoes": [
+    "Irlanda",
+    "Andes",
+    "Alemanha"
+   ],
+   "correta": 1,
+   "fato": "Os povos andinos já plantavam há milhares de anos."
+  },
+  {
+   "pergunta": "Qual fruta é famosa por ter muito potássio?",
+   "opcoes": [
+    "Banana",
+    "Maçã",
+    "Melancia"
+   ],
+   "correta": 0,
+   "fato": "Uma banana média tem uns 400 mg."
+  },
+  {
+   "pergunta": "Como se chama um grupo de lobos?",
+   "opcoes": [
+    "Cardume",
+    "Alcateia",
+    "Manada"
+   ],
+   "correta": 1,
+   "fato": "Cardume é de peixes!"
+  },
+  {
+   "pergunta": "Qual é o feminino de cavalo?",
+   "opcoes": [
+    "Égua",
+    "Cavala",
+    "Potra"
+   ],
+   "correta": 0,
+   "fato": "E o filhote se chama potro."
+  },
+  {
+   "pergunta": "Em que país fica o templo de Angkor Wat?",
+   "opcoes": [
+    "Tailândia",
+    "Camboja",
+    "Vietnã"
+   ],
+   "correta": 1,
+   "fato": "Fica perto da cidade de Siem Reap."
+  },
+  {
+   "pergunta": "Qual rio atravessa Paris?",
+   "opcoes": [
+    "Reno",
+    "Sena",
+    "Danúbio"
+   ],
+   "correta": 1,
+   "fato": "Tem mais de 30 pontes só na cidade!"
+  },
+  {
+   "pergunta": "Qual rio passa por Londres?",
+   "opcoes": [
+    "Tâmisa",
+    "Tejo",
+    "Sena"
+   ],
+   "correta": 0,
+   "fato": "O Big Ben fica bem na beira dele."
+  },
+  {
+   "pergunta": "Qual língua tem mais falantes nativos no mundo?",
+   "opcoes": [
+    "Inglês",
+    "Espanhol",
+    "Mandarim"
+   ],
+   "correta": 2,
+   "fato": "São quase um bilhão de falantes nativos."
+  },
+  {
+   "pergunta": "Qual é a maior serpente do Brasil?",
+   "opcoes": [
+    "Jiboia",
+    "Sucuri",
+    "Cascavel"
+   ],
+   "correta": 1,
+   "fato": "Ela vive perto da água e não tem veneno."
+  },
+  {
+   "pergunta": "Quantos sentidos básicos o corpo tem?",
+   "opcoes": [
+    "Quatro",
+    "Cinco",
+    "Seis"
+   ],
+   "correta": 1,
+   "fato": "Visão, audição, olfato, paladar e tato."
+  },
+  {
+   "pergunta": "O kiwi, a ave, é símbolo de qual país?",
+   "opcoes": [
+    "Austrália",
+    "Nova Zelândia",
+    "Chile"
+   ],
+   "correta": 1,
+   "fato": "Ele não voa e é bicho da noite."
+  },
+  {
+   "pergunta": "Como se chama o medo de altura?",
+   "opcoes": [
+    "Acrofobia",
+    "Claustrofobia",
+    "Aracnofobia"
+   ],
+   "correta": 0,
+   "fato": "Claustrofobia é medo de lugar fechado."
+  },
+  {
+   "pergunta": "Como se diz abacaxi em inglês?",
+   "opcoes": [
+    "Apple",
+    "Pineapple",
+    "Pinecone"
+   ],
+   "correta": 1,
+   "fato": "Pine é pinheiro: parece uma pinha!"
+  },
+  {
+   "pergunta": "Quantos quilômetros tem uma maratona?",
+   "opcoes": [
+    "21",
+    "42",
+    "50"
+   ],
+   "correta": 1,
+   "fato": "Exatamente 42,195 km!"
+  },
+  {
+   "pergunta": "Quanto pesa, mais ou menos, o cérebro adulto?",
+   "opcoes": [
+    "400 gramas",
+    "1,4 quilo",
+    "4 quilos"
+   ],
+   "correta": 1,
+   "fato": "Uns 2% do peso do corpo."
+  },
+  {
+   "pergunta": "Como se chama o filhote do cavalo?",
+   "opcoes": [
+    "Potro",
+    "Bezerro",
+    "Leitão"
+   ],
+   "correta": 0,
+   "fato": "Bezerro é filhote da vaca."
+  },
+  {
+   "pergunta": "Quanto tempo a Terra leva pra dar a volta no Sol?",
+   "opcoes": [
+    "Um mês",
+    "Um ano",
+    "Um dia"
+   ],
+   "correta": 1,
+   "fato": "Uns 365 dias e um quarto: por isso existe ano bissexto."
+  },
+  {
+   "pergunta": "Em que país fica Machu Picchu?",
+   "opcoes": [
+    "Bolívia",
+    "Peru",
+    "Equador"
+   ],
+   "correta": 1,
+   "fato": "Fica nas montanhas, perto de Cusco."
+  },
+  {
+   "pergunta": "Como se chama um grupo de abelhas?",
+   "opcoes": [
+    "Enxame",
+    "Bando",
+    "Rebanho"
+   ],
+   "correta": 0,
+   "fato": "Bando é de aves; rebanho, de gado."
+  },
+  {
+   "pergunta": "O tomate é, pela botânica, o quê?",
+   "opcoes": [
+    "Legume",
+    "Fruto",
+    "Raiz"
+   ],
+   "correta": 1,
+   "fato": "Ele nasce da flor e guarda as sementes."
+  },
+  {
+   "pergunta": "A mandioca é qual parte da planta?",
+   "opcoes": [
+    "Raiz",
+    "Caule",
+    "Fruto"
+   ],
+   "correta": 0,
+   "fato": "É uma raiz cheia de amido."
+  },
+  {
+   "pergunta": "Show do BTS no cinema em 29/12 vem de qual cidade?",
+   "opcoes": [
+    "Seul",
+    "Tóquio",
+    "Jacarta"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: Jacarta!"
+  },
+  {
+   "pergunta": "Que bicho tem língua de até 2x o tamanho do corpo?",
+   "opcoes": [
+    "Camaleão",
+    "Girafa",
+    "Tamanduá"
+   ],
+   "correta": 0,
+   "fato": "Resposta do Short: o camaleão!"
+  },
+  {
+   "pergunta": "No início do verão, o Sol fica a pino em qual linha?",
+   "opcoes": [
+    "Equador",
+    "Trópico de Câncer",
+    "Capricórnio"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: Trópico de Capricórnio!"
+  },
+  {
+   "pergunta": "Quem canta com Fábio Jr. no Natal da Globo?",
+   "opcoes": [
+    "Raça Negra",
+    "Roupa Nova",
+    "Skank"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short: Roupa Nova!"
+  }
+ ],
+ "fala_final": "Fim do quiz! Se você chegou até aqui, se inscreve no canal Curioso em 60s. Domingo tem quiz completo novo!"
+}

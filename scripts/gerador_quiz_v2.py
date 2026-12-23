@@ -222,8 +222,9 @@ def build(roteiro, out):
     shutil.rmtree(TMP, ignore_errors=True); os.makedirs(TMP)
     tts = v1.tts
     tl = []
-    v = tts(roteiro["fala_gancho"], "g")
-    tl.append(({"kind": "gancho", "texto": roteiro["gancho"]}, len(v) / SR + 0.3, [(0, v)]))
+    if not roteiro.get("direto"):  # "direto": true = abre direto na 1ª pergunta (teste de gancho, 23/12)
+        v = tts(roteiro["fala_gancho"], "g")
+        tl.append(({"kind": "gancho", "texto": roteiro["gancho"]}, len(v) / SR + 0.3, [(0, v)]))
     P = roteiro["perguntas"]
     for n, q in enumerate(P, 1):
         st = {"q": q, "n": n, "tot": len(P)}

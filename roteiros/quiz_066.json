@@ -1,0 +1,39 @@
+{
+ "direto": true,
+ "gancho": "Especiais de Natal: acerta?",
+ "fala_gancho": "",
+ "perguntas": [
+  {
+   "pergunta": "Quem tem especial na Globo hoje, 23 de dezembro?",
+   "opcoes": [
+    "Roberto Carlos",
+    "Ney Matogrosso",
+    "Ivete Sangalo"
+   ],
+   "correta": 0,
+   "fato": "Saber Viver, com Iza e Maria Bethânia!"
+  },
+  {
+   "pergunta": "Que banda faz show com orquestra hoje no SBT?",
+   "opcoes": [
+    "Raça Negra",
+    "Titãs",
+    "Jota Quest"
+   ],
+   "correta": 0,
+   "fato": "Raça Negra e Orquestra, às 23h!"
+  },
+  {
+   "pergunta": "Onde foi gravado o Natal de Fábio Jr. e Roupa Nova?",
+   "opcoes": [
+    "Gramado",
+    "Blumenau",
+    "Campos do Jordão"
+   ],
+   "correta": 0,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, no domingo. Se inscreve no YouTube pra não perder!"
+}

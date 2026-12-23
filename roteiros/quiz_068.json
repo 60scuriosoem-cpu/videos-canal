@@ -1,0 +1,38 @@
+{
+ "direto": true,
+ "gancho": "Ciência do dia a dia",
+ "fala_gancho": "",
+ "perguntas": [
+  {
+   "pergunta": "Qual letra não aparece na tabela periódica?",
+   "opcoes": [
+    "K",
+    "W",
+    "J"
+   ],
+   "correta": 2,
+   "fato": "Nenhum símbolo de elemento usa o J!"
+  },
+  {
+   "pergunta": "Qual alimento pode durar milhares de anos?",
+   "opcoes": [
+    "Mel",
+    "Pão",
+    "Leite"
+   ],
+   "correta": 0,
+   "fato": "Acharam mel comestível em tumbas no Egito!"
+  },
+  {
+   "pergunta": "Qual é a especiaria mais cara do mundo?",
+   "opcoes": [
+    "Canela",
+    "Açafrão",
+    "Pimenta"
+   ],
+   "correta": 1,
+   "fato": "Cada flor dá só três fiozinhos!"
+  }
+ ],
+ "fala_final": "Tem quiz assim todo dia. Se inscreve no canal Curioso em 60s no YouTube!"
+}
