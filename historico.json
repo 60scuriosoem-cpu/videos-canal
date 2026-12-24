@@ -3293,7 +3293,9 @@
   "horarios": {
    "ig": "08:37"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "ig": "6b2cf1d5b187c1e57cb3df20"
+  }
  },
  {
   "arquivo": "quiz_070.mp4",
@@ -3308,7 +3310,9 @@
   "horarios": {
    "ig": "12:24"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "ig": "6b2cf1d6f3f624c49fd46502"
+  }
  },
  {
   "arquivo": "hist_019.mp4",
@@ -3318,7 +3322,9 @@
   "horarios": {
    "ig": "14:16"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "ig": "6b2cf1d6f4651c6202ee42b4"
+  }
  },
  {
   "arquivo": "quiz_071.mp4",
@@ -3333,7 +3339,9 @@
   "horarios": {
    "ig": "17:58"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "ig": "6b2cf1d7cf4001168b6dc957"
+  }
  },
  {
   "arquivo": "hist_020.mp4",
@@ -3354,6 +3362,9 @@
    "yt": "20:11",
    "ig": "20:19"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "yt": "6b2cf1d8fbf01ead7306e8a3",
+   "ig": "6b2cf1d8cf4001168b6dc959"
+  }
  }
 ]
