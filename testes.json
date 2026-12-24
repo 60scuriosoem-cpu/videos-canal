@@ -447,10 +447,13 @@
    "versoes": {
     "direto": [
      "quiz_066 pop (IG 11:43)",
-     "quiz_068 ciência, completo (IG 13:47)"
+     "quiz_068 ciência, completo (IG 13:47)",
+     "quiz_071 curiosidades, completo (IG 17:58)"
     ],
     "tela_gancho": [
-     "quiz_067 Natal pelo mundo (IG 17:52)"
+     "quiz_067 Natal pelo mundo (IG 17:52)",
+     "quiz_069 pop (IG 08:37)",
+     "quiz_070 ceia (IG 12:24)"
     ]
    },
    "metrica": "tempo médio de visualização e views do Reel no IG em 24 h; em 24/12 inverter horários (gancho de manhã/almoço, direto à noite)",
@@ -465,8 +468,19 @@
      "de": "quiz_067",
      "resposta": "C) Noruega",
      "revelar_em": "longo_008 (domingo 27/12)"
+    },
+    {
+     "de": "quiz_069",
+     "resposta": "B) Clara Moneke",
+     "revelar_em": "longo_008 (domingo 27/12)"
+    },
+    {
+     "de": "quiz_070",
+     "resposta": "A) Gelado",
+     "revelar_em": "hist_020 (24/12 20:11 YT / 20:19 IG)"
     }
-   ]
+   ],
+   "parcial_2026-12-24": "Reels de 23/12 (quiz_066/067/068) ainda sem métrica no Buffer às 07h (última coleta 23/12 10h39). Hoje horários invertidos: tela de gancho de manhã/almoço, direto à noite. Fechar em 26/12."
   }
  ],
  "fila": [
@@ -477,7 +491,7 @@
  "obs_limite_youtube_0312": "YT em 02/12: longo_002 19:37 + hist_002 21:39. Em 03/12 o 1º post no YT só depois de 19:40 e o 2º depois de 21:41 (janela móvel de 24h).",
  "obs_limite_youtube_0412": "YT em 03/12: hist_003 20:02 + quiz_025 22:11. Em 04/12 o 1º post no YT só depois de 20:04 e o 2º depois de 22:13 (janela móvel de 24h).",
  "obs_limite_youtube_0512": "YT em 04/12: hist_004 20:14 + quiz_029 22:19. Em 05/12 o 1º post no YT só depois de 20:16 e o 2º depois de 22:21 (janela móvel de 24h) — 22:21 passa da faixa 22:20, então no máx. 1 YT em 05/12 à noite, ou usar 1 vaga cedo só se a janela permitir.",
- "obs_story_youtube": "stories/story_youtube_v2.jpg segue 404 em 23/12 — Story do YouTube não postado.",
+ "obs_story_youtube": "stories/story_youtube_v2.jpg segue 404 em 24/12 — Story do YouTube não postado.",
  "obs_limite_youtube_0612": "YT em 05/12: só hist_005 20:27 (janela móvel impedia 2º post antes de 22:21). Em 06/12 (domingo, longo_003) qualquer horário a partir de 15:10 está livre; 2º post do dia ≥2h depois.",
  "obs_limite_youtube_0712": "YT em 06/12: longo_003 16:47 + hist_006 19:52. Em 07/12 o 1º post no YT só depois de 16:49 e o 2º depois de 19:54 (janela móvel de 24h).",
  "obs_limite_youtube_1012": "YT em 09/12: longo_004 18:43 + hist_007 20:59. Em 10/12 o 1º post no YT só depois de 18:45 e o 2º depois de 21:01 (janela móvel de 24h).",
@@ -570,5 +584,19 @@
    "tempo_medio_s": 28.35
   },
   "fonte": "Metricool até 22/12; Buffer 22/12 13h"
- }
+ },
+ "numeros_2412": {
+  "yt_inscritos": "~7 (Metricool sem atualização de YTEV05)",
+  "ig_seguidores": "1.151 (22/12)",
+  "yt_views": {
+   "hist_018": 847,
+   "longo_007": 0
+  },
+  "ig_hist_018_reel": {
+   "views": 30,
+   "tempo_medio_s": 24.4
+  },
+  "fonte": "Metricool até 22/12; Buffer 24/12 07h"
+ },
+ "obs_limite_youtube_2412": "24/12: só hist_020 no YT às 20:11 (limite 1/dia; 1º só depois de 18:48). Em 25/12 o 1º YT só depois de 20:13."
 }

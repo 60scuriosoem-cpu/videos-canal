@@ -1,0 +1,11 @@
+{
+ "direto": true,
+ "gancho": "Natureza e corpo humano",
+ "fala_gancho": "",
+ "perguntas": [
+  {"pergunta": "Qual unha cresce mais rápido?", "opcoes": ["A da mão", "A do pé", "Crescem igual"], "correta": 0, "fato": "A da mão cresce mais que o dobro!"},
+  {"pergunta": "Qual destes bichos é parente do elefante?", "opcoes": ["Hipopótamo", "Rinoceronte", "Peixe-boi"], "correta": 2, "fato": "Eles tiveram o mesmo ancestral!"},
+  {"pergunta": "Quanto um bambu pode crescer em um dia?", "opcoes": ["1 cm", "91 cm", "10 metros"], "correta": 1, "fato": "É recorde no Guinness!"}
+ ],
+ "fala_final": "Gostou? Tem quiz novo todo dia no Curioso em 60s. Se inscreve no YouTube!"
+}

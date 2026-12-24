@@ -1,0 +1,10 @@
+{
+ "gancho": "Curiosidades da ceia: acerta?",
+ "fala_gancho": "Curiosidades pra contar na ceia de Natal! Bora?",
+ "perguntas": [
+  {"pergunta": "Qual destas frutas é quase só água?", "opcoes": ["Banana", "Melancia", "Abacate"], "correta": 1, "fato": "A melancia tem mais de 90% de água!"},
+  {"pergunta": "Qual destes animais consegue cochilar em pé?", "opcoes": ["Cavalo", "Cachorro", "Gato"], "correta": 0, "fato": "Uma trava nas pernas segura o cavalo!"},
+  {"pergunta": "Qual refri segura mais gás: gelado ou quente?", "opcoes": ["Gelado", "Quente", "Tanto faz"], "correta": 0, "aberto": true, "fato": "Resposta hoje à noite no canal!"}
+ ],
+ "fala_final": "A resposta sai hoje à noite, em história nova no canal do YouTube. Se inscreve pra não perder!"
+}

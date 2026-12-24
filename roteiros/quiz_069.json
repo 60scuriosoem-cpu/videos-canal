@@ -1,0 +1,10 @@
+{
+ "gancho": "Natal na TV: você sabe?",
+ "fala_gancho": "Véspera de Natal! Três perguntas sobre os filmes da TV, valendo!",
+ "perguntas": [
+  {"pergunta": "Que filme passa na Sessão da Tarde dia 25?", "opcoes": ["Natal em 8 Bits", "O Grinch", "Esqueceram de Mim"], "correta": 0, "fato": "Amanhã, às 15h25, na Globo!"},
+  {"pergunta": "Que filme da Pixar passa na Globo no Natal?", "opcoes": ["Viva", "Lightyear", "Divertida Mente"], "correta": 1, "fato": "É a Sessão de Natal da noite do dia 25!"},
+  {"pergunta": "Quem estrela a comédia Ritmo de Natal?", "opcoes": ["Larissa Manoela", "Clara Moneke", "Bruna Marquezine"], "correta": 1, "aberto": true, "fato": "Resposta no quiz completo do canal!"}
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, no domingo. Se inscreve no YouTube pra não perder!"
+}

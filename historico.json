@@ -3279,5 +3279,81 @@
   "buffer_ids": {
    "ig": "6b2ba4e397ccd0c07eebb74e"
   }
+ },
+ {
+  "arquivo": "quiz_069.mp4",
+  "data": "2026-12-24",
+  "tema": "cultura pop (filmes de Natal na Globo: Natal em 8 Bits, Lightyear, Ritmo de Natal)",
+  "formato": "reel_aberto, com tela de gancho (manhã)",
+  "perguntas": [
+   "Que filme passa na Sessão da Tarde dia 25?",
+   "Que filme da Pixar passa na Globo no Natal?",
+   "Quem estrela a comédia Ritmo de Natal?"
+  ],
+  "horarios": {
+   "ig": "08:37"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_070.mp4",
+  "data": "2026-12-24",
+  "tema": "curiosidades da ceia (melancia, cavalo, refri gelado x quente)",
+  "formato": "reel_aberto (resposta na hist_020 à noite), com tela de gancho (almoço)",
+  "perguntas": [
+   "Qual destas frutas é quase só água?",
+   "Qual destes animais consegue cochilar em pé?",
+   "Qual refri segura mais gás: gelado ou quente?"
+  ],
+  "horarios": {
+   "ig": "12:24"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "hist_019.mp4",
+  "data": "2026-12-24",
+  "tema": "reuso story (Reels de 23/12 ainda sem métrica; historinha = maior tempo médio)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:16"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_071.mp4",
+  "data": "2026-12-24",
+  "tema": "curiosidades (unha, peixe-boi, bambu)",
+  "formato": "reel completo, gancho DIRETO (noite)",
+  "perguntas": [
+   "Qual unha cresce mais rápido?",
+   "Qual destes bichos é parente do elefante?",
+   "Quanto um bambu pode crescer em um dia?"
+  ],
+  "horarios": {
+   "ig": "17:58"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "hist_020.mp4",
+  "data": "2026-12-24",
+  "tema": "Por que o refri quente perde o gás? (CO2, pressão e temperatura)",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "co2",
+   "abrir",
+   "frio",
+   "quente",
+   "dicas",
+   "volta",
+   "final"
+  ],
+  "horarios": {
+   "yt": "20:11",
+   "ig": "20:19"
+  },
+  "buffer_ids": {}
  }
 ]
