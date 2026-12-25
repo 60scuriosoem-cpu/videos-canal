@@ -3366,5 +3366,92 @@
    "yt": "6b2cf1d8fbf01ead7306e8a3",
    "ig": "6b2cf1d8cf4001168b6dc959"
   }
+ },
+ {
+  "arquivo": "quiz_072.mp4",
+  "data": "2026-12-25",
+  "tema": "engenharia (Brasília 41 meses, concreto romano, Torre Eiffel 20 anos)",
+  "formato": "reel completo, gancho DIRETO (manhã)",
+  "perguntas": [
+   "Brasília foi erguida em cerca de quanto tempo?",
+   "Por que o concreto romano dura até hoje?",
+   "A Torre Eiffel foi liberada para ficar quanto tempo?"
+  ],
+  "horarios": {
+   "ig": "08:14"
+  },
+  "buffer_ids": {
+   "ig": "6b2e43aa1190b2fe848a587c"
+  }
+ },
+ {
+  "arquivo": "quiz_073.mp4",
+  "data": "2026-12-25",
+  "tema": "cultura pop (TV: Quem Ama Cuida, Pablo e Luisão, Roque Santeiro)",
+  "formato": "reel_aberto, com tela de gancho (almoço)",
+  "perguntas": [
+   "Quem é a protagonista de Quem Ama Cuida?",
+   "Pablo e Luisão nasceu das memórias de quem?",
+   "Roque Santeiro voltou à Globo quantos anos depois?"
+  ],
+  "horarios": {
+   "ig": "12:47"
+  },
+  "buffer_ids": {
+   "ig": "6b2e43bd20526577bb4b7bec"
+  }
+ },
+ {
+  "arquivo": "quiz_069.mp4",
+  "data": "2026-12-25",
+  "tema": "reuso story (Reel de 24/12 com mais views: 28)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:23"
+  },
+  "buffer_ids": {
+   "ig": "6b2e43bd2b0a871074c44065"
+  }
+ },
+ {
+  "arquivo": "quiz_074.mp4",
+  "data": "2026-12-25",
+  "tema": "curiosidades (Natal pelo mundo: árvore/Alemanha, Rovaniemi, frango frito no Japão)",
+  "formato": "reel_aberto, com tela de gancho (noite)",
+  "perguntas": [
+   "Em que país surgiu a árvore de Natal?",
+   "Onde fica a cidade do Papai Noel?",
+   "Em qual país frango frito é prato de Natal?"
+  ],
+  "horarios": {
+   "ig": "18:16"
+  },
+  "buffer_ids": {
+   "ig": "6b2e43be1190b2fe848a5cd9"
+  }
+ },
+ {
+  "arquivo": "hist_021.mp4",
+  "data": "2026-12-25",
+  "tema": "Por que a maçã cortada fica marrom? (enzima + oxigênio, limão)",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "corte",
+   "oxigenio",
+   "marrom",
+   "estragou",
+   "limao",
+   "pote",
+   "final"
+  ],
+  "horarios": {
+   "ig": "20:34",
+   "yt": "20:43"
+  },
+  "buffer_ids": {
+   "ig": "6b2e43beb153ef714d1dda90",
+   "yt": "6b2e43bfb153ef714d1dda91"
+  }
  }
 ]
