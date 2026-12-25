@@ -1,0 +1,11 @@
+{
+ "direto": true,
+ "gancho": "Engenharia que parece mentira",
+ "fala_gancho": "",
+ "perguntas": [
+  {"pergunta": "Brasília foi erguida em cerca de quanto tempo?", "opcoes": ["4 anos", "15 anos", "30 anos"], "correta": 0, "fato": "Foram uns 41 meses de obra, até 1960!"},
+  {"pergunta": "Por que o concreto romano dura até hoje?", "opcoes": ["Cinza vulcânica", "Açúcar", "Tinta especial"], "correta": 0, "fato": "Cal com cinza de vulcão: 2 mil anos de pé!"},
+  {"pergunta": "A Torre Eiffel foi liberada para ficar quanto tempo?", "opcoes": ["5 anos", "20 anos", "100 anos"], "correta": 1, "fato": "O rádio salvou a torre de ser desmontada!"}
+ ],
+ "fala_final": "Curtiu engenharia? Tem mais toda semana no Curioso em 60s. Se inscreve no YouTube!"
+}

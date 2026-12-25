@@ -1,0 +1,10 @@
+{
+ "gancho": "Você assiste TV? Prova aí!",
+ "fala_gancho": "Quiz da TV brasileira! Você acompanha o que tá passando?",
+ "perguntas": [
+  {"pergunta": "Quem é a protagonista de Quem Ama Cuida?", "opcoes": ["Leticia Colin", "Taís Araújo", "Bruna Marquezine"], "correta": 0, "fato": "Ela vive a Adriana na novela das 9!"},
+  {"pergunta": "Pablo e Luisão nasceu das memórias de quem?", "opcoes": ["Paulo Vieira", "Tatá Werneck", "Fábio Porchat"], "correta": 0, "fato": "É a família dele, lá no Tocantins!"},
+  {"pergunta": "Roque Santeiro voltou à Globo quantos anos depois?", "opcoes": ["20 anos", "30 anos", "40 anos"], "correta": 2, "aberto": true, "fato": "Resposta no quiz completo do canal!"}
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, domingo. Se inscreve no YouTube pra ver!"
+}

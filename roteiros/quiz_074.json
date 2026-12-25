@@ -1,0 +1,10 @@
+{
+ "gancho": "Natal pelo mundo: acerta?",
+ "fala_gancho": "Feliz Natal! Três curiosidades de Natal pelo mundo. Bora?",
+ "perguntas": [
+  {"pergunta": "Em que país surgiu a árvore de Natal?", "opcoes": ["Alemanha", "Brasil", "Egito"], "correta": 0, "fato": "Começou na Alemanha, séculos atrás!"},
+  {"pergunta": "Onde fica a cidade do Papai Noel?", "opcoes": ["Canadá", "Finlândia", "Islândia"], "correta": 1, "fato": "Rovaniemi, no Círculo Polar Ártico!"},
+  {"pergunta": "Em qual país frango frito é prato de Natal?", "opcoes": ["Japão", "Itália", "México"], "correta": 0, "aberto": true, "fato": "Resposta no quiz completo do canal!"}
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve no YouTube e não perde!"
+}
