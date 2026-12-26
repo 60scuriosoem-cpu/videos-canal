@@ -1,0 +1,10 @@
+{
+ "gancho": "Você conhece as frutas de verdade?",
+ "fala_gancho": "Quiz das frutas! Tem pegadinha da botânica aqui, hein.",
+ "perguntas": [
+  {"pergunta": "Qual fruta é parente da rosa?", "opcoes": ["Uva", "Morango", "Banana"], "correta": 1, "fato": "Os dois são da família das rosáceas!"},
+  {"pergunta": "Onde cresce o amendoim?", "opcoes": ["Em árvore", "Embaixo da terra", "Em cacho"], "correta": 1, "fato": "A flor se enterra e a vagem nasce no solo!"},
+  {"pergunta": "Pra botânica, a banana é o quê?", "opcoes": ["Uma baga", "Um legume", "Uma semente"], "correta": 0, "aberto": true, "fato": "Resposta no quiz completo do canal!"}
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve no YouTube e confere amanhã!"
+}

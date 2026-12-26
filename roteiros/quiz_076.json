@@ -1,0 +1,10 @@
+{
+ "gancho": "Você viu as estreias do Natal?",
+ "fala_gancho": "Quiz das estreias de fim de ano! Será que você tá por dentro?",
+ "perguntas": [
+  {"pergunta": "Quem é o Papai Noel em Missão Resgate de Natal?", "opcoes": ["Schwarzenegger", "Stallone", "Bruce Willis"], "correta": 0, "fato": "Com Awkwafina de elfa, no Prime Video!"},
+  {"pergunta": "Quem vive a Hermione na série de Harry Potter?", "opcoes": ["Arabella Stanton", "Emma Watson", "Millie B. Brown"], "correta": 0, "fato": "A série estreou no Natal, na HBO Max!"},
+  {"pergunta": "Sócrates Brasileiro, do Globoplay, é de qual diretor?", "opcoes": ["Kleber Mendonça", "Walter Salles", "F. Meirelles"], "correta": 1, "aberto": true, "fato": "Resposta no quiz completo do canal!"}
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, amanhã. Se inscreve no YouTube pra não perder!"
+}

@@ -1,0 +1,10 @@
+{
+ "gancho": "3 perguntas do espaço e da Terra!",
+ "fala_gancho": "Bom dia! Três perguntas rápidas pra acordar o cérebro. Bora?",
+ "perguntas": [
+  {"pergunta": "Qual planeta boiaria numa banheira gigante?", "opcoes": ["Júpiter", "Saturno", "Netuno"], "correta": 1, "fato": "Saturno é menos denso que a água!"},
+  {"pergunta": "Quantos metros tem o Monte Everest?", "opcoes": ["8.849 m", "6.962 m", "9.512 m"], "correta": 0, "fato": "Medição oficial de 2020: 8.848,86 m!"},
+  {"pergunta": "Pinguim tem joelho?", "opcoes": ["Sim, escondido", "Não tem", "Só o filhote"], "correta": 0, "fato": "Fica escondido debaixo das penas!"}
+ ],
+ "fala_final": "Quantas você acertou de cabeça? Tem quiz novo todo dia: se inscreve no canal do YouTube!"
+}
