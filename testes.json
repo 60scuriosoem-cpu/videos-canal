@@ -494,18 +494,39 @@
     }
    ],
    "parcial_2026-12-24": "Reels de 23/12 (quiz_066/067/068) ainda sem métrica no Buffer às 07h (última coleta 23/12 10h39). Hoje horários invertidos: tela de gancho de manhã/almoço, direto à noite. Fechar em 26/12.",
-   "resultado": "25/12 07h (Buffer, Reels de 23-24/12): TELA DE GANCHO venceu em views — média 18 views (quiz_067 15, quiz_069 28, quiz_070 11) vs. DIRETO 5,7 (quiz_066 5, quiz_068 8, quiz_071 4); tempo médio empatado (3,3 s vs. 3,4 s). Decisão: manter a tela de gancho como padrão a partir de 26/12. Conferir quiz_072/073/074 em 26/12 só para confirmar."
+   "resultado": "25/12 07h (Buffer, Reels de 23-24/12): TELA DE GANCHO venceu em views — média 18 views (quiz_067 15, quiz_069 28, quiz_070 11) vs. DIRETO 5,7 (quiz_066 5, quiz_068 8, quiz_071 4); tempo médio empatado (3,3 s vs. 3,4 s). Decisão: manter a tela de gancho como padrão a partir de 26/12. Conferir quiz_072/073/074 em 26/12 só para confirmar.",
+   "confirmacao_2026-12-26": "Buffer 26/12 08h: quiz_072 direto 7 views (1,4 s); quiz_073 gancho 8 views (8,1 s); quiz_074 gancho 2 views (1,0 s). Amostra pequena; mantida a tela de gancho."
   },
   {
    "inicio": "2026-12-26",
    "fim_previsto": "2026-12-28",
    "variavel": "horário: Reels de quiz de manhã (07:40–08:50) vs. noite (17:40–22:20)",
    "versoes": {
-    "manha": [],
-    "noite": []
+    "manha": [
+     "quiz_075 curiosidades, completo (IG 08:46 / YT 08:38)"
+    ],
+    "noite": [
+     "quiz_077 frutas, aberto (IG 18:52)"
+    ],
+    "almoco_controle": [
+     "quiz_076 pop, aberto (IG 12:23)"
+    ]
    },
    "metrica": "views e tempo médio do Reel no IG em 24 h; tela de gancho em todos",
-   "obs": "almoço fica como controle"
+   "obs": "almoço fica como controle",
+   "pendente_revelar": [
+    {
+     "de": "quiz_076",
+     "resposta": "B) Walter Salles",
+     "revelar_em": "longo_008 (domingo 27/12)"
+    },
+    {
+     "de": "quiz_077",
+     "resposta": "A) Uma baga",
+     "revelar_em": "longo_008 (domingo 27/12)"
+    }
+   ],
+   "obs_youtube": "YouTube: historinhas seguem muito à frente (hist_020 420 views, hist_021 94) — Reels de quiz no IG ficam em 2–29 views."
   }
  ],
  "fila": [

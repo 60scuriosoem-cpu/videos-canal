@@ -3453,5 +3453,76 @@
    "ig": "6b2e43beb153ef714d1dda90",
    "yt": "6b2e43bfb153ef714d1dda91"
   }
+ },
+ {
+  "arquivo": "quiz_075.mp4",
+  "data": "2026-12-26",
+  "tema": "curiosidades (espaço/Terra: Saturno boia, Everest 8.849 m, joelho do pinguim)",
+  "formato": "reel completo, com tela de gancho (manhã)",
+  "perguntas": [
+   "Qual planeta boiaria numa banheira gigante?",
+   "Quantos metros tem o Monte Everest?",
+   "Pinguim tem joelho?"
+  ],
+  "horarios": {
+   "yt": "08:38",
+   "ig": "08:46"
+  },
+  "buffer_ids": {
+   "yt": "6b2f944c6a8dfd2bf72a9038",
+   "ig": "6b2f945373b72b98a40fe916"
+  }
+ },
+ {
+  "arquivo": "quiz_076.mp4",
+  "data": "2026-12-26",
+  "tema": "cultura pop (estreias de fim de ano: Missão Resgate de Natal, Hermione da série HP, Sócrates Brasileiro)",
+  "formato": "reel_aberto, com tela de gancho (almoço)",
+  "perguntas": [
+   "Quem é o Papai Noel em Missão Resgate de Natal?",
+   "Quem vive a Hermione na série de Harry Potter?",
+   "Sócrates Brasileiro, do Globoplay, é de qual diretor?"
+  ],
+  "horarios": {},
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_073.mp4",
+  "data": "2026-12-26",
+  "tema": "reuso story (Reel de 25/12 com melhor tempo médio: 8 views, 8,1 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {},
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_077.mp4",
+  "data": "2026-12-26",
+  "tema": "curiosidades (frutas: morango/rosáceas, amendoim, banana baga)",
+  "formato": "reel_aberto, com tela de gancho (noite)",
+  "perguntas": [
+   "Qual fruta é parente da rosa?",
+   "Onde cresce o amendoim?",
+   "Pra botânica, a banana é o quê?"
+  ],
+  "horarios": {},
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "hist_022.mp4",
+  "data": "2026-12-26",
+  "tema": "Como nasceu o código de barras? (Morse na areia, patente 1952, 1º bip em 1974)",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "caixa",
+   "morse",
+   "areia",
+   "patente",
+   "laser",
+   "chiclete",
+   "final"
+  ],
+  "horarios": {},
+  "buffer_ids": {}
  }
 ]
