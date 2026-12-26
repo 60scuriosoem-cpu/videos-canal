@@ -503,7 +503,7 @@
    "variavel": "horário: Reels de quiz de manhã (07:40–08:50) vs. noite (17:40–22:20)",
    "versoes": {
     "manha": [
-     "quiz_075 curiosidades, completo (IG 08:46 / YT 08:38)"
+     "quiz_075 curiosidades, completo (IG 08:46)"
     ],
     "noite": [
      "quiz_077 frutas, aberto (IG 18:52)"
@@ -526,7 +526,8 @@
      "revelar_em": "longo_008 (domingo 27/12)"
     }
    ],
-   "obs_youtube": "YouTube: historinhas seguem muito à frente (hist_020 420 views, hist_021 94) — Reels de quiz no IG ficam em 2–29 views."
+   "obs_youtube": "YouTube: historinhas seguem muito à frente (hist_020 420 views, hist_021 94) — Reels de quiz no IG ficam em 2–29 views.",
+   "aviso_buffer_2026-12-26": "Buffer passou a aceitar só 1 post/dia no YouTube (erro 'maximum ... in a day (1)'). Quiz_075 saiu do YT; vaga ficou com hist_022. Em dia de longo (qua/dom), o longo ocupa a vaga e a historinha vai só pro IG."
   }
  ],
  "fila": [

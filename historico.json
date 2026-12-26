@@ -3465,11 +3465,9 @@
    "Pinguim tem joelho?"
   ],
   "horarios": {
-   "yt": "08:38",
    "ig": "08:46"
   },
   "buffer_ids": {
-   "yt": "6b2f944c6a8dfd2bf72a9038",
    "ig": "6b2f945373b72b98a40fe916"
   }
  },
@@ -3483,16 +3481,24 @@
    "Quem vive a Hermione na série de Harry Potter?",
    "Sócrates Brasileiro, do Globoplay, é de qual diretor?"
   ],
-  "horarios": {},
-  "buffer_ids": {}
+  "horarios": {
+   "ig": "12:23"
+  },
+  "buffer_ids": {
+   "ig": "6b2f953c2b0a871074353985"
+  }
  },
  {
   "arquivo": "quiz_073.mp4",
   "data": "2026-12-26",
   "tema": "reuso story (Reel de 25/12 com melhor tempo médio: 8 views, 8,1 s)",
   "formato": "ig_story_reuso",
-  "horarios": {},
-  "buffer_ids": {}
+  "horarios": {
+   "ig": "14:09"
+  },
+  "buffer_ids": {
+   "ig": "6b2f953d6a8dfd2bf72ad227"
+  }
  },
  {
   "arquivo": "quiz_077.mp4",
@@ -3504,8 +3510,12 @@
    "Onde cresce o amendoim?",
    "Pra botânica, a banana é o quê?"
   ],
-  "horarios": {},
-  "buffer_ids": {}
+  "horarios": {
+   "ig": "18:52"
+  },
+  "buffer_ids": {
+   "ig": "6b2f953d20526577bbbc49fc"
+  }
  },
  {
   "arquivo": "hist_022.mp4",
@@ -3522,7 +3532,13 @@
    "chiclete",
    "final"
   ],
-  "horarios": {},
-  "buffer_ids": {}
+  "horarios": {
+   "yt": "21:07",
+   "ig": "21:16"
+  },
+  "buffer_ids": {
+   "yt": "6b2f95522b0a871074353f90",
+   "ig": "6b2f953e3b7750b7eaf0f13c"
+  }
  }
 ]
