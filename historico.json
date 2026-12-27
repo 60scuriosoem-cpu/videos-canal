@@ -3540,5 +3540,147 @@
    "yt": "6b2f95522b0a871074353f90",
    "ig": "6b2f953e3b7750b7eaf0f13c"
   }
+ },
+ {
+  "arquivo": "quiz_078.mp4",
+  "data": "2026-12-27",
+  "tema": "engenharia (Copan, Torre CN 553 m, ponte de Öresund)",
+  "formato": "reel completo, com tela de gancho (manhã)",
+  "perguntas": [
+   "O Edifício Copan, em SP, tem formato de quê?",
+   "A Torre CN, em Toronto, tem quantos metros?",
+   "Que ponte liga a Dinamarca à Suécia?"
+  ],
+  "horarios": {
+   "ig": "08:27"
+  },
+  "buffer_ids": {
+   "ig": "6b30e6ede1a66c0620b34a0d"
+  }
+ },
+ {
+  "arquivo": "quiz_079.mp4",
+  "data": "2026-12-27",
+  "tema": "cultura pop (Réveillon Copacabana 12 min de fogos, BBB 27 em 11/01, Roblox)",
+  "formato": "reel_aberto, com tela de gancho (almoço)",
+  "perguntas": [
+   "Quantos minutos de fogos terá Copacabana na virada?",
+   "Em que dia estreia o BBB 27?",
+   "O BBB 27 terá um mundo virtual em qual jogo?"
+  ],
+  "horarios": {
+   "ig": "12:38"
+  },
+  "buffer_ids": {
+   "ig": "6b30e6fb3e18cd50049fd72b"
+  }
+ },
+ {
+  "arquivo": "quiz_076.mp4",
+  "data": "2026-12-27",
+  "tema": "reuso story (Reel de 26/12 com mais views: 17, 4,65 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:21"
+  },
+  "buffer_ids": {
+   "ig": "6b30e6fb7ef1858d850aa1cd"
+  }
+ },
+ {
+  "arquivo": "quiz_080.mp4",
+  "data": "2026-12-27",
+  "tema": "curiosidades (vaga-lume, lula 10 braços, estrela-do-mar sem cérebro)",
+  "formato": "reel_aberto, com tela de gancho (noite)",
+  "perguntas": [
+   "Qual inseto acende luz no próprio corpo?",
+   "Quantos braços e tentáculos tem uma lula?",
+   "A estrela-do-mar tem cérebro?"
+  ],
+  "horarios": {
+   "ig": "17:49"
+  },
+  "buffer_ids": {
+   "ig": "6b30e6fcbdeb193644a5d4e1"
+  }
+ },
+ {
+  "arquivo": "hist_023.mp4",
+  "data": "2026-12-27",
+  "tema": "Por que a bolha de sabão é redonda? (tensão superficial, menor área, interferência)",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "agua",
+   "pelicula",
+   "redonda",
+   "cores",
+   "preta",
+   "estoura",
+   "final"
+  ],
+  "horarios": {
+   "ig": "20:03"
+  },
+  "buffer_ids": {
+   "ig": "6b30e7d1bdeb193644a61f54"
+  },
+  "obs": "só IG: vaga única do YT ficou com o longo_008"
+ },
+ {
+  "arquivo": "longo_008.mp4",
+  "data": "2026-12-27",
+  "tema": "fim de ano / conhecimentos gerais (41 perguntas; no fim revela quiz_066/067/069/073/074/076/077)",
+  "formato": "youtube_longo (8,2 min)",
+  "perguntas": [
+   "Onde a virada do ano chega primeiro no Brasil?",
+   "2027 vai ter quantos dias?",
+   "Qual é o país que mais produz café no mundo?",
+   "Qual destes é um peixe?",
+   "A pizza margherita homenageia quem?",
+   "Quem projetou o MAC, o 'disco voador' de Niterói?",
+   "O que causa as marés do mar?",
+   "Em que país nasceu o LEGO?",
+   "No badminton, o que se rebate?",
+   "O Arco do Triunfo fica em qual cidade?",
+   "Em que estado o Brasil vira o ano por último?",
+   "Quantos buracos tem um campo de golfe padrão?",
+   "Qual animal tem a mordida mais forte?",
+   "Que gás faz o balão de festa subir?",
+   "Os Lençóis Maranhenses são dunas com o quê?",
+   "Qual camada protege a Terra dos raios UV?",
+   "Na Espanha, o que se come na virada do ano?",
+   "Qual foi a primeira cidade do Brasil a ter metrô?",
+   "Qual nuvem costuma trazer tempestade?",
+   "Quantos bits formam um byte?",
+   "Quantos pontos vale a cesta de longe no basquete?",
+   "O Atomium, um átomo gigante, fica em qual cidade?",
+   "O cubo mágico foi inventado em qual país?",
+   "Em que ano foi a primeira Copa do Mundo?",
+   "O guaraná é nativo de qual região?",
+   "O que o morcego usa pra 'ver' no escuro?",
+   "Qual estado tem as Cataratas do Iguaçu?",
+   "Qual destes NÃO é um planeta-anão?",
+   "O tomate chegou à Europa vindo de onde?",
+   "As Torres Petronas ficam em qual país?",
+   "Qual fruta tem muito mais vitamina C?",
+   "O croissant tem formato de quê?",
+   "Que pedra cobre a fachada do Taj Mahal?",
+   "O arroz do sushi é temperado com quê?",
+   "Onde foi gravado o Natal de Fábio Jr. e Roupa Nova?",
+   "Que país dá a árvore de Natal de Londres todo ano?",
+   "Quem estrela a comédia Ritmo de Natal?",
+   "Roque Santeiro voltou à Globo quantos anos depois?",
+   "Em qual país frango frito é prato de Natal?",
+   "Sócrates Brasileiro, do Globoplay, é de qual diretor?",
+   "Pra botânica, a banana é o quê?"
+  ],
+  "horarios": {
+   "yt": "21:14"
+  },
+  "buffer_ids": {
+   "yt": "6b30e8743e18cd5004a05e29"
+  },
+  "copia": "live_009.mp4"
  }
 ]
