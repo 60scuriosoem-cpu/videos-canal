@@ -1,0 +1,37 @@
+{
+ "gancho": "3 obras que parecem impossíveis!",
+ "fala_gancho": "Bom dia! Quiz de engenharia: três construções famosas. Bora?",
+ "perguntas": [
+  {
+   "pergunta": "O Edifício Copan, em SP, tem formato de quê?",
+   "opcoes": [
+    "Onda",
+    "Círculo",
+    "Pirâmide"
+   ],
+   "correta": 0,
+   "fato": "A curva em S foi desenhada por Niemeyer."
+  },
+  {
+   "pergunta": "A Torre CN, em Toronto, tem quantos metros?",
+   "opcoes": [
+    "353 m",
+    "553 m",
+    "853 m"
+   ],
+   "correta": 1,
+   "fato": "553 m: foi a mais alta do mundo por décadas."
+  },
+  {
+   "pergunta": "Que ponte liga a Dinamarca à Suécia?",
+   "opcoes": [
+    "Öresund",
+    "Tower Bridge",
+    "Rialto"
+   ],
+   "correta": 0,
+   "fato": "Metade ponte, metade túnel submarino!"
+  }
+ ],
+ "fala_final": "Quantas você sabia? Tem engenharia toda semana no YouTube: se inscreve no Curioso em 60s!"
+}

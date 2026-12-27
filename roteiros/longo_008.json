@@ -1,0 +1,418 @@
+{
+ "gancho": "41 perguntas pra fechar o ano!",
+ "contagem": 5,
+ "fala_gancho": "41 perguntas pra fechar o ano! E no fim, as respostas dos Shorts que ficaram em aberto. Valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Onde a virada do ano chega primeiro no Brasil?",
+   "opcoes": [
+    "Noronha",
+    "Rio de Janeiro",
+    "Natal"
+   ],
+   "correta": 0,
+   "fato": "Em Fernando de Noronha, 1 h antes de Brasília."
+  },
+  {
+   "pergunta": "2027 vai ter quantos dias?",
+   "opcoes": [
+    "365",
+    "366",
+    "364"
+   ],
+   "correta": 0,
+   "fato": "Não é bissexto: o próximo é 2028."
+  },
+  {
+   "pergunta": "Qual é o país que mais produz café no mundo?",
+   "opcoes": [
+    "Colômbia",
+    "Brasil",
+    "Vietnã"
+   ],
+   "correta": 1,
+   "fato": "O Brasil lidera há mais de 150 anos."
+  },
+  {
+   "pergunta": "Qual destes é um peixe?",
+   "opcoes": [
+    "Cavalo-marinho",
+    "Baleia",
+    "Golfinho"
+   ],
+   "correta": 0,
+   "fato": "Baleia e golfinho são mamíferos."
+  },
+  {
+   "pergunta": "A pizza margherita homenageia quem?",
+   "opcoes": [
+    "Uma rainha",
+    "Uma atriz",
+    "Uma cantora"
+   ],
+   "correta": 0,
+   "fato": "A rainha Margherita, da Itália, em 1889."
+  },
+  {
+   "pergunta": "Quem projetou o MAC, o 'disco voador' de Niterói?",
+   "opcoes": [
+    "Oscar Niemeyer",
+    "Lúcio Costa",
+    "Lina Bo Bardi"
+   ],
+   "correta": 0,
+   "fato": "É um dos cartões-postais de Niterói."
+  },
+  {
+   "pergunta": "O que causa as marés do mar?",
+   "opcoes": [
+    "A Lua",
+    "O vento",
+    "Os rios"
+   ],
+   "correta": 0,
+   "fato": "A gravidade da Lua puxa a água."
+  },
+  {
+   "pergunta": "Em que país nasceu o LEGO?",
+   "opcoes": [
+    "Alemanha",
+    "Dinamarca",
+    "Suécia"
+   ],
+   "correta": 1,
+   "fato": "O nome vem de 'leg godt': brinque bem."
+  },
+  {
+   "pergunta": "No badminton, o que se rebate?",
+   "opcoes": [
+    "Uma peteca",
+    "Uma bola",
+    "Um disco"
+   ],
+   "correta": 0,
+   "fato": "O volante tem penas ou plástico."
+  },
+  {
+   "pergunta": "O Arco do Triunfo fica em qual cidade?",
+   "opcoes": [
+    "Roma",
+    "Paris",
+    "Londres"
+   ],
+   "correta": 1,
+   "fato": "No alto da Champs-Élysées."
+  },
+  {
+   "pergunta": "Em que estado o Brasil vira o ano por último?",
+   "opcoes": [
+    "Acre",
+    "Roraima",
+    "Mato Grosso"
+   ],
+   "correta": 0,
+   "fato": "O Acre fica 2 h atrás de Brasília."
+  },
+  {
+   "pergunta": "Quantos buracos tem um campo de golfe padrão?",
+   "opcoes": [
+    "9",
+    "18",
+    "24"
+   ],
+   "correta": 1,
+   "fato": "Uma partida completa tem 18."
+  },
+  {
+   "pergunta": "Qual animal tem a mordida mais forte?",
+   "opcoes": [
+    "Crocodilo",
+    "Leão",
+    "Lobo"
+   ],
+   "correta": 0,
+   "fato": "O crocodilo-de-água-salgada lidera."
+  },
+  {
+   "pergunta": "Que gás faz o balão de festa subir?",
+   "opcoes": [
+    "Hélio",
+    "Oxigênio",
+    "Gás carbônico"
+   ],
+   "correta": 0,
+   "fato": "É mais leve que o ar."
+  },
+  {
+   "pergunta": "Os Lençóis Maranhenses são dunas com o quê?",
+   "opcoes": [
+    "Lagoas",
+    "Neve",
+    "Vulcões"
+   ],
+   "correta": 0,
+   "fato": "Lagoas de água da chuva!"
+  },
+  {
+   "pergunta": "Qual camada protege a Terra dos raios UV?",
+   "opcoes": [
+    "Ozônio",
+    "Nitrogênio",
+    "Néon"
+   ],
+   "correta": 0,
+   "fato": "Fica na estratosfera."
+  },
+  {
+   "pergunta": "Na Espanha, o que se come na virada do ano?",
+   "opcoes": [
+    "12 uvas",
+    "7 romãs",
+    "Lentilha"
+   ],
+   "correta": 0,
+   "fato": "Uma uva a cada badalada!"
+  },
+  {
+   "pergunta": "Qual foi a primeira cidade do Brasil a ter metrô?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Recife"
+   ],
+   "correta": 1,
+   "fato": "O metrô de SP começou a operar em 1974."
+  },
+  {
+   "pergunta": "Qual nuvem costuma trazer tempestade?",
+   "opcoes": [
+    "Cumulonimbo",
+    "Cirro",
+    "Estrato"
+   ],
+   "correta": 0,
+   "fato": "Pode passar de 10 km de altura!"
+  },
+  {
+   "pergunta": "Quantos bits formam um byte?",
+   "opcoes": [
+    "4",
+    "8",
+    "16"
+   ],
+   "correta": 1,
+   "fato": "Cada bit é um 0 ou 1."
+  },
+  {
+   "pergunta": "Quantos pontos vale a cesta de longe no basquete?",
+   "opcoes": [
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 1,
+   "fato": "De trás da linha dos 3 pontos."
+  },
+  {
+   "pergunta": "O Atomium, um átomo gigante, fica em qual cidade?",
+   "opcoes": [
+    "Bruxelas",
+    "Paris",
+    "Berlim"
+   ],
+   "correta": 0,
+   "fato": "Foi feito pra Expo de 1958."
+  },
+  {
+   "pergunta": "O cubo mágico foi inventado em qual país?",
+   "opcoes": [
+    "Japão",
+    "Hungria",
+    "EUA"
+   ],
+   "correta": 1,
+   "fato": "Por Ernő Rubik, em 1974."
+  },
+  {
+   "pergunta": "Em que ano foi a primeira Copa do Mundo?",
+   "opcoes": [
+    "1930",
+    "1950",
+    "1914"
+   ],
+   "correta": 0,
+   "fato": "No Uruguai, que foi campeão."
+  },
+  {
+   "pergunta": "O guaraná é nativo de qual região?",
+   "opcoes": [
+    "Amazônia",
+    "Pampa",
+    "Caatinga"
+   ],
+   "correta": 0,
+   "fato": "Os povos indígenas já usavam."
+  },
+  {
+   "pergunta": "O que o morcego usa pra 'ver' no escuro?",
+   "opcoes": [
+    "Eco do som",
+    "Calor",
+    "Cheiro"
+   ],
+   "correta": 0,
+   "fato": "É a ecolocalização."
+  },
+  {
+   "pergunta": "Qual estado tem as Cataratas do Iguaçu?",
+   "opcoes": [
+    "Paraná",
+    "Santa Catarina",
+    "Mato G. do Sul"
+   ],
+   "correta": 0,
+   "fato": "Na fronteira com a Argentina."
+  },
+  {
+   "pergunta": "Qual destes NÃO é um planeta-anão?",
+   "opcoes": [
+    "Plutão",
+    "Ceres",
+    "Titã"
+   ],
+   "correta": 2,
+   "fato": "Titã é uma lua de Saturno."
+  },
+  {
+   "pergunta": "O tomate chegou à Europa vindo de onde?",
+   "opcoes": [
+    "Américas",
+    "Índia",
+    "África"
+   ],
+   "correta": 0,
+   "fato": "Foi levado do México."
+  },
+  {
+   "pergunta": "As Torres Petronas ficam em qual país?",
+   "opcoes": [
+    "Malásia",
+    "Japão",
+    "Tailândia"
+   ],
+   "correta": 0,
+   "fato": "Em Kuala Lumpur."
+  },
+  {
+   "pergunta": "Qual fruta tem muito mais vitamina C?",
+   "opcoes": [
+    "Acerola",
+    "Laranja",
+    "Maçã"
+   ],
+   "correta": 0,
+   "fato": "Bem mais que a laranja!"
+  },
+  {
+   "pergunta": "O croissant tem formato de quê?",
+   "opcoes": [
+    "Lua crescente",
+    "Estrela",
+    "Coração"
+   ],
+   "correta": 0,
+   "fato": "Croissant quer dizer 'crescente'."
+  },
+  {
+   "pergunta": "Que pedra cobre a fachada do Taj Mahal?",
+   "opcoes": [
+    "Mármore",
+    "Granito",
+    "Arenito"
+   ],
+   "correta": 0,
+   "fato": "Mármore branco que muda de cor com a luz."
+  },
+  {
+   "pergunta": "O arroz do sushi é temperado com quê?",
+   "opcoes": [
+    "Vinagre",
+    "Leite",
+    "Mel"
+   ],
+   "correta": 0,
+   "fato": "Vinagre de arroz, açúcar e sal."
+  },
+  {
+   "pergunta": "Onde foi gravado o Natal de Fábio Jr. e Roupa Nova?",
+   "opcoes": [
+    "Gramado",
+    "Blumenau",
+    "Campos do Jordão"
+   ],
+   "correta": 0,
+   "fato": "Resposta do Short: Gramado!"
+  },
+  {
+   "pergunta": "Que país dá a árvore de Natal de Londres todo ano?",
+   "opcoes": [
+    "Suécia",
+    "Alemanha",
+    "Noruega"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: Noruega!"
+  },
+  {
+   "pergunta": "Quem estrela a comédia Ritmo de Natal?",
+   "opcoes": [
+    "Larissa Manoela",
+    "Clara Moneke",
+    "Bruna Marquezine"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short: Clara Moneke!"
+  },
+  {
+   "pergunta": "Roque Santeiro voltou à Globo quantos anos depois?",
+   "opcoes": [
+    "20 anos",
+    "30 anos",
+    "40 anos"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: 40 anos!"
+  },
+  {
+   "pergunta": "Em qual país frango frito é prato de Natal?",
+   "opcoes": [
+    "Japão",
+    "Itália",
+    "México"
+   ],
+   "correta": 0,
+   "fato": "Resposta do Short: Japão!"
+  },
+  {
+   "pergunta": "Sócrates Brasileiro, do Globoplay, é de qual diretor?",
+   "opcoes": [
+    "Kleber Mendonça",
+    "Walter Salles",
+    "F. Meirelles"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short: Walter Salles!"
+  },
+  {
+   "pergunta": "Pra botânica, a banana é o quê?",
+   "opcoes": [
+    "Uma baga",
+    "Um legume",
+    "Uma semente"
+   ],
+   "correta": 0,
+   "fato": "Resposta do Short: Uma baga!"
+  }
+ ],
+ "fala_final": "Fim do quiz! Se você chegou até aqui, se inscreve no canal Curioso em 60s. Quarta tem quiz completo novo!"
+}

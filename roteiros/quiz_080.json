@@ -1,0 +1,38 @@
+{
+ "gancho": "Bichos do mar e do jardim: acerta?",
+ "fala_gancho": "Três perguntas sobre bichos esquisitos. A última é pegadinha!",
+ "perguntas": [
+  {
+   "pergunta": "Qual inseto acende luz no próprio corpo?",
+   "opcoes": [
+    "Vaga-lume",
+    "Grilo",
+    "Cigarra"
+   ],
+   "correta": 0,
+   "fato": "É a bioluminescência: luz quase sem calor!"
+  },
+  {
+   "pergunta": "Quantos braços e tentáculos tem uma lula?",
+   "opcoes": [
+    "8",
+    "10",
+    "12"
+   ],
+   "correta": 1,
+   "fato": "8 braços e 2 tentáculos."
+  },
+  {
+   "pergunta": "A estrela-do-mar tem cérebro?",
+   "opcoes": [
+    "Sim",
+    "Não",
+    "Tem dois"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta da última tá no quiz completo do canal. Se inscreve no YouTube e descobre!"
+}

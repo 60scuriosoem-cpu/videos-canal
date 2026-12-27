@@ -1,0 +1,38 @@
+{
+ "gancho": "Você tá por dentro da virada?",
+ "fala_gancho": "Quiz do fim de ano! Réveillon e BBB vinte e sete. Valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Quantos minutos de fogos terá Copacabana na virada?",
+   "opcoes": [
+    "5 min",
+    "12 min",
+    "30 min"
+   ],
+   "correta": 1,
+   "fato": "12 minutos, disparados de 19 balsas!"
+  },
+  {
+   "pergunta": "Em que dia estreia o BBB 27?",
+   "opcoes": [
+    "4 de janeiro",
+    "11 de janeiro",
+    "1º de fevereiro"
+   ],
+   "correta": 1,
+   "fato": "Dia 11, com Tadeu Schmidt."
+  },
+  {
+   "pergunta": "O BBB 27 terá um mundo virtual em qual jogo?",
+   "opcoes": [
+    "Minecraft",
+    "Roblox",
+    "Fortnite"
+   ],
+   "correta": 1,
+   "fato": "Resposta no quiz completo do canal!",
+   "aberto": true
+  }
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal. Se inscreve no YouTube pra não perder!"
+}
