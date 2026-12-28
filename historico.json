@@ -3682,5 +3682,92 @@
    "yt": "6b30e8743e18cd5004a05e29"
   },
   "copia": "live_009.mp4"
+ },
+ {
+  "arquivo": "quiz_081.mp4",
+  "data": "2026-12-28",
+  "tema": "curiosidades (sabores: capsaicina, algodão-doce/dentista, cacau Costa do Marfim)",
+  "formato": "reel completo, tela de gancho DESAFIO (manhã)",
+  "perguntas": [
+   "Que substância faz a pimenta arder?",
+   "O algodão-doce foi criado com ajuda de um...",
+   "Qual país produz mais cacau no mundo?"
+  ],
+  "horarios": {
+   "ig": "08:13"
+  },
+  "buffer_ids": {
+   "ig": "6b323842566862e1b5c08100"
+  }
+ },
+ {
+  "arquivo": "quiz_082.mp4",
+  "data": "2026-12-28",
+  "tema": "cultura pop (Netflix jan/2027: Sítio do Pica-pau 04/01, Sakamoto Days T2 18/01, Round 6 O Desafio VIP 27/01)",
+  "formato": "reel_aberto, tela de gancho CURIOSIDADE (almoço)",
+  "perguntas": [
+   "Qual clássico brasileiro chega à Netflix em 4/01?",
+   "Qual anime ganha 2ª temporada na Netflix em janeiro?",
+   "Que título de Round 6 chega à Netflix em 27/01?"
+  ],
+  "horarios": {
+   "ig": "12:56"
+  },
+  "buffer_ids": {
+   "ig": "6b323843292e10551fd0207b"
+  }
+ },
+ {
+  "arquivo": "hist_023.mp4",
+  "data": "2026-12-28",
+  "tema": "reuso story (melhor Reel de 27/12: 15 views, 4,1 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:47"
+  },
+  "buffer_ids": {
+   "ig": "6b323844db0813d082c401f4"
+  }
+ },
+ {
+  "arquivo": "quiz_083.mp4",
+  "data": "2026-12-28",
+  "tema": "curiosidades (água: Mar Morto, 71% da Terra, rio Amazonas)",
+  "formato": "reel_aberto, tela de gancho DESAFIO (noite)",
+  "perguntas": [
+   "Em qual mar a gente boia quase sem esforço?",
+   "Quanto da superfície da Terra é coberta por água?",
+   "Qual rio despeja mais água no oceano?"
+  ],
+  "horarios": {
+   "ig": "18:07"
+  },
+  "buffer_ids": {
+   "ig": "6b3238435e47106afe60cf46"
+  }
+ },
+ {
+  "arquivo": "hist_024.mp4",
+  "data": "2026-12-28",
+  "tema": "Por que a panela de pressão cozinha mais rápido? (100→~120 °C, quase 2x a pressão, 1/2 a 1/4 do tempo, válvulas, Papin 1679)",
+  "formato": "historinha",
+  "cenas": [
+   "gancho",
+   "comum",
+   "tampa",
+   "ferve",
+   "rapido",
+   "valvula",
+   "papin",
+   "final"
+  ],
+  "horarios": {
+   "yt": "21:23",
+   "ig": "21:31"
+  },
+  "buffer_ids": {
+   "yt": "6b32384ec62895d0de64a4eb",
+   "ig": "6b32384e566862e1b5c08418"
+  }
  }
 ]
