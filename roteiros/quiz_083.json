@@ -1,0 +1,10 @@
+{
+ "gancho": "Só gênio da geografia acerta as 3!",
+ "fala_gancho": "Três perguntas sobre água. Só gênio da geografia acerta todas!",
+ "perguntas": [
+  {"pergunta": "Em qual mar a gente boia quase sem esforço?", "opcoes": ["Mar Morto", "Mar Negro", "Mar do Norte"], "correta": 0, "fato": "Tanto sal deixa a água bem mais densa!"},
+  {"pergunta": "Quanto da superfície da Terra é coberta por água?", "opcoes": ["Cerca de 50%", "Cerca de 71%", "Cerca de 90%"], "correta": 1, "fato": "Cerca de 71%, quase tudo oceano!"},
+  {"pergunta": "Qual rio despeja mais água no oceano?", "opcoes": ["Nilo", "Amazonas", "Mississippi"], "correta": 1, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "A resposta da última tá no quiz completo do canal. Se inscreve no YouTube e confere!"
+}

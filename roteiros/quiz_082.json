@@ -1,0 +1,10 @@
+{
+ "gancho": "O que chega na Netflix em janeiro?",
+ "fala_gancho": "Estreias de janeiro na Netflix. Você já sabe quais são?",
+ "perguntas": [
+  {"pergunta": "Qual clássico brasileiro chega à Netflix em 4/01?", "opcoes": ["Sítio do Pica-pau", "Chaves", "Rá-Tim-Bum"], "correta": 0, "fato": "Sítio do Pica-pau Amarelo, dia 4 de janeiro!"},
+  {"pergunta": "Qual anime ganha 2ª temporada na Netflix em janeiro?", "opcoes": ["Sakamoto Days", "Naruto", "Pokémon"], "correta": 0, "fato": "Sakamoto Days volta dia 18 de janeiro!"},
+  {"pergunta": "Que título de Round 6 chega à Netflix em 27/01?", "opcoes": ["O Desafio VIP", "A Origem", "Jogo Final"], "correta": 0, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "A resposta tá no quiz completo do canal, quarta-feira. Se inscreve no YouTube pra ver!"
+}

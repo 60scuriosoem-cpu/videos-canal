@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem é formiguinha acerta as 3!",
+ "fala_gancho": "Quiz de doces e sabores. Só quem é formiguinha acerta as três!",
+ "perguntas": [
+  {"pergunta": "Que substância faz a pimenta arder?", "opcoes": ["Capsaicina", "Cafeína", "Glicose"], "correta": 0, "fato": "Ela ativa os sensores de calor da boca!"},
+  {"pergunta": "O algodão-doce foi criado com ajuda de um...", "opcoes": ["Padeiro", "Dentista", "Palhaço"], "correta": 1, "fato": "O dentista William Morrison, em 1897!"},
+  {"pergunta": "Qual país produz mais cacau no mundo?", "opcoes": ["Brasil", "Costa do Marfim", "Suíça"], "correta": 1, "fato": "Costa do Marfim: uns 38% do cacau do mundo!"}
+ ],
+ "fala_final": "Quantas você acertou? Tem quiz novo todo dia no YouTube. Se inscreve no Curioso em 60 segundos!"
+}
