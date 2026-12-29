@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem ama bicho acerta as 3!",
+ "fala_gancho": "Três perguntas sobre animais. Só quem ama bicho acerta todas!",
+ "perguntas": [
+  {"pergunta": "O canguru consegue andar pra trás?", "opcoes": ["Sim, fácil", "Quase não", "Só na água"], "correta": 1, "fato": "Quase não! Cauda e pernas empurram pra frente."},
+  {"pergunta": "Quantas horas por dia um coala pode dormir?", "opcoes": ["Até 8 horas", "Até 12 horas", "Até 22 horas"], "correta": 2, "fato": "De 18 a 22 horas por dia!"},
+  {"pergunta": "Qual ave põe o maior ovo do mundo hoje?", "opcoes": ["Avestruz", "Pinguim", "Águia"], "correta": 0, "fato": "Avestruz: o maior ovo entre as aves vivas!"}
+ ],
+ "fala_final": "Tem quiz novo todo dia no YouTube. Se inscreve no Curioso em 60s!"
+}

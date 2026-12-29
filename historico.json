@@ -3769,5 +3769,81 @@
    "yt": "6b32384ec62895d0de64a4eb",
    "ig": "6b32384e566862e1b5c08418"
   }
+ },
+ {
+  "arquivo": "quiz_086.mp4",
+  "data": "2026-12-29",
+  "tema": "curiosidades (animais: canguru não anda pra trás, coala dorme 18–22 h, avestruz maior ovo)",
+  "formato": "reel completo, tela de gancho DESAFIO (manhã)",
+  "perguntas": [
+   "O canguru consegue andar pra trás?",
+   "Quantas horas por dia um coala pode dormir?",
+   "Qual ave põe o maior ovo do mundo hoje?"
+  ],
+  "horarios": {
+   "ig": "08:37"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_084.mp4",
+  "data": "2026-12-29",
+  "tema": "cultura pop (estreias 2027: Avenida Brasil 2 em 25/01, Star Wars: Starfighter 28/05, Shrek 5 jun)",
+  "formato": "reel_aberto, tela de gancho CURIOSIDADE (almoço)",
+  "perguntas": [
+   "Que novela ganha continuação na TV em 25/01/2027?",
+   "Qual filme com Ryan Gosling estreia em maio de 2027?",
+   "Que animação famosa ganha o 5º filme em junho de 2027?"
+  ],
+  "horarios": {
+   "ig": "12:19"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_081.mp4",
+  "data": "2026-12-29",
+  "tema": "reuso story (melhor Reel de 28/12: 14 views)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:06"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_085.mp4",
+  "data": "2026-12-29",
+  "tema": "engenharia (Canal de Suez/Mar Vermelho, prédios mais altos do Brasil em Balneário Camboriú, Suez ~10 anos de escavação)",
+  "formato": "reel_aberto, tela de gancho CURIOSIDADE (noite)",
+  "perguntas": [
+   "O Canal de Suez liga o Mediterrâneo a qual mar?",
+   "Em que cidade ficam os prédios mais altos do Brasil?",
+   "Quantos anos levou a escavação do Canal de Suez?"
+  ],
+  "horarios": {
+   "ig": "18:44"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "hist_025.mp4",
+  "data": "2026-12-29",
+  "tema": "Por que a garrafa térmica segura o calor? (condução/convecção/radiação, vácuo entre paredes, prata, gargalo, Dewar 1892, Thermos 1904)",
+  "formato": "historinha",
+  "cenas": [
+   "Por que ela segura o calor?",
+   "O calor sempre foge",
+   "3 rotas de fuga",
+   "Parede dupla + vácuo",
+   "Espelho por dentro",
+   "A tampa importa",
+   "1892: James Dewar",
+   "Mais histórias no YouTube"
+  ],
+  "horarios": {
+   "yt": "20:47",
+   "ig": "20:56"
+  },
+  "buffer_ids": {}
  }
 ]

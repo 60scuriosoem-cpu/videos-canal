@@ -1,0 +1,10 @@
+{
+ "gancho": "Você conhece essas obras gigantes?",
+ "fala_gancho": "Um canal que encurtou o mundo e os prédios mais altos do Brasil. Você conhece?",
+ "perguntas": [
+  {"pergunta": "O Canal de Suez liga o Mediterrâneo a qual mar?", "opcoes": ["Mar Negro", "Mar Cáspio", "Mar Vermelho"], "correta": 2, "fato": "Mar Vermelho, e sem nenhuma eclusa!"},
+  {"pergunta": "Em que cidade ficam os prédios mais altos do Brasil?", "opcoes": ["Balneário Camboriú", "São Paulo", "Rio de Janeiro"], "correta": 0, "fato": "Balneário Camboriú, em Santa Catarina!"},
+  {"pergunta": "Quantos anos levou a escavação do Canal de Suez?", "opcoes": ["Cerca de 2", "Cerca de 10", "Cerca de 30"], "correta": 1, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "Essa resposta tá no quiz completo do canal, amanhã. Se inscreve no YouTube e confere!"
+}

@@ -1,0 +1,10 @@
+{
+ "gancho": "Que filmões chegam em 2027?",
+ "fala_gancho": "Estreias de 2027 que todo mundo tá esperando. Você já sabe quais são?",
+ "perguntas": [
+  {"pergunta": "Que novela ganha continuação na TV em 25/01/2027?", "opcoes": ["Senhora do Destino", "Avenida Brasil", "Mulheres Apaixonadas"], "correta": 1, "fato": "Avenida Brasil 2 estreia dia 25 de janeiro!"},
+  {"pergunta": "Qual filme com Ryan Gosling estreia em maio de 2027?", "opcoes": ["Star Wars: Starfighter", "Duna 3", "Blade Runner 3"], "correta": 0, "fato": "Star Wars: Starfighter, em 28 de maio!"},
+  {"pergunta": "Que animação famosa ganha o 5º filme em junho de 2027?", "opcoes": ["Madagascar", "Kung Fu Panda", "Shrek"], "correta": 2, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "A resposta da última sai no quiz completo do canal, amanhã. Se inscreve no YouTube pra não perder!"
+}
