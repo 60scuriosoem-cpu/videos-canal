@@ -1,0 +1,418 @@
+{
+ "gancho": "41 perguntas pra entrar em 2027!",
+ "contagem": 5,
+ "fala_gancho": "Quarenta e uma perguntas pra entrar em 2027! E no fim, as respostas dos Shorts que ficaram em aberto. Valendo!",
+ "perguntas": [
+  {
+   "pergunta": "Em que dia da semana cai o 1º de janeiro de 2027?",
+   "opcoes": [
+    "Quinta",
+    "Sexta",
+    "Sábado"
+   ],
+   "correta": 1,
+   "fato": "Sexta-feira: feriadão logo de cara!"
+  },
+  {
+   "pergunta": "Como se escreve 2027 em algarismos romanos?",
+   "opcoes": [
+    "MMXVII",
+    "MMXXVII",
+    "MMXXIIV"
+   ],
+   "correta": 1,
+   "fato": "MM = 2000, XX = 20 e VII = 7."
+  },
+  {
+   "pergunta": "Quantas semanas tem um ano?",
+   "opcoes": [
+    "48",
+    "52",
+    "54"
+   ],
+   "correta": 1,
+   "fato": "52 semanas e mais um dia."
+  },
+  {
+   "pergunta": "Que cor de roupa é tradição no Réveillon?",
+   "opcoes": [
+    "Branco",
+    "Vermelho",
+    "Preto"
+   ],
+   "correta": 0,
+   "fato": "O branco, que muita gente associa à paz."
+  },
+  {
+   "pergunta": "Quantas pessoas devem ir a Copacabana na virada?",
+   "opcoes": [
+    "500 mil",
+    "2,5 milhões",
+    "10 milhões"
+   ],
+   "correta": 1,
+   "fato": "Cerca de 2,5 milhões, segundo a Prefeitura."
+  },
+  {
+   "pergunta": "Quantos palcos o Rio terá no Réveillon?",
+   "opcoes": [
+    "3",
+    "13",
+    "30"
+   ],
+   "correta": 1,
+   "fato": "13 palcos espalhados pela cidade."
+  },
+  {
+   "pergunta": "Que escola de samba fecha o palco de Copacabana?",
+   "opcoes": [
+    "Viradouro",
+    "Mangueira",
+    "Portela"
+   ],
+   "correta": 0,
+   "fato": "A Unidos do Viradouro fecha a festa."
+  },
+  {
+   "pergunta": "O BBB 27 terá casas de vidro em quantas regiões?",
+   "opcoes": [
+    "2",
+    "3",
+    "5"
+   ],
+   "correta": 2,
+   "fato": "Nas 5 regiões do Brasil!"
+  },
+  {
+   "pergunta": "O palco de Copacabana tem quantos metros de altura?",
+   "opcoes": [
+    "8 m",
+    "18 m",
+    "40 m"
+   ],
+   "correta": 1,
+   "fato": "18 m de altura e 50 m de frente!"
+  },
+  {
+   "pergunta": "Quantos dias dura o BBB 27?",
+   "opcoes": [
+    "80",
+    "100",
+    "120"
+   ],
+   "correta": 1,
+   "fato": "100 dias de confinamento."
+  },
+  {
+   "pergunta": "Quem apresenta o BBB 27?",
+   "opcoes": [
+    "Tadeu Schmidt",
+    "Tiago Leifert",
+    "Marcos Mion"
+   ],
+   "correta": 0,
+   "fato": "Tadeu Schmidt segue no comando."
+  },
+  {
+   "pergunta": "O nome dinossauro quer dizer o quê?",
+   "opcoes": [
+    "Lagarto terrível",
+    "Rei gigante",
+    "Dente forte"
+   ],
+   "correta": 0,
+   "fato": "Do grego: lagarto terrível."
+  },
+  {
+   "pergunta": "Qual dinossauro tinha placas nas costas?",
+   "opcoes": [
+    "Estegossauro",
+    "Tiranossauro",
+    "Velocirraptor"
+   ],
+   "correta": 0,
+   "fato": "O estegossauro e suas placas!"
+  },
+  {
+   "pergunta": "Qual dinossauro tinha três chifres na cabeça?",
+   "opcoes": [
+    "Braquiossauro",
+    "Tricerátops",
+    "Pterodáctilo"
+   ],
+   "correta": 1,
+   "fato": "Tricerátops: cara de três chifres."
+  },
+  {
+   "pergunta": "Os dinossauros sumiram há quantos milhões de anos?",
+   "opcoes": [
+    "6",
+    "66",
+    "660"
+   ],
+   "correta": 1,
+   "fato": "Cerca de 66 milhões de anos."
+  },
+  {
+   "pergunta": "Que animais de hoje descendem dos dinossauros?",
+   "opcoes": [
+    "Aves",
+    "Lagartos",
+    "Sapos"
+   ],
+   "correta": 0,
+   "fato": "As aves! A galinha é parente do T. rex."
+  },
+  {
+   "pergunta": "De que língua vem a palavra futebol?",
+   "opcoes": [
+    "Inglês",
+    "Italiano",
+    "Espanhol"
+   ],
+   "correta": 0,
+   "fato": "Do inglês football: bola no pé."
+  },
+  {
+   "pergunta": "Quem compôs a música do Hino Nacional?",
+   "opcoes": [
+    "Villa-Lobos",
+    "Francisco Manuel",
+    "Carlos Gomes"
+   ],
+   "correta": 1,
+   "fato": "Francisco Manuel da Silva."
+  },
+  {
+   "pergunta": "O Hino Nacional começa: Ouviram do...",
+   "opcoes": [
+    "Ipiranga",
+    "Tietê",
+    "Amazonas"
+   ],
+   "correta": 0,
+   "fato": "Ouviram do Ipiranga as margens plácidas."
+  },
+  {
+   "pergunta": "Quantas cores tem a bandeira do Brasil?",
+   "opcoes": [
+    "3",
+    "4",
+    "5"
+   ],
+   "correta": 1,
+   "fato": "Verde, amarelo, azul e branco."
+  },
+  {
+   "pergunta": "Azul misturado com amarelo dá qual cor?",
+   "opcoes": [
+    "Verde",
+    "Roxo",
+    "Laranja"
+   ],
+   "correta": 0,
+   "fato": "Verde, na mistura de tintas."
+  },
+  {
+   "pergunta": "Qual cor fica bem no meio do arco-íris?",
+   "opcoes": [
+    "Amarelo",
+    "Verde",
+    "Azul"
+   ],
+   "correta": 1,
+   "fato": "Verde: a 4ª das 7 cores."
+  },
+  {
+   "pergunta": "O feijão-tropeiro é típico de qual estado?",
+   "opcoes": [
+    "Minas Gerais",
+    "Bahia",
+    "Pará"
+   ],
+   "correta": 0,
+   "fato": "Minas Gerais, herança dos tropeiros."
+  },
+  {
+   "pergunta": "O tacacá é prato típico de qual região?",
+   "opcoes": [
+    "Sul",
+    "Norte",
+    "Sudeste"
+   ],
+   "correta": 1,
+   "fato": "Norte, com tucupi e jambu."
+  },
+  {
+   "pergunta": "O chimarrão é feito com qual erva?",
+   "opcoes": [
+    "Hortelã",
+    "Camomila",
+    "Erva-mate"
+   ],
+   "correta": 2,
+   "fato": "Erva-mate, na cuia com bomba."
+  },
+  {
+   "pergunta": "De que país vem o queijo parmesão?",
+   "opcoes": [
+    "França",
+    "Itália",
+    "Suíça"
+   ],
+   "correta": 1,
+   "fato": "Itália, da região de Parma."
+  },
+  {
+   "pergunta": "Qual instrumento tem fole e teclas?",
+   "opcoes": [
+    "Sanfona",
+    "Violino",
+    "Flauta"
+   ],
+   "correta": 0,
+   "fato": "A sanfona, ou acordeão."
+  },
+  {
+   "pergunta": "Quantas notas tem a escala do dó ao si?",
+   "opcoes": [
+    "5",
+    "7",
+    "12"
+   ],
+   "correta": 1,
+   "fato": "Dó, ré, mi, fá, sol, lá, si."
+  },
+  {
+   "pergunta": "Quanto vale o número pi, aproximadamente?",
+   "opcoes": [
+    "2,71",
+    "3,14",
+    "1,61"
+   ],
+   "correta": 1,
+   "fato": "3,14... e as casas decimais nunca acabam!"
+  },
+  {
+   "pergunta": "Em que mês começa o verão no Brasil?",
+   "opcoes": [
+    "Novembro",
+    "Dezembro",
+    "Janeiro"
+   ],
+   "correta": 1,
+   "fato": "Em dezembro, por volta do dia 21."
+  },
+  {
+   "pergunta": "Quantos zeros tem um bilhão?",
+   "opcoes": [
+    "6",
+    "9",
+    "12"
+   ],
+   "correta": 1,
+   "fato": "Nove zeros: 1.000.000.000."
+  },
+  {
+   "pergunta": "Um milhão de segundos dá quanto tempo?",
+   "opcoes": [
+    "Uns 11 dias",
+    "Uns 3 meses",
+    "Uns 2 anos"
+   ],
+   "correta": 0,
+   "fato": "Quase 11 dias e meio!"
+  },
+  {
+   "pergunta": "Quem tem mais ossos: bebê ou adulto?",
+   "opcoes": [
+    "Adulto",
+    "Bebê",
+    "Igual"
+   ],
+   "correta": 1,
+   "fato": "O bebê! Muitos ossos se fundem depois."
+  },
+  {
+   "pergunta": "A aranha é um inseto?",
+   "opcoes": [
+    "Sim",
+    "Não",
+    "Só algumas"
+   ],
+   "correta": 1,
+   "fato": "Não! É aracnídeo, com 8 patas."
+  },
+  {
+   "pergunta": "A Torre Eiffel foi feita para qual evento?",
+   "opcoes": [
+    "Uma Olimpíada",
+    "Exposição de 1889",
+    "Uma coroação"
+   ],
+   "correta": 1,
+   "fato": "A Exposição Universal de 1889, em Paris."
+  },
+  {
+   "pergunta": "O BBB 27 terá um mundo virtual em qual jogo?",
+   "opcoes": [
+    "Minecraft",
+    "Roblox",
+    "Fortnite"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short: Roblox!"
+  },
+  {
+   "pergunta": "A estrela-do-mar tem cérebro?",
+   "opcoes": [
+    "Sim",
+    "Não",
+    "Tem dois"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short: não tem!"
+  },
+  {
+   "pergunta": "Que título de Round 6 chega à Netflix em 27/01?",
+   "opcoes": [
+    "O Desafio VIP",
+    "A Origem",
+    "Jogo Final"
+   ],
+   "correta": 0,
+   "fato": "Resposta do Short: O Desafio VIP!"
+  },
+  {
+   "pergunta": "Qual rio despeja mais água no oceano?",
+   "opcoes": [
+    "Nilo",
+    "Amazonas",
+    "Mississippi"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short: Amazonas!"
+  },
+  {
+   "pergunta": "Que animação famosa ganha o 5º filme em junho de 2027?",
+   "opcoes": [
+    "Madagascar",
+    "Kung Fu Panda",
+    "Shrek"
+   ],
+   "correta": 2,
+   "fato": "Resposta do Short: Shrek!"
+  },
+  {
+   "pergunta": "Quantos anos levou a escavação do Canal de Suez?",
+   "opcoes": [
+    "Cerca de 2",
+    "Cerca de 10",
+    "Cerca de 30"
+   ],
+   "correta": 1,
+   "fato": "Resposta do Short: cerca de 10 anos!"
+  }
+ ],
+ "fala_final": "Fim do quiz! Quantas você acertou? Se gostou do desafio, se inscreve no canal Curioso em 60s. Domingo tem quiz completo novo. Feliz 2027!"
+}
