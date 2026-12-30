@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem é fã de Réveillon acerta as 3!",
+ "fala_gancho": "Amanhã tem virada em Copacabana! Só quem acompanha o Réveillon acerta as três.",
+ "perguntas": [
+  {"pergunta": "Quantos drones vão desenhar o céu de Copacabana?", "opcoes": ["500", "2.027", "10 mil"], "correta": 1, "fato": "2.027 drones, um número que combina com o ano!"},
+  {"pergunta": "Quantas balsas soltam os fogos em Copacabana?", "opcoes": ["5", "19", "50"], "correta": 1, "fato": "19 balsas e 12 minutos de fogos!"},
+  {"pergunta": "Quem estreia no Réveillon de Copacabana este ano?", "opcoes": ["Djavan", "Roberto Carlos", "Caetano Veloso"], "correta": 0, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "Essa resposta tá no quiz completo do canal, domingo. Se inscreve no YouTube pra conferir!"
+}

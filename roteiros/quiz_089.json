@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem é fera em geografia acerta as 3!",
+ "fala_gancho": "Três perguntas sobre vulcões. Só quem é fera em geografia acerta todas!",
+ "perguntas": [
+  {"pergunta": "Qual é o maior vulcão ativo da Terra?", "opcoes": ["Vesúvio", "Etna", "Mauna Loa"], "correta": 2, "fato": "Mauna Loa, no Havaí: um gigante de lava!"},
+  {"pergunta": "O Brasil tem algum vulcão ativo hoje?", "opcoes": ["Sim, vários", "Não", "Só um"], "correta": 1, "fato": "Não! Fernando de Noronha é de um vulcão extinto."},
+  {"pergunta": "A lava de um vulcão chega a quantos graus?", "opcoes": ["Uns 100 °C", "Uns 300 °C", "Mais de 1.000 °C"], "correta": 2, "fato": "Resposta no quiz completo do canal!", "aberto": true}
+ ],
+ "fala_final": "A resposta sai no quiz completo do canal, domingo. Se inscreve no YouTube e não perde!"
+}

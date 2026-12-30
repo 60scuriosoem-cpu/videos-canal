@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem manja de português acerta as 3!",
+ "fala_gancho": "Três perguntas sobre a nossa língua. Só quem manja de português acerta todas!",
+ "perguntas": [
+  {"pergunta": "Quantas letras tem o alfabeto português hoje?", "opcoes": ["23", "26", "28"], "correta": 1, "fato": "26! K, W e Y voltaram com o Acordo Ortográfico."},
+  {"pergunta": "De que língua vem a palavra abacaxi?", "opcoes": ["Tupi", "Latim", "Árabe"], "correta": 0, "fato": "Do tupi: algo como fruta que cheira bem."},
+  {"pergunta": "Qual destas palavras veio do árabe?", "opcoes": ["Janela", "Almofada", "Cadeira"], "correta": 1, "fato": "Almofada! Muitas palavras com al- vêm do árabe."}
+ ],
+ "fala_final": "Acertou as três? Tem quiz novo todo dia no YouTube. Se inscreve no Curioso em 60s!"
+}
