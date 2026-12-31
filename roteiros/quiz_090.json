@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem é fera em viagem acerta as 3!",
+ "fala_gancho": "Três perguntas sobre a virada do ano pelo mundo. Só quem é fera em viagem acerta todas!",
+ "perguntas": [
+  {"pergunta": "Na Espanha, quantas uvas se come na virada?", "opcoes": ["7", "12", "20"], "correta": 1, "fato": "12! Uma a cada badalada da meia-noite."},
+  {"pergunta": "A bola da Times Square desceu pela 1ª vez em…", "opcoes": ["1907", "1950", "1985"], "correta": 0, "fato": "1907! A tradição já tem mais de 100 anos."},
+  {"pergunta": "Na Dinamarca, o que se joga na porta dos amigos?", "opcoes": ["Arroz", "Pratos", "Moedas"], "correta": 1, "fato": "Resposta amanhã no canal!", "aberto": true}
+ ],
+ "fala_final": "A resposta da Dinamarca sai amanhã no canal. Se inscreve pra não perder, e feliz ano novo!"
+}

@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem manja de espaço acerta as 3!",
+ "fala_gancho": "Três perguntas sobre os planetas. Só quem manja de espaço acerta todas!",
+ "perguntas": [
+  {"pergunta": "Em qual planeta o dia dura mais que o ano?", "opcoes": ["Marte", "Vênus", "Júpiter"], "correta": 1, "fato": "Vênus: gira em 243 dias e dá a volta no Sol em 225."},
+  {"pergunta": "Qual planeta gira praticamente deitado?", "opcoes": ["Urano", "Saturno", "Mercúrio"], "correta": 0, "fato": "Urano! Ele é inclinado quase 98 graus."},
+  {"pergunta": "Um ano em Urano dura quantos anos da Terra?", "opcoes": ["12", "84", "165"], "correta": 1, "fato": "Cerca de 84 anos! Um aniversário por vida."}
+ ],
+ "fala_final": "Mandou bem? Tem quiz de ciência toda semana no YouTube. Se inscreve no Curioso em 60s!"
+}

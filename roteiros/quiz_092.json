@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem é fera em engenharia acerta as 3!",
+ "fala_gancho": "Três perguntas sobre a Estátua da Liberdade. Só quem é fera em engenharia acerta todas!",
+ "perguntas": [
+  {"pergunta": "De que metal é a pele da Estátua da Liberdade?", "opcoes": ["Ferro", "Cobre", "Bronze"], "correta": 1, "fato": "Cobre! Uns 300 pedaços de chapa."},
+  {"pergunta": "Quem ajudou a projetar o esqueleto de ferro dela?", "opcoes": ["Gustave Eiffel", "Thomas Edison", "Leonardo da Vinci"], "correta": 0, "fato": "Gustave Eiffel, o mesmo da torre de Paris!"},
+  {"pergunta": "A chapa de cobre é fina como o quê?", "opcoes": ["Uma folha", "Duas moedas", "Um tijolo"], "correta": 1, "fato": "Duas moedas! Fininha pra um gigante desses."}
+ ],
+ "fala_final": "Gostou de engenharia? Tem obra famosa toda semana no YouTube. Se inscreve no Curioso em 60s!"
+}
