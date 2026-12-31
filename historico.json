@@ -3993,5 +3993,90 @@
   "horarios": {},
   "buffer_ids": {},
   "copia": "live_010.mp4"
+ },
+ {
+  "arquivo": "quiz_091.mp4",
+  "data": "2026-12-31",
+  "tema": "curiosidades/espaço (Vênus dia>ano, Urano deitado ~98°, ano de Urano ~84 anos)",
+  "formato": "reel completo, gancho DESAFIO (manhã)",
+  "perguntas": [
+   "Em qual planeta o dia dura mais que o ano?",
+   "Qual planeta gira praticamente deitado?",
+   "Um ano em Urano dura quantos anos da Terra?"
+  ],
+  "horarios": {
+   "ig": "08:17"
+  },
+  "buffer_ids": {
+   "ig": "6b362c940ddb17bb3e5b9634"
+  }
+ },
+ {
+  "arquivo": "quiz_092.mp4",
+  "data": "2026-12-31",
+  "tema": "engenharia (Estátua da Liberdade: pele de cobre, esqueleto com Eiffel, chapa fina como 2 moedas)",
+  "formato": "reel completo, gancho DESAFIO (almoço)",
+  "perguntas": [
+   "De que metal é a pele da Estátua da Liberdade?",
+   "Quem ajudou a projetar o esqueleto de ferro dela?",
+   "A chapa de cobre é fina como o quê?"
+  ],
+  "horarios": {
+   "ig": "12:38"
+  },
+  "buffer_ids": {
+   "ig": "6b362c95066df54c8200fe84"
+  }
+ },
+ {
+  "arquivo": "quiz_088.mp4",
+  "data": "2026-12-31",
+  "tema": "reuso story (melhor Reel de 30/12: 13 views, 15,4 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "ig": "14:21"
+  },
+  "buffer_ids": {
+   "ig": "6b362c966fcef7f14c785299"
+  }
+ },
+ {
+  "arquivo": "quiz_090.mp4",
+  "data": "2026-12-31",
+  "tema": "cultura pop/atualidades (Réveillon pelo mundo: 12 uvas na Espanha, bola da Times Square desde 1907, pratos na Dinamarca)",
+  "formato": "reel_aberto ('resposta amanhã no canal'), gancho DESAFIO (noite)",
+  "perguntas": [
+   "Na Espanha, quantas uvas se come na virada?",
+   "A bola da Times Square desceu pela 1ª vez em…",
+   "Na Dinamarca, o que se joga na porta dos amigos?"
+  ],
+  "horarios": {
+   "ig": "17:52"
+  },
+  "buffer_ids": {
+   "ig": "6b362c970ddb17bb3e5b96b6"
+  }
+ },
+ {
+  "arquivo": "hist_027.mp4",
+  "data": "2026-12-31",
+  "tema": "Por que existe ano bissexto? (365 d 5 h 48 min, Júlio César 46 a.C., erro ~11 min/ano, 1582 tirou 10 dias 4→15/out, regra ÷400: 1900 não, 2000 sim, 2100 não; próximo 2028)",
+  "formato": "historinha (só IG: YouTube recusado de novo pelo Buffer grátis)",
+  "cenas": [
+   "Por que existe ano bissexto?",
+   "365 dias e quase 6 horas",
+   "A sobra vira um dia",
+   "A regra dos 4 anos",
+   "11 minutos de erro",
+   "Sumiram 10 dias!",
+   "A regra dos séculos",
+   "Mais histórias no YouTube"
+  ],
+  "horarios": {
+   "ig": "20:14"
+  },
+  "buffer_ids": {
+   "ig": "6b362c971ce30ac4b7684a35"
+  }
  }
 ]

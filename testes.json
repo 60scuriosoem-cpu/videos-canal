@@ -607,12 +607,16 @@
    "variavel": "rodada 2: historinha vs. quiz no Instagram (views e tempo médio do Reel em 24 h; seguidores IG)",
    "versoes": {
     "historinha": [
-     "hist_026 fogos (IG 20:32)"
+     "hist_026 fogos (IG 20:32)",
+     "hist_027 ano bissexto (IG 20:14 31/12)"
     ],
     "quiz": [
      "quiz_088 português, completo (IG 08:46)",
      "quiz_087 Réveillon, aberto (IG 12:52)",
-     "quiz_089 vulcões, aberto (IG 18:23)"
+     "quiz_089 vulcões, aberto (IG 18:23)",
+     "quiz_091 planetas, completo (IG 08:17 31/12)",
+     "quiz_092 engenharia, completo (IG 12:38 31/12)",
+     "quiz_090 Réveillon, aberto (IG 17:52 31/12)"
     ]
    },
    "motivo": "YouTube parado (Buffer grátis sem publicação automática no YT); foco no IG. Historinhas têm tido tempo médio maior (5–10 s) que quizzes (1–7 s).",
@@ -635,8 +639,14 @@
      "de": "quiz_079/080/082/083/084/085",
      "resposta": "já no fim do longo_009",
      "revelar_em": "longo_009 — não publicado; usar no longo_010 se o YT voltar"
+    },
+    {
+     "de": "quiz_090",
+     "resposta": "B) Pratos (quebrados, jogados na porta de amigos e vizinhos à meia-noite)",
+     "revelar_em": "quiz/Reel de 01/01 no IG (prometido 'amanhã no canal')"
     }
-   ]
+   ],
+   "parcial_2026-12-31": "Buffer 31/12 07h (Reels de 30/12): HISTORINHA hist_026 10 views/7,3 s. QUIZ quiz_088 13/15,4 s, quiz_089 11/3,5 s, quiz_087 4/11,5 s → média 9,3 views, 10,1 s. Empate técnico; fechar em 01/01."
   }
  ],
  "fila": [
@@ -847,5 +857,21 @@
   "yt_inscritos": "8 (29/12)",
   "fonte": "Buffer + Metricool 30/12 07h"
  },
- "obs_youtube_bloqueado_3012": "30/12: create_post no YouTube devolveu 'Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.' Isso explica as falhas de hist_024 (28/12) e hist_025 (29/12). longo_009 pronto (raw no GitHub) mas não agendado. Último post no YT: longo_008 em 27/12 21:14."
+ "obs_youtube_bloqueado_3012": "30/12: create_post no YouTube devolveu 'Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.' Isso explica as falhas de hist_024 (28/12) e hist_025 (29/12). longo_009 pronto (raw no GitHub) mas não agendado. Último post no YT: longo_008 em 27/12 21:14.",
+ "numeros_3112": {
+  "ig_reels_3012": {
+   "quiz_088": "13 / 15,4 s",
+   "quiz_089": "11 / 3,5 s",
+   "quiz_087": "4 / 11,5 s",
+   "hist_026": "10 / 7,3 s"
+  },
+  "ig_stories_3012": {
+   "quiz_084_reuso": 27,
+   "traco": 21
+  },
+  "ig_seguidores": "1.131 (29/12; caindo ~5–8/dia)",
+  "yt_inscritos": "8 (29/12)",
+  "fonte": "Buffer + Metricool 31/12 07h"
+ },
+ "obs_youtube_bloqueado_3112": "31/12: nova tentativa (hist_027 Short) recusada: 'Automatic publishing to YouTube is not available on the Free plan right now'. YouTube sem post desde 27/12. Só 1 aberto hoje (não 2) porque o 'quiz completo do canal' não está saindo; resposta revelada no IG em 01/01. story_youtube_v2.jpg segue 404."
 }
