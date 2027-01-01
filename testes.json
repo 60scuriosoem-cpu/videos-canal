@@ -943,5 +943,6 @@
    "traco": 25
   },
   "fonte": "Buffer 01/01 07h"
- }
+ },
+ "obs_youtube_bloqueado_0101": "01/01: hist_028 Short recusado de novo ('Automatic publishing to YouTube is not available on the Free plan right now'). YouTube sem post desde 27/12 (5 dias). story_youtube_v2.jpg segue 404. upload_asset segue pedindo permissão extra; assets por URL funcionam."
 }

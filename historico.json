@@ -4092,7 +4092,9 @@
   "horarios": {
    "instagram": "08:47"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "instagram": "6b377fdf7dc5efb27328d885"
+  }
  },
  {
   "arquivo": "quiz_091.mp4",
@@ -4102,7 +4104,9 @@
   "horarios": {
    "instagram": "10:23"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "instagram": "6b377ff4392b2fb2d3a15aea"
+  }
  },
  {
   "arquivo": "quiz_093.mp4",
@@ -4117,7 +4121,9 @@
   "horarios": {
    "instagram": "12:41"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "instagram": "6b377ff4bb0f54f22d5d311a"
+  }
  },
  {
   "arquivo": "quiz_095.mp4",
@@ -4132,13 +4138,15 @@
   "horarios": {
    "instagram": "18:19"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "instagram": "6b377ff557624d7ef7ad054c"
+  }
  },
  {
   "arquivo": "hist_028.mp4",
   "data": "2027-01-01",
   "tema": "Por que um navio de aço não afunda? (aço ~7,8x a água, Arquimedes, empuxo = peso da água deslocada, casco oco ~0,5, carga, marca de limite no casco)",
-  "formato": "historinha",
+  "formato": "historinha (só IG: YouTube recusado pelo Buffer grátis, 5º dia)",
   "cenas": [
    "Por que o navio não afunda?",
    "Aço: quase 8x a água",
@@ -4150,9 +4158,10 @@
    "Mais histórias no YouTube"
   ],
   "horarios": {
-   "instagram": "21:07",
-   "youtube": "21:16 (tentativa)"
+   "instagram": "21:07"
   },
-  "buffer_ids": {}
+  "buffer_ids": {
+   "instagram": "6b377ff585d68a419c2334cc"
+  }
  }
 ]
