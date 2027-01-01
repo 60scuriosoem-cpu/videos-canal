@@ -4078,5 +4078,81 @@
   "buffer_ids": {
    "ig": "6b362c971ce30ac4b7684a35"
   }
+ },
+ {
+  "arquivo": "quiz_094.mp4",
+  "data": "2027-01-01",
+  "tema": "língua portuguesa (maior palavra 46 letras, xícara do náuatle/astecas, plural de cidadão)",
+  "formato": "reel_aberto ('resposta amanhã no canal'), gancho DESAFIO (manhã)",
+  "perguntas": [
+   "A maior palavra do português tem quantas letras?",
+   "A palavra 'xícara' veio da língua de qual povo?",
+   "Qual é o plural de 'cidadão'?"
+  ],
+  "horarios": {
+   "instagram": "08:47"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_091.mp4",
+  "data": "2027-01-01",
+  "tema": "reuso story (melhor Reel de 31/12: 9 views, 2,5 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "instagram": "10:23"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_093.mp4",
+  "data": "2027-01-01",
+  "tema": "cultura pop/atualidades (revela Dinamarca=pratos; Copacabana 2,6 mi segundo a Riotur, Confraternização Universal, 2027 começou na sexta)",
+  "formato": "reel completo, gancho DESAFIO (almoço)",
+  "perguntas": [
+   "Quantas pessoas viram a virada em Copacabana?",
+   "Qual o nome oficial do feriado de 1º de janeiro?",
+   "2027 começou em que dia da semana?"
+  ],
+  "horarios": {
+   "instagram": "12:41"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "quiz_095.mp4",
+  "data": "2027-01-01",
+  "tema": "curiosidades/animais (cavalo cochila em pé, tartaruga-gigante passa de 100 anos, beija-flor voa de ré)",
+  "formato": "reel_aberto ('resposta amanhã no canal'), gancho DESAFIO (noite)",
+  "perguntas": [
+   "Qual destes animais consegue cochilar em pé?",
+   "Uma tartaruga-gigante pode viver quanto tempo?",
+   "Qual ave consegue voar de marcha à ré?"
+  ],
+  "horarios": {
+   "instagram": "18:19"
+  },
+  "buffer_ids": {}
+ },
+ {
+  "arquivo": "hist_028.mp4",
+  "data": "2027-01-01",
+  "tema": "Por que um navio de aço não afunda? (aço ~7,8x a água, Arquimedes, empuxo = peso da água deslocada, casco oco ~0,5, carga, marca de limite no casco)",
+  "formato": "historinha",
+  "cenas": [
+   "Por que o navio não afunda?",
+   "Aço: quase 8x a água",
+   "A descoberta de Arquimedes",
+   "Empuxo: a água empurra",
+   "O segredo é ser oco",
+   "Mais carga, mais fundo",
+   "A marca do limite",
+   "Mais histórias no YouTube"
+  ],
+  "horarios": {
+   "instagram": "21:07",
+   "youtube": "21:16 (tentativa)"
+  },
+  "buffer_ids": {}
  }
 ]

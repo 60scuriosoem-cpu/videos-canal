@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem manja de português acerta as 3!",
+ "fala_gancho": "Três perguntas sobre a nossa língua. Só quem manja de português acerta todas!",
+ "perguntas": [
+  {"pergunta": "A maior palavra do português tem quantas letras?", "opcoes": ["29", "46", "63"], "correta": 1, "fato": "46! É o nome de uma doença do pulmão."},
+  {"pergunta": "A palavra 'xícara' veio da língua de qual povo?", "opcoes": ["Astecas", "Vikings", "Gregos"], "correta": 0, "fato": "Dos astecas! Do náuatle xicalli, uma vasilha."},
+  {"pergunta": "Qual é o plural de 'cidadão'?", "opcoes": ["Cidadões", "Cidadãos", "Cidadães"], "correta": 1, "fato": "Resposta amanhã no canal!", "aberto": true}
+ ],
+ "fala_final": "A resposta do plural sai amanhã no canal. Se inscreve no YouTube pra não perder!"
+}

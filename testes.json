@@ -646,7 +646,58 @@
      "revelar_em": "quiz/Reel de 01/01 no IG (prometido 'amanhã no canal')"
     }
    ],
-   "parcial_2026-12-31": "Buffer 31/12 07h (Reels de 30/12): HISTORINHA hist_026 10 views/7,3 s. QUIZ quiz_088 13/15,4 s, quiz_089 11/3,5 s, quiz_087 4/11,5 s → média 9,3 views, 10,1 s. Empate técnico; fechar em 01/01."
+   "parcial_2026-12-31": "Buffer 31/12 07h (Reels de 30/12): HISTORINHA hist_026 10 views/7,3 s. QUIZ quiz_088 13/15,4 s, quiz_089 11/3,5 s, quiz_087 4/11,5 s → média 9,3 views, 10,1 s. Empate técnico; fechar em 01/01.",
+   "resultado": {
+    "data": "2027-01-01",
+    "obs": "Buffer 01/01 07h: HISTORINHA hist_026 13 views/5,9 s, hist_027 8/3,1 s (11 h) → média 10,5 views, 4,5 s. QUIZ quiz_088 120/6,5 s (outlier: língua portuguesa, manhã, completo), quiz_089 16/2,9, quiz_091 9/2,5, quiz_087 5/8,6, quiz_092 3/0,6, quiz_090 2/1,8 → média 25,8 views (mediana 7), 3,8 s. Sem o outlier, historinha vence em views (10,5 vs 7) e tempo; com ele, quiz vence. Decisão: manter 1 historinha + 3 quizzes/dia; o sinal mais forte é o TEMA língua portuguesa (120 views) → próximo teste é de tema."
+   }
+  },
+  {
+   "inicio": "2027-01-01",
+   "fim_previsto": "2027-01-03",
+   "variavel": "tema do quiz, rodada 3: cultura pop vs. curiosidades (ciência/animais) vs. língua portuguesa (1 de cada por dia, gancho DESAFIO)",
+   "versoes": {
+    "cultura_pop": [
+     "quiz_093 virada 2027, completo (IG 12:41)"
+    ],
+    "curiosidades": [
+     "quiz_095 animais, aberto (IG 18:19)"
+    ],
+    "lingua_portuguesa": [
+     "quiz_094 língua, aberto (IG 08:47)"
+    ]
+   },
+   "motivo": "quiz_088 (português) teve 120 views, 7x a mediana",
+   "metrica": "views e tempo médio do Reel no IG em 24 h; seguidores IG",
+   "pendente_revelar": [
+    {
+     "de": "quiz_094",
+     "resposta": "B) Cidadãos",
+     "revelar_em": "quiz/Reel de 02/01 no IG"
+    },
+    {
+     "de": "quiz_095",
+     "resposta": "B) Beija-flor",
+     "revelar_em": "quiz/Reel de 02/01 no IG"
+    },
+    {
+     "de": "quiz_087",
+     "resposta": "A) Djavan",
+     "revelar_em": "longo_010 (domingo 03/01)"
+    },
+    {
+     "de": "quiz_089",
+     "resposta": "C) Mais de 1.000 °C",
+     "revelar_em": "longo_010 (domingo 03/01)"
+    }
+   ],
+   "revelado": [
+    {
+     "de": "quiz_090",
+     "resposta": "B) Pratos",
+     "em": "quiz_093 (fala do gancho + legenda), 01/01"
+    }
+   ]
   }
  ],
  "fila": [
@@ -873,5 +924,24 @@
   "yt_inscritos": "8 (29/12)",
   "fonte": "Buffer + Metricool 31/12 07h"
  },
- "obs_youtube_bloqueado_3112": "31/12: nova tentativa (hist_027 Short) recusada: 'Automatic publishing to YouTube is not available on the Free plan right now'. YouTube sem post desde 27/12. Só 1 aberto hoje (não 2) porque o 'quiz completo do canal' não está saindo; resposta revelada no IG em 01/01. story_youtube_v2.jpg segue 404."
+ "obs_youtube_bloqueado_3112": "31/12: nova tentativa (hist_027 Short) recusada: 'Automatic publishing to YouTube is not available on the Free plan right now'. YouTube sem post desde 27/12. Só 1 aberto hoje (não 2) porque o 'quiz completo do canal' não está saindo; resposta revelada no IG em 01/01. story_youtube_v2.jpg segue 404.",
+ "numeros_0101": {
+  "ig_reels_3112": {
+   "quiz_091": "9 / 2,5 s",
+   "quiz_092": "3 / 0,6 s",
+   "quiz_090": "2 / 1,8 s",
+   "hist_027": "8 / 3,1 s (11 h)"
+  },
+  "ig_reels_3012_atualizado": {
+   "quiz_088": "120 / 6,5 s",
+   "quiz_089": "16 / 2,9 s",
+   "hist_026": "13 / 5,9 s",
+   "quiz_087": "5 / 8,6 s"
+  },
+  "ig_stories_3112": {
+   "quiz_088_reuso": 37,
+   "traco": 25
+  },
+  "fonte": "Buffer 01/01 07h"
+ }
 }

@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem é fera em bichos acerta as 3!",
+ "fala_gancho": "Três perguntas sobre animais. Só quem é fera em bichos acerta todas!",
+ "perguntas": [
+  {"pergunta": "Qual destes animais consegue cochilar em pé?", "opcoes": ["Cavalo", "Cobra", "Peixe-boi"], "correta": 0, "fato": "O cavalo! As pernas 'travam' e ele não cai."},
+  {"pergunta": "Uma tartaruga-gigante pode viver quanto tempo?", "opcoes": ["Uns 30 anos", "Mais de 100", "Uns 500 anos"], "correta": 1, "fato": "Mais de 100 anos! Passa de um século."},
+  {"pergunta": "Qual ave consegue voar de marcha à ré?", "opcoes": ["Águia", "Beija-flor", "Pardal"], "correta": 1, "fato": "Resposta amanhã no canal!", "aberto": true}
+ ],
+ "fala_final": "Essa da ave sai amanhã no canal. Se inscreve no Curioso em 60s pra ver a resposta!"
+}

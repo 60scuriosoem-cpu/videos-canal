@@ -1,0 +1,37 @@
+{
+ "gancho": "Só quem curtiu a virada acerta as 3!",
+ "fala_gancho": "Resposta de ontem: na Dinamarca, jogam pratos na porta dos amigos! Agora, três sobre a virada!",
+ "perguntas": [
+  {
+   "pergunta": "Quantas pessoas viram a virada em Copacabana?",
+   "opcoes": [
+    "800 mil",
+    "2,6 milhões",
+    "10 milhões"
+   ],
+   "correta": 1,
+   "fato": "Cerca de 2,6 milhões, segundo a Riotur!"
+  },
+  {
+   "pergunta": "Qual o nome oficial do feriado de 1º de janeiro?",
+   "opcoes": [
+    "Dia de Reis",
+    "Confraternização",
+    "Dia da Família"
+   ],
+   "correta": 1,
+   "fato": "Dia da Confraternização Universal!"
+  },
+  {
+   "pergunta": "2027 começou em que dia da semana?",
+   "opcoes": [
+    "Quinta",
+    "Sexta",
+    "Sábado"
+   ],
+   "correta": 1,
+   "fato": "Sexta-feira! E 2027 tem 365 dias."
+  }
+ ],
+ "fala_final": "Feliz 2027! Tem quiz novo todo dia: se inscreve no Curioso em 60s no YouTube!"
+}
