@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem é bom de jogo acerta as 3!",
+ "fala_gancho": "Dado, baralho e dominó. Três perguntas de jogo de mesa: só quem manja acerta todas!",
+ "perguntas": [
+  {"pergunta": "Num dado, quanto somam os lados opostos?", "opcoes": ["6", "7", "8"], "correta": 1, "fato": "Sempre 7! O 1 fica oposto ao 6."},
+  {"pergunta": "Quantas cartas tem um baralho sem curingas?", "opcoes": ["48", "52", "54"], "correta": 1, "fato": "52 cartas, 13 de cada naipe!"},
+  {"pergunta": "Quantas peças tem um dominó comum?", "opcoes": ["24", "28", "36"], "correta": 1, "fato": "Resposta amanhã no canal!", "aberto": true}
+ ],
+ "fala_final": "A resposta do dominó sai amanhã no canal. Se inscreve no YouTube pra não perder!"
+}

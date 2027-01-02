@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem manja de português acerta as 3!",
+ "fala_gancho": "Mais três da nossa língua. Presta atenção nas letras!",
+ "perguntas": [
+  {"pergunta": "Qual destas palavras tem as cinco vogais?", "opcoes": ["Eucalipto", "Abacaxi", "Borboleta"], "correta": 0, "fato": "Eucalipto: tem E, U, A, I e O!"},
+  {"pergunta": "Qual é o coletivo de peixes?", "opcoes": ["Cardume", "Enxame", "Rebanho"], "correta": 0, "fato": "Cardume! Enxame é de abelhas."},
+  {"pergunta": "Quantas letras A tem 'abracadabra'?", "opcoes": ["4", "5", "6"], "correta": 1, "fato": "Resposta amanhã no canal!", "aberto": true}
+ ],
+ "fala_final": "Conta aí e confere amanhã no canal. Se inscreve no YouTube pra ver a resposta!"
+}

@@ -1,0 +1,10 @@
+{
+ "gancho": "Só quem vai ver o BBB 27 acerta as 3!",
+ "fala_gancho": "Respostas de ontem: o plural é cidadãos, e quem voa de ré é o beija-flor! Agora, três sobre o BBB!",
+ "perguntas": [
+  {"pergunta": "Quem venceu o BBB 26?", "opcoes": ["Juliette", "Ana Paula Renault", "Davi"], "correta": 1, "fato": "Ana Paula Renault levou o BBB 26!"},
+  {"pergunta": "O Seleção BBB 27 começa em qual dia?", "opcoes": ["8 de janeiro", "11 de janeiro", "20 de janeiro"], "correta": 0, "fato": "Dia 8! E a estreia do reality é no dia 11."},
+  {"pergunta": "No BBB, o grupo Pipoca é formado por quem?", "opcoes": ["Famosos", "Anônimos", "Ex-BBBs"], "correta": 1, "fato": "Anônimos! Os famosos são o Camarote."}
+ ],
+ "fala_final": "Tem quiz de BBB toda semana no canal. Se inscreve no Curioso em 60s no YouTube!"
+}
