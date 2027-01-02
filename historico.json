@@ -4163,5 +4163,90 @@
   "buffer_ids": {
    "instagram": "6b377ff585d68a419c2334cc"
   }
+ },
+ {
+  "arquivo": "quiz_098.mp4",
+  "data": "2027-01-02",
+  "tema": "língua portuguesa (eucalipto tem as 5 vogais, cardume = coletivo de peixes, quantos A em abracadabra)",
+  "formato": "reel_aberto ('resposta amanhã no canal'), gancho DESAFIO (manhã)",
+  "perguntas": [
+   "Qual destas palavras tem as cinco vogais?",
+   "Qual é o coletivo de peixes?",
+   "Quantas letras A tem 'abracadabra'?"
+  ],
+  "horarios": {
+   "instagram": "08:23"
+  },
+  "buffer_ids": {
+   "instagram": "6b38cfac392b2fb2d335df68"
+  }
+ },
+ {
+  "arquivo": "quiz_096.mp4",
+  "data": "2027-01-02",
+  "tema": "cultura pop/BBB (revela cidadãos e beija-flor; Ana Paula Renault venceu BBB 26, Seleção BBB 27 começa 8/1, Pipoca = anônimos)",
+  "formato": "reel completo, gancho DESAFIO (almoço)",
+  "perguntas": [
+   "Quem venceu o BBB 26?",
+   "O Seleção BBB 27 começa em qual dia?",
+   "No BBB, o grupo Pipoca é formado por quem?"
+  ],
+  "horarios": {
+   "instagram": "12:58"
+  },
+  "buffer_ids": {
+   "instagram": "6b38cfc15491fab350a79c31"
+  }
+ },
+ {
+  "arquivo": "hist_028.mp4",
+  "data": "2027-01-02",
+  "tema": "reuso story (melhor Reel de 01/01: 131 views, 11,7 s)",
+  "formato": "ig_story_reuso",
+  "horarios": {
+   "instagram": "14:37"
+  },
+  "buffer_ids": {
+   "instagram": "6b38cfc15871fb99d5ed647f"
+  }
+ },
+ {
+  "arquivo": "quiz_097.mp4",
+  "data": "2027-01-02",
+  "tema": "curiosidades/jogos de mesa (lados opostos do dado somam 7, baralho 52 cartas, dominó 28 peças)",
+  "formato": "reel_aberto ('resposta amanhã no canal'), gancho DESAFIO (noite)",
+  "perguntas": [
+   "Num dado, quanto somam os lados opostos?",
+   "Quantas cartas tem um baralho sem curingas?",
+   "Quantas peças tem um dominó comum?"
+  ],
+  "horarios": {
+   "instagram": "17:49"
+  },
+  "buffer_ids": {
+   "instagram": "6b38cfc257624d7ef742e0e8"
+  }
+ },
+ {
+  "arquivo": "hist_029.mp4",
+  "data": "2027-01-02",
+  "tema": "Como nasceu o zíper? (botas com cadarço, Judson 1893 clasp-locker na Feira de Chicago, travava, Sundback 4→10-11 dentes/polegada, à venda em 1913, nome zipper em galochas 1923)",
+  "formato": "historinha (só IG: YouTube recusado pelo Buffer grátis, 6º dia)",
+  "cenas": [
+   "Como nasceu o zíper?",
+   "Botas cheias de cadarço",
+   "1893: o fecho de Judson",
+   "Travava e abria sozinho",
+   "Dentes no lugar de ganchos",
+   "O cursor une os dentes",
+   "1923: nasce o nome",
+   "Mais histórias no YouTube"
+  ],
+  "horarios": {
+   "instagram": "21:16"
+  },
+  "buffer_ids": {
+   "instagram": "6b38cfc34ded4d9c91747ba9"
+  }
  }
 ]

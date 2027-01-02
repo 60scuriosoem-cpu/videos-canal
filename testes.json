@@ -658,28 +658,21 @@
    "variavel": "tema do quiz, rodada 3: cultura pop vs. curiosidades (ciência/animais) vs. língua portuguesa (1 de cada por dia, gancho DESAFIO)",
    "versoes": {
     "cultura_pop": [
-     "quiz_093 virada 2027, completo (IG 12:41)"
+     "quiz_093 virada 2027, completo (IG 12:41)",
+     "quiz_096 BBB, completo (IG 12:58 02/01)"
     ],
     "curiosidades": [
-     "quiz_095 animais, aberto (IG 18:19)"
+     "quiz_095 animais, aberto (IG 18:19)",
+     "quiz_097 jogos de mesa, aberto (IG 17:49 02/01)"
     ],
     "lingua_portuguesa": [
-     "quiz_094 língua, aberto (IG 08:47)"
+     "quiz_094 língua, aberto (IG 08:47)",
+     "quiz_098 língua, aberto (IG 08:23 02/01)"
     ]
    },
    "motivo": "quiz_088 (português) teve 120 views, 7x a mediana",
    "metrica": "views e tempo médio do Reel no IG em 24 h; seguidores IG",
    "pendente_revelar": [
-    {
-     "de": "quiz_094",
-     "resposta": "B) Cidadãos",
-     "revelar_em": "quiz/Reel de 02/01 no IG"
-    },
-    {
-     "de": "quiz_095",
-     "resposta": "B) Beija-flor",
-     "revelar_em": "quiz/Reel de 02/01 no IG"
-    },
     {
      "de": "quiz_087",
      "resposta": "A) Djavan",
@@ -689,6 +682,16 @@
      "de": "quiz_089",
      "resposta": "C) Mais de 1.000 °C",
      "revelar_em": "longo_010 (domingo 03/01)"
+    },
+    {
+     "de": "quiz_098",
+     "resposta": "B) 5",
+     "revelar_em": "quiz/Reel de 03/01 no IG"
+    },
+    {
+     "de": "quiz_097",
+     "resposta": "B) 28",
+     "revelar_em": "quiz/Reel de 03/01 no IG"
     }
    ],
    "revelado": [
@@ -696,8 +699,14 @@
      "de": "quiz_090",
      "resposta": "B) Pratos",
      "em": "quiz_093 (fala do gancho + legenda), 01/01"
+    },
+    {
+     "de": "quiz_094 e quiz_095",
+     "resposta": "Cidadãos; Beija-flor",
+     "em": "quiz_096 (fala do gancho + legenda), 02/01"
     }
-   ]
+   ],
+   "parcial_2027-01-02": "Buffer 02/01 07h (Reels de 01/01): CULTURA POP quiz_093 16 views/20,3 s; CURIOSIDADES quiz_095 6/7,4 s (~13 h); LÍNGUA quiz_094 6/3,0 s. Historinha hist_028 131/11,7 s (melhor Reel do dia). Cultura pop na frente; fechar em 03/01."
   }
  ],
  "fila": [
@@ -944,5 +953,20 @@
   },
   "fonte": "Buffer 01/01 07h"
  },
- "obs_youtube_bloqueado_0101": "01/01: hist_028 Short recusado de novo ('Automatic publishing to YouTube is not available on the Free plan right now'). YouTube sem post desde 27/12 (5 dias). story_youtube_v2.jpg segue 404. upload_asset segue pedindo permissão extra; assets por URL funcionam."
+ "obs_youtube_bloqueado_0101": "01/01: hist_028 Short recusado de novo ('Automatic publishing to YouTube is not available on the Free plan right now'). YouTube sem post desde 27/12 (5 dias). story_youtube_v2.jpg segue 404. upload_asset segue pedindo permissão extra; assets por URL funcionam.",
+ "numeros_0201": {
+  "ig_reels_0101": {
+   "quiz_094": "6 / 3,0 s",
+   "quiz_093": "16 / 20,3 s",
+   "quiz_095": "6 / 7,4 s",
+   "hist_028": "131 / 11,7 s"
+  },
+  "ig_stories_0101": {
+   "quiz_091_reuso": 34,
+   "traco": 23
+  },
+  "ig_seguidores": "1.126 (31/12, Metricool)",
+  "fonte": "Buffer + Metricool 02/01 07h"
+ },
+ "obs_youtube_bloqueado_0201": "02/01: hist_029 Short recusado de novo ('Automatic publishing to YouTube is not available on the Free plan right now'). YouTube sem post desde 27/12 (6 dias). story_youtube_v2.jpg segue 404. upload_asset pede permissão extra; assets por {video:{url}} no create_post funcionam."
 }
